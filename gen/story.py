@@ -5,9 +5,12 @@ Aufruf: python3 gen/story.py story/teile/teil_02.json out.mp4
 
 Teil-Datei:
 {
-  "serie": "Das 13. Stockwerk", "teil": 2, "voice": "de-DE-ConradNeural",
+  "serie": "Das 13. Stockwerk", "teil": 2, "voice": "de-DE-FlorianMultilingualNeural",
   "held": {"name": "Mira", "farbe": "e85d4a"},
-  "scenes": [ {"type": "office", "text": "Erzähltext ...", "params": {...}, "sfx": ["boom@0.2", "ding@1.0"]}, ... ]
+  "scenes": [ {"type": "office", "text": "Erzähltext ...", "params": {...}, "sfx": ["boom@0.2", "ding@1.0"]},
+              {"type": "phone", "voice": "de-DE-KillianNeural", "text": "Du hast es vergessen, Mira.", ...}, ... ]
+Stimmen: Erzähler de-DE-FlorianMultilingualNeural (Standard). Unheimliche Figur / Nachrichten /
+Stimmen hinter Türen: eigene Szene mit "voice": "de-DE-KillianNeural".
 }
 Szenentypen (params optional):
   office      {clock}                       Büro bei Nacht mit Fenster
@@ -36,12 +39,16 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 TMP = tempfile.mkdtemp()
 
 # ---------- Stimme ----------
+# Erzähler: Florian (natürlich). Unheimliche Figuren/Nachrichten: Szene mit "voice": STIMME_DIALOG
+ERZAEHLER = "de-DE-FlorianMultilingualNeural"
+STIMME_DIALOG = "de-DE-KillianNeural"
 timeline = []; voice = []; t0 = 0.4
 for i, s in enumerate(P["scenes"]):
     txt = os.path.join(TMP, f"s{i}.txt"); mp3 = os.path.join(TMP, f"s{i}.mp3"); js = os.path.join(TMP, f"s{i}.json")
     open(txt, "w").write(s["text"])
     for attempt in range(3):
-        r = subprocess.run([sys.executable, os.path.join(HERE, "tts.py"), P.get("voice", "de-DE-ConradNeural"), txt, mp3, js])
+        v = s.get("voice") or P.get("voice") or ERZAEHLER
+        r = subprocess.run([sys.executable, os.path.join(HERE, "tts.py"), v, txt, mp3, js, P.get("rate", "-6%"), P.get("pitch", "-3Hz")])
         if r.returncode == 0 and os.path.getsize(mp3) > 1000: break
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", mp3, "-f", "s16le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True).stdout
     a = np.frombuffer(raw, np.int16).astype(np.float32) / 32768; words = json.load(open(js))

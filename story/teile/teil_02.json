@@ -1,7 +1,7 @@
 {
  "serie": "Das 13. Stockwerk",
  "teil": 2,
- "voice": "de-DE-ConradNeural",
+ "voice": "de-DE-FlorianMultilingualNeural",
  "held": {
   "name": "Mira",
   "farbe": "e85d4a"
@@ -46,12 +46,40 @@
   },
   {
    "type": "phone",
-   "text": "Wieder vibrierte ihr Handy. Du hast es vergessen, stand da. Aber was?",
+   "text": "Wieder vibrierte ihr Handy. Eine neue Nachricht. Wieder ohne Absender.",
    "params": {
     "time": "00:13",
-    "appear_at": 1.2,
+    "appear_at": 99,
+    "line1": "",
+    "line2": ""
+   }
+  },
+  {
+   "type": "phone",
+   "voice": "de-DE-KillianNeural",
+   "text": "Du hast es vergessen, Mira.",
+   "params": {
+    "time": "00:13",
+    "appear_at": 0.2,
     "line1": "Du hast es",
     "line2": "vergessen."
+   },
+   "sfx": [
+    "boom@0.1"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Vergessen? Aber was?",
+   "params": {
+    "lines": [
+     "VERGESSEN?",
+     "ABER WAS?"
+    ],
+    "colors": [
+     "ffffff",
+     "ff4040"
+    ]
    }
   },
   {

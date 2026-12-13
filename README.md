@@ -32,4 +32,6 @@ Wenn nicht, nächsten Teil schreiben:
 - 10–12 Szenen, zusammen ca. 170–190 Wörter Erzähltext (≈ 61–70 s)
 - Erste Szene kurzer Rückblick, letzte Szene Typ `end` mit Cliffhanger-Frage
 - Nur Szenentypen aus `gen/story.py` verwenden (oder dort neue ergänzen)
+- Stimmen: Erzähler `de-DE-FlorianMultilingualNeural` (Feld "voice" im Teil). Unheimliche Figur, Nachrichten,
+  Stimmen hinter Türen: eigene Szene mit `"voice": "de-DE-KillianNeural"` (mind. 1–2 solche Szenen pro Teil)
 - Danach Zusammenfassung in `serie.json` ergänzen

@@ -1,7 +1,7 @@
 {
  "serie": "Das 13. Stockwerk",
  "teil": 1,
- "voice": "de-DE-ConradNeural",
+ "voice": "de-DE-FlorianMultilingualNeural",
  "held": {
   "name": "Mira",
   "farbe": "e85d4a"
@@ -55,12 +55,27 @@
   },
   {
    "type": "phone",
-   "text": "Ihr Handy hatte kein Netz. Und trotzdem kam eine Nachricht. Willkommen zurück, Mira.",
+   "text": "Ihr Handy hatte kein Netz. Und trotzdem kam eine Nachricht.",
    "params": {
     "time": "23:58",
     "line1": "Willkommen",
-    "line2": "zurück, Mira."
+    "line2": "zurück, Mira.",
+    "appear_at": 99
    }
+  },
+  {
+   "type": "phone",
+   "voice": "de-DE-KillianNeural",
+   "text": "Willkommen zurück, Mira.",
+   "params": {
+    "time": "23:58",
+    "appear_at": 0.2,
+    "line1": "Willkommen",
+    "line2": "zurück, Mira."
+   },
+   "sfx": [
+    "boom@0.1"
+   ]
   },
   {
    "type": "wall_turn",
