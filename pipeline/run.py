@@ -93,7 +93,7 @@ def make(fmt, st, out_dir, idx):
         cap = "Welche Flagge ist das? Errate sie vor 100% 👀🏳️\n#flaggenquiz #flaggen #quiz #geographie #satisfying"
         title = "Welche Flagge ist das? 🏳️ #shorts"; name = f"flagge_{c['iso2']}"
     elif fmt == "ringe":
-        mel = MELODIES[st["counter"] % len(MELODIES)]
+        st["mel_i"] = st.get("mel_i", -1) + 1; mel = MELODIES[st["mel_i"] % len(MELODIES)]
         sh([sys.executable, os.path.join(GEN, "ringe.py"), raw, str(seed), mel])
         cap = "Warte auf das Finale 🎶 Jeder Treffer spielt eine Note\n#satisfying #bouncingball #asmr #musik #oddlysatisfying"
         title = "Jeder Treffer = eine Note 🎶 #shorts"; name = f"ringe_{mel}"
@@ -142,6 +142,19 @@ def push_media(keep, new_files):
     loc = subprocess.run(["git", "rev-parse", "HEAD"], cwd=d, capture_output=True, text=True).stdout.strip()
     if loc not in out: raise RuntimeError("Push auf media-Branch fehlgeschlagen")
 
+def commit_main(msg):
+    """state/ und story/ auf main sichern (Rebase bei Konflikt)."""
+    try:
+        sh(["git", "add", "state", "story"])
+        if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=REPO).returncode == 0: return
+        sh(["git", "-c", "user.name=Claude", "-c", "user.email=noreply@anthropic.com", "commit", "-qm", msg])
+        r = subprocess.run(["git", "-c", "push.negotiate=true", "push", "-q", "origin", "HEAD:main"], cwd=REPO, capture_output=True, text=True)
+        if r.returncode != 0:
+            subprocess.run(["git", "pull", "-q", "--rebase", "--depth", "20", "origin", "main"], cwd=REPO)
+            subprocess.run(["git", "push", "-q", "origin", "HEAD:main"], cwd=REPO)
+    except Exception as e:
+        log("!! state-Commit fehlgeschlagen:", str(e)[:300])
+
 def main():
     if not KEY: sys.exit("BUFFER_API_KEY fehlt")
     st = load_state(); chans = channels(); log("Kanäle:", [c["service"] for c in chans])
@@ -189,6 +202,7 @@ def main():
         if it["format"] == "story":
             st["story_posted"].append(nxt); st["story_day"] = today
     save_state(st)
+    commit_main(f"Lauf {time.strftime('%Y-%m-%d %H:%M')}: +{len(items)} Videos, -{len(done)} gepostet")
     print("ZUSAMMENFASSUNG", json.dumps({"entfernt": len(done), "neu": [x["file"] for x in items], "geplant_vorher": counts}, ensure_ascii=False))
 
 if __name__ == "__main__":
