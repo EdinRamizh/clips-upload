@@ -1,0 +1,121 @@
+{
+ "serie": "Das 13. Stockwerk",
+ "teil": 2,
+ "voice": "de-DE-ConradNeural",
+ "held": {
+  "name": "Mira",
+  "farbe": "e85d4a"
+ },
+ "scenes": [
+  {
+   "type": "text",
+   "text": "Was bisher geschah: Mira steckt im dreizehnten Stock fest. In einem Stockwerk, das es gar nicht gibt.",
+   "params": {
+    "lines": [
+     "WAS BISHER",
+     "GESCHAH"
+    ],
+    "colors": [
+     "ffffff",
+     "ff4040"
+    ]
+   }
+  },
+  {
+   "type": "corridor",
+   "text": "Mira lief den Flur entlang. Die Lampe flackerte im Takt ihrer Schritte."
+  },
+  {
+   "type": "door",
+   "text": "Alle Türen waren verschlossen. Bis auf eine. Zimmer dreizehnhundertsieben.",
+   "params": {
+    "sign": "1307",
+    "eyes": "normal"
+   }
+  },
+  {
+   "type": "door",
+   "text": "Auf dem Schild stand kein Firmenname. Dort stand ihr eigener Name.",
+   "params": {
+    "sign": "MIRA K.",
+    "eyes": "shock"
+   },
+   "sfx": [
+    "boom@2.5"
+   ]
+  },
+  {
+   "type": "phone",
+   "text": "Wieder vibrierte ihr Handy. Du hast es vergessen, stand da. Aber was?",
+   "params": {
+    "time": "00:13",
+    "appear_at": 1.2,
+    "line1": "Du hast es",
+    "line2": "vergessen."
+   }
+  },
+  {
+   "type": "door",
+   "text": "Dann klopfte es. Von innen. Dreimal.",
+   "params": {
+    "sign": "MIRA K.",
+    "eyes": "shock"
+   },
+   "sfx": [
+    "knock@1.0"
+   ]
+  },
+  {
+   "type": "door",
+   "text": "Ganz langsam öffnete sich die Tür.",
+   "params": {
+    "sign": "MIRA K.",
+    "open_at": 0.6,
+    "eyes": "shock"
+   }
+  },
+  {
+   "type": "office",
+   "text": "Dahinter war ihr Büro. Ihr Schreibtisch. Ihr Bildschirm. Und die Uhr zeigte wieder dreiundzwanzig Uhr siebenundvierzig.",
+   "params": {
+    "clock": "23:47",
+    "eyes": "shock"
+   },
+   "sfx": [
+    "boom@5.0"
+   ]
+  },
+  {
+   "type": "stairs",
+   "text": "Mira rannte zum Notausgang. Die Treppe führte nach unten. Stockwerk um Stockwerk.",
+   "params": {
+    "sign": "EXIT"
+   }
+  },
+  {
+   "type": "display",
+   "text": "Doch an jeder Tür, an der sie vorbeikam, stand dieselbe Zahl. Dreizehn.",
+   "params": {
+    "big": "13",
+    "sub": "AUSGANG",
+    "q": "WIEDER?"
+   },
+   "sfx": [
+    "boom@3.0"
+   ]
+  },
+  {
+   "type": "end",
+   "text": "Warum kommt Mira nicht mehr raus? Folge, um Teil drei nicht zu verpassen.",
+   "params": {
+    "l1": "WARUM KOMMT",
+    "l2": "SIE NICHT RAUS?",
+    "l3": "TEIL 3 FOLGT",
+    "l4": "Folge, um es nicht zu verpassen"
+   },
+   "sfx": [
+    "boom@0"
+   ]
+  }
+ ]
+}

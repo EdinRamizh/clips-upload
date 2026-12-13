@@ -1,0 +1,21 @@
+{
+ "serie": "Das 13. Stockwerk",
+ "held": "Mira K., Büroangestellte, Korallen-Pulli, schwarzer runder Kopf",
+ "ton": "Mystery/Grusel, kurze Sätze, jeder Teil endet mit Cliffhanger-Frage",
+ "teile": [
+  {
+   "teil": 1,
+   "zusammenfassung": "23:47, Mira ist allein im Büro. Der Lift fährt nach oben in den 13. Stock, den es nicht gibt. Endloser Flur, flackernde Lampe. Handy ohne Netz bekommt Nachricht 'Willkommen zurück, Mira'. Sie dreht sich um: der Lift ist verschwunden."
+  },
+  {
+   "teil": 2,
+   "zusammenfassung": "Mira findet Zimmer 1307 mit ihrem eigenen Namen auf dem Schild. Nachricht: 'Du hast es vergessen.' Es klopft von innen, die Tür öffnet sich: dahinter ihr eigenes Büro, Uhr wieder 23:47. Sie flieht übers Treppenhaus, aber jede Tür trägt die Nummer 13."
+  }
+ ],
+ "offene_fragen": [
+  "Wer schreibt die Nachrichten?",
+  "Was hat Mira vergessen?",
+  "Warum ist die Zeit eingefroren (23:47)?",
+  "War Mira schon einmal hier?"
+ ]
+}

@@ -1,0 +1,195 @@
+"""Vollautomatische Pipeline: aufräumen -> Videos erzeugen -> hochladen -> in Buffer einreihen.
+
+Umgebung:  BUFFER_API_KEY (Pflicht)
+Aufruf:    python3 pipeline/run.py [--max N] [--dry]
+
+Ablauf
+ 1. Bereits gepostete Videos (alle Kanäle 'sent'/'error') aus state + media-Branch entfernen
+ 2. Pro Kanal zählen, wie viele Posts geplant sind -> bis auf ZIEL (10, Gratis-Limit) auffüllen
+ 3. Formate im Wechsel erzeugen; fälliger Story-Teil (story/teile/teil_NN.json) kommt zuerst
+ 4. Jedes Video auf >= 61 s bringen (gen/mindestlaenge.py)
+ 5. media-Branch neu schreiben (nur noch offene Videos), Force-Push -> öffentliche Raw-Links
+ 6. Pro Video und Kanal createPost(addToQueue) -> Buffer postet zu den Slot-Zeiten
+ 7. state/state.json auf main committen
+"""
+import json, os, random, subprocess, sys, time, urllib.request, datetime, shutil, glob
+
+REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+GEN = os.path.join(REPO, "gen")
+STATE_P = os.path.join(REPO, "state", "state.json")
+OWNER_REPO = "EdinRamizh/clips-upload"
+RAW = f"https://raw.githubusercontent.com/{OWNER_REPO}/media/"
+ORG = "6b1ef59cf4d9d5b488299753"
+ZIEL = 10
+KEY = os.environ.get("BUFFER_API_KEY", "").strip()
+DRY = "--dry" in sys.argv
+MAXN = int(sys.argv[sys.argv.index("--max") + 1]) if "--max" in sys.argv else 99
+ROTATION = ["rennen", "land", "ringe", "flagge"]
+MELODIES = ["fuer_elise", "jingle_bells", "ode_an_die_freude", "bergkoenig"]
+
+def log(*a): print(time.strftime("%H:%M:%S"), *a, flush=True)
+def sh(cmd, **kw):
+    r = subprocess.run(cmd, cwd=kw.pop("cwd", REPO), capture_output=True, text=True, **kw)
+    if r.returncode != 0: raise RuntimeError(f"{' '.join(cmd)}\n{r.stdout[-2000:]}\n{r.stderr[-2000:]}")
+    return r.stdout
+
+def gql(q, v=None):
+    for attempt in range(4):
+        try:
+            req = urllib.request.Request("https://api.buffer.com", data=json.dumps({"query": q, "variables": v or {}}).encode(),
+                                         headers={"Authorization": f"Bearer {KEY}", "Content-Type": "application/json"})
+            d = json.load(urllib.request.urlopen(req, timeout=120))
+            if "errors" in d: raise RuntimeError(d["errors"])
+            return d["data"]
+        except Exception as e:
+            if attempt == 3: raise
+            time.sleep(5 * (attempt + 1))
+
+def load_state():
+    if os.path.exists(STATE_P): return json.load(open(STATE_P))
+    return {"pending": {}, "used": {"land": [], "flagge": []}, "counter": 0, "story_posted": [], "history": []}
+def save_state(s):
+    os.makedirs(os.path.dirname(STATE_P), exist_ok=True); json.dump(s, open(STATE_P, "w"), ensure_ascii=False, indent=1)
+
+def channels():
+    d = gql('query($o: OrganizationId!){ channels(input:{organizationId:$o}) { id name service isQueuePaused } }', {"o": ORG})
+    return [c for c in d["channels"] if c["service"] in ("tiktok", "instagram", "youtube") and not c["isQueuePaused"]]
+
+def post_status(pid):
+    try:
+        d = gql('query($id: PostId!){ post(input:{id:$id}) { status } }', {"id": pid})
+        return d["post"]["status"] if d.get("post") else "missing"
+    except Exception as e:
+        return "missing" if "not found" in str(e).lower() else "unknown"
+
+def scheduled_count(cid):
+    n, after = 0, None
+    while True:
+        d = gql('query($o: OrganizationId!, $c: ChannelId!, $a: String){ posts(first: 50, after: $a, input:{organizationId:$o, '
+                'filter:{channelIds:[$c], status:[scheduled, sending]}}) { edges { node { id } } pageInfo { hasNextPage endCursor } } }',
+                {"o": ORG, "c": cid, "a": after})
+        n += len(d["posts"]["edges"])
+        if not d["posts"]["pageInfo"]["hasNextPage"]: return n
+        after = d["posts"]["pageInfo"]["endCursor"]
+
+# ---------- Erzeugen ----------
+def make(fmt, st, out_dir, idx):
+    seed = random.randrange(10**6); stamp = datetime.datetime.now().strftime("%Y%m%d_%H%M")
+    raw = os.path.join(out_dir, f"raw_{idx}.mp4")
+    if fmt == "land":
+        L = json.load(open(os.path.join(REPO, "data", "laender.json")))
+        free = [x for x in L if x["iso3"] not in st["used"]["land"]] or L
+        c = random.choice(free); st["used"]["land"] = (st["used"]["land"] + [c["iso3"]])[-60:]
+        sh([sys.executable, os.path.join(GEN, "land.py"), c["iso3"], c["name"], raw, str(seed)])
+        cap = "Errätst du das Land, bevor es 100% sind? 🤔🌍 Schreib's in die Kommentare 👇\n#erratedasland #geographie #quiz #satisfying #landkarte"
+        title = "Errätst du dieses Land? 🌍 #shorts"; name = f"land_{c['iso3'].lower()}"
+    elif fmt == "flagge":
+        L = json.load(open(os.path.join(REPO, "data", "laender.json")))
+        free = [x for x in L if x["iso2"] not in st["used"]["flagge"]] or L
+        c = random.choice(free); st["used"]["flagge"] = (st["used"]["flagge"] + [c["iso2"]])[-60:]
+        fl = os.path.join(out_dir, f"flag_{c['iso2']}.png")
+        urllib.request.urlretrieve(f"https://flagcdn.com/w1280/{c['iso2']}.png", fl)
+        sh([sys.executable, os.path.join(GEN, "flagge.py"), fl, c["name"], raw, str(seed)])
+        cap = "Welche Flagge ist das? Errate sie vor 100% 👀🏳️\n#flaggenquiz #flaggen #quiz #geographie #satisfying"
+        title = "Welche Flagge ist das? 🏳️ #shorts"; name = f"flagge_{c['iso2']}"
+    elif fmt == "ringe":
+        mel = MELODIES[st["counter"] % len(MELODIES)]
+        sh([sys.executable, os.path.join(GEN, "ringe.py"), raw, str(seed), mel])
+        cap = "Warte auf das Finale 🎶 Jeder Treffer spielt eine Note\n#satisfying #bouncingball #asmr #musik #oddlysatisfying"
+        title = "Jeder Treffer = eine Note 🎶 #shorts"; name = f"ringe_{mel}"
+    elif fmt == "rennen":
+        sh([sys.executable, os.path.join(GEN, "rennen.py"), "auto", "8", raw, str(seed)])
+        m = json.load(open(raw.replace(".mp4", ".json")))
+        a, b = " + ".join(m["labels"][0][:2]).lower(), " + ".join(m["labels"][1][:2]).lower()
+        cap = f"Weiss ({a}) vs. Rot ({b}) – wer gewinnt? Tipp in die Kommentare 👇\n#kugelrennen #simulation #physik #satisfying #wergewinnt"
+        title = "Wer gewinnt das Kugelrennen? ⚪🔴 #shorts"; name = "rennen"
+    elif fmt.startswith("story:"):
+        part = fmt.split(":", 1)[1]; P = json.load(open(part))
+        sh([sys.executable, os.path.join(GEN, "story.py"), part, raw])
+        cap = f"{P['serie']} – Teil {P['teil']} 😳 Folge für Teil {P['teil'] + 1}!\n#story #mystery #animation #serie #gruselig"
+        title = f"{P['serie']} – Teil {P['teil']} 😳 #shorts"; name = f"story_teil{P['teil']:02d}"
+    final = os.path.join(out_dir, f"{stamp}_{idx:02d}_{name}.mp4")
+    sh([sys.executable, os.path.join(GEN, "mindestlaenge.py"), raw, final, "61"])
+    return {"file": os.path.basename(final), "path": final, "caption": cap, "title": title, "format": fmt.split(":")[0]}
+
+def queue(item, chans):
+    url = RAW + item["file"]; ids = {}
+    m = 'mutation($input: CreatePostInput!){ createPost(input:$input){ __typename ... on PostActionSuccess { post { id dueAt } } ... on MutationError { message } } }'
+    for c in chans:
+        meta = {"tiktok": {"isAiGenerated": False}, "instagram": {"type": "reel", "shouldShareToFeed": True},
+                "youtube": {"title": item["title"][:100], "privacy": "public", "madeForKids": False, "notifySubscribers": True,
+                            "categoryId": "24", "type": "short"}}[c["service"]]
+        inp = {"channelId": c["id"], "text": item["caption"], "assets": [{"video": {"url": url}}], "mode": "addToQueue",
+               "schedulingType": "automatic", "needsApproval": False, "metadata": {c["service"]: meta}}
+        r = gql(m, {"input": inp})["createPost"]
+        if r["__typename"] == "PostActionSuccess": ids[c["id"]] = r["post"]["id"]; log("  ->", c["service"], r["post"]["dueAt"])
+        else: log("  !! ", c["service"], r)
+    return ids
+
+def push_media(keep, new_files):
+    d = "/tmp/media_push"; shutil.rmtree(d, ignore_errors=True)
+    url = f"https://github.com/{OWNER_REPO}"
+    r = subprocess.run(["git", "clone", "-q", "--depth", "1", "-b", "media", url, d], capture_output=True, text=True)
+    if r.returncode != 0:
+        os.makedirs(d); sh(["git", "init", "-q"], cwd=d); sh(["git", "remote", "add", "origin", url], cwd=d)
+    for f in glob.glob(os.path.join(d, "*")):
+        if os.path.basename(f) not in keep: os.remove(f)
+    for p in new_files: shutil.copy(p, d)
+    sh(["git", "checkout", "-q", "--orphan", "neu"], cwd=d); sh(["git", "add", "-A"], cwd=d)
+    sh(["git", "-c", "user.name=Claude", "-c", "user.email=noreply@anthropic.com", "commit", "-qm", "media", "--allow-empty"], cwd=d)
+    subprocess.run(["git", "push", "-q", "-f", "origin", "neu:media"], cwd=d, capture_output=True, text=True)
+    out = subprocess.run(["git", "ls-remote", "origin", "media"], cwd=d, capture_output=True, text=True).stdout
+    loc = subprocess.run(["git", "rev-parse", "HEAD"], cwd=d, capture_output=True, text=True).stdout.strip()
+    if loc not in out: raise RuntimeError("Push auf media-Branch fehlgeschlagen")
+
+def main():
+    if not KEY: sys.exit("BUFFER_API_KEY fehlt")
+    st = load_state(); chans = channels(); log("Kanäle:", [c["service"] for c in chans])
+    # 1. aufräumen
+    done = []
+    for f, info in list(st["pending"].items()):
+        sts = [post_status(pid) for pid in info["posts"].values()]
+        if all(s in ("sent", "error", "missing") for s in sts):
+            done.append(f); st["history"].append({"file": f, "status": sts, "at": time.strftime("%Y-%m-%d %H:%M")})
+            del st["pending"][f]
+    st["history"] = st["history"][-300:]
+    log("fertig gepostet & entfernt:", len(done))
+    # 2. Bedarf
+    counts = {c["service"]: scheduled_count(c["id"]) for c in chans}
+    need = max(0, min(MAXN, ZIEL - max(counts.values() or [0])))
+    log("geplant:", counts, "-> neu:", need)
+    # 3. Erzeugen
+    out_dir = "/tmp/pipeline_out"; shutil.rmtree(out_dir, ignore_errors=True); os.makedirs(out_dir)
+    plan = []
+    nxt = max(st["story_posted"] or [0]) + 1
+    part = os.path.join(REPO, "story", "teile", f"teil_{nxt:02d}.json")
+    today = time.strftime("%Y-%m-%d")
+    if need and os.path.exists(part) and st.get("story_day") != today:
+        plan.append("story:" + part)
+    while len(plan) < need:
+        plan.append(ROTATION[st["counter"] % len(ROTATION)]); st["counter"] += 1
+    items = []
+    for i, fmt in enumerate(plan):
+        log("erzeuge", fmt)
+        try: items.append(make(fmt, st, out_dir, i))
+        except Exception as e: log("!! Fehler bei", fmt, str(e)[:500])
+    if DRY: log("DRY:", [x["file"] for x in items]); save_state(st); return
+    # 5. hochladen
+    keep = set(st["pending"].keys())
+    if items or done: push_media(keep, [x["path"] for x in items])
+    if items:
+        for k in range(30):          # warten bis Raw-Link erreichbar
+            try:
+                urllib.request.urlopen(urllib.request.Request(RAW + items[-1]["file"], method="HEAD"), timeout=30); break
+            except Exception: time.sleep(10)
+    # 6. einreihen
+    for it in items:
+        log("Buffer:", it["file"]); ids = queue(it, chans)
+        st["pending"][it["file"]] = {"posts": ids, "format": it["format"], "created": time.strftime("%Y-%m-%d %H:%M")}
+        if it["format"] == "story":
+            st["story_posted"].append(nxt); st["story_day"] = today
+    save_state(st)
+    print("ZUSAMMENFASSUNG", json.dumps({"entfernt": len(done), "neu": [x["file"] for x in items], "geplant_vorher": counts}, ensure_ascii=False))
+
+if __name__ == "__main__":
+    main()

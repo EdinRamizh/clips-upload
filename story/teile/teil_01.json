@@ -1,0 +1,90 @@
+{
+ "serie": "Das 13. Stockwerk",
+ "teil": 1,
+ "voice": "de-DE-ConradNeural",
+ "held": {
+  "name": "Mira",
+  "farbe": "e85d4a"
+ },
+ "scenes": [
+  {
+   "type": "office",
+   "text": "Es war dreiundzwanzig Uhr siebenundvierzig. Mira war wieder die Letzte im Büro.",
+   "params": {
+    "clock": "23:47"
+   }
+  },
+  {
+   "type": "lift_outside",
+   "text": "Sie rief den Lift. Wie jeden Abend. Erdgeschoss. Nach Hause.",
+   "params": {
+    "from_floor": 12,
+    "open_at": 4.0
+   },
+   "sfx": [
+    "ding@1.0"
+   ]
+  },
+  {
+   "type": "lift_inside",
+   "text": "Doch der Lift fuhr nicht nach unten. Er fuhr nach oben.",
+   "params": {
+    "start_floor": 7,
+    "up": true
+   }
+  },
+  {
+   "type": "display",
+   "text": "Das Gebäude hat nur zwölf Stockwerke. Trotzdem stand auf der Anzeige: dreizehn.",
+   "params": {
+    "big": "13",
+    "sub": "12 STOCKWERKE",
+    "strike": true,
+    "q": "13?"
+   },
+   "sfx": [
+    "boom@0.2"
+   ]
+  },
+  {
+   "type": "corridor",
+   "text": "Die Türen öffneten sich. Vor ihr: ein endloser Flur. Und eine Lampe, die flackerte.",
+   "sfx": [
+    "ding@0.1"
+   ]
+  },
+  {
+   "type": "phone",
+   "text": "Ihr Handy hatte kein Netz. Und trotzdem kam eine Nachricht. Willkommen zurück, Mira.",
+   "params": {
+    "time": "23:58",
+    "line1": "Willkommen",
+    "line2": "zurück, Mira."
+   }
+  },
+  {
+   "type": "wall_turn",
+   "text": "Zurück? Sie war noch nie hier. Sie drehte sich um. Der Lift war weg.",
+   "params": {
+    "turn_at": 3.6,
+    "vanish_at": 4.2
+   },
+   "sfx": [
+    "boom@4.2"
+   ]
+  },
+  {
+   "type": "end",
+   "text": "Wer hat ihr geschrieben? Folge, um Teil zwei nicht zu verpassen.",
+   "params": {
+    "l1": "WER HAT IHR",
+    "l2": "GESCHRIEBEN?",
+    "l3": "TEIL 2 FOLGT",
+    "l4": "Folge, um es nicht zu verpassen"
+   },
+   "sfx": [
+    "boom@0"
+   ]
+  }
+ ]
+}
