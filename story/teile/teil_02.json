@@ -1,7 +1,7 @@
 {
- "serie": "Das 13. Stockwerk",
+ "serie": "The 13th Floor",
  "teil": 2,
- "voice": "de-DE-FlorianMultilingualNeural",
+ "voice": "en-US-AndrewMultilingualNeural",
  "held": {
   "name": "Mira",
   "farbe": "e85d4a"
@@ -9,11 +9,11 @@
  "scenes": [
   {
    "type": "text",
-   "text": "Was bisher geschah: Mira steckt im dreizehnten Stock fest. In einem Stockwerk, das es gar nicht gibt.",
+   "text": "Previously: Mira is trapped on the thirteenth floor. A floor that doesn't even exist.",
    "params": {
     "lines": [
-     "WAS BISHER",
-     "GESCHAH"
+     "PREVIOUSLY",
+     "ON..."
     ],
     "colors": [
      "ffffff",
@@ -23,11 +23,11 @@
   },
   {
    "type": "corridor",
-   "text": "Mira lief den Flur entlang. Die Lampe flackerte im Takt ihrer Schritte."
+   "text": "Mira walked down the hallway. The light flickered with every step she took."
   },
   {
    "type": "door",
-   "text": "Alle Türen waren verschlossen. Bis auf eine. Zimmer dreizehnhundertsieben.",
+   "text": "Every door was locked. Except one. Room thirteen oh seven.",
    "params": {
     "sign": "1307",
     "eyes": "normal"
@@ -35,7 +35,7 @@
   },
   {
    "type": "door",
-   "text": "Auf dem Schild stand kein Firmenname. Dort stand ihr eigener Name.",
+   "text": "There was no company name on the sign. It was her own name.",
    "params": {
     "sign": "MIRA K.",
     "eyes": "shock"
@@ -46,7 +46,7 @@
   },
   {
    "type": "phone",
-   "text": "Wieder vibrierte ihr Handy. Eine neue Nachricht. Wieder ohne Absender.",
+   "text": "Her phone buzzed again. A new message. Again, no sender.",
    "params": {
     "time": "00:13",
     "appear_at": 99,
@@ -56,13 +56,13 @@
   },
   {
    "type": "phone",
-   "voice": "de-DE-KillianNeural",
-   "text": "Du hast es vergessen, Mira.",
+   "voice": "en-US-ChristopherNeural",
+   "text": "You forgot, Mira.",
    "params": {
     "time": "00:13",
     "appear_at": 0.2,
-    "line1": "Du hast es",
-    "line2": "vergessen."
+    "line1": "You",
+    "line2": "forgot."
    },
    "sfx": [
     "boom@0.1"
@@ -70,11 +70,11 @@
   },
   {
    "type": "text",
-   "text": "Vergessen? Aber was?",
+   "text": "Forgot? Forgot what?",
    "params": {
     "lines": [
-     "VERGESSEN?",
-     "ABER WAS?"
+     "FORGOT?",
+     "FORGOT WHAT?"
     ],
     "colors": [
      "ffffff",
@@ -84,7 +84,7 @@
   },
   {
    "type": "door",
-   "text": "Dann klopfte es. Von innen. Dreimal.",
+   "text": "Then came a knock. From the inside. Three times.",
    "params": {
     "sign": "MIRA K.",
     "eyes": "shock"
@@ -95,7 +95,7 @@
   },
   {
    "type": "door",
-   "text": "Ganz langsam öffnete sich die Tür.",
+   "text": "Slowly, the door creaked open.",
    "params": {
     "sign": "MIRA K.",
     "open_at": 0.6,
@@ -104,7 +104,7 @@
   },
   {
    "type": "office",
-   "text": "Dahinter war ihr Büro. Ihr Schreibtisch. Ihr Bildschirm. Und die Uhr zeigte wieder dreiundzwanzig Uhr siebenundvierzig.",
+   "text": "Behind it was her office. Her desk. Her screen. And the clock read eleven forty-seven again.",
    "params": {
     "clock": "23:47",
     "eyes": "shock"
@@ -115,18 +115,18 @@
   },
   {
    "type": "stairs",
-   "text": "Mira rannte zum Notausgang. Die Treppe führte nach unten. Stockwerk um Stockwerk.",
+   "text": "Mira ran for the emergency exit. The stairs led down. Floor after floor.",
    "params": {
     "sign": "EXIT"
    }
   },
   {
    "type": "display",
-   "text": "Doch an jeder Tür, an der sie vorbeikam, stand dieselbe Zahl. Dreizehn.",
+   "text": "But every door she passed had the same number. Thirteen.",
    "params": {
     "big": "13",
-    "sub": "AUSGANG",
-    "q": "WIEDER?"
+    "sub": "EXIT",
+    "q": "AGAIN?"
    },
    "sfx": [
     "boom@3.0"
@@ -134,16 +134,17 @@
   },
   {
    "type": "end",
-   "text": "Warum kommt Mira nicht mehr raus? Folge, um Teil drei nicht zu verpassen.",
+   "text": "Why can't Mira get out? Follow so you don't miss part three.",
    "params": {
-    "l1": "WARUM KOMMT",
-    "l2": "SIE NICHT RAUS?",
-    "l3": "TEIL 3 FOLGT",
-    "l4": "Folge, um es nicht zu verpassen"
+    "l1": "WHY CAN'T",
+    "l2": "SHE GET OUT?",
+    "l3": "PART 3 COMING",
+    "l4": "Follow so you don't miss it"
    },
    "sfx": [
     "boom@0"
    ]
   }
- ]
+ ],
+ "sprache": "en"
 }

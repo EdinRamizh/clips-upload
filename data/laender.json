@@ -1,402 +1,482 @@
 [
-{
-"iso3": "ITA",
-"iso2": "it",
-"name": "Italien"
-},
-{
-"iso3": "FRA",
-"iso2": "fr",
-"name": "Frankreich"
-},
-{
-"iso3": "DEU",
-"iso2": "de",
-"name": "Deutschland"
-},
-{
-"iso3": "ESP",
-"iso2": "es",
-"name": "Spanien"
-},
-{
-"iso3": "PRT",
-"iso2": "pt",
-"name": "Portugal"
-},
-{
-"iso3": "GBR",
-"iso2": "gb",
-"name": "Grossbritannien"
-},
-{
-"iso3": "IRL",
-"iso2": "ie",
-"name": "Irland"
-},
-{
-"iso3": "NOR",
-"iso2": "no",
-"name": "Norwegen"
-},
-{
-"iso3": "SWE",
-"iso2": "se",
-"name": "Schweden"
-},
-{
-"iso3": "FIN",
-"iso2": "fi",
-"name": "Finnland"
-},
-{
-"iso3": "DNK",
-"iso2": "dk",
-"name": "Dänemark"
-},
-{
-"iso3": "POL",
-"iso2": "pl",
-"name": "Polen"
-},
-{
-"iso3": "CZE",
-"iso2": "cz",
-"name": "Tschechien"
-},
-{
-"iso3": "AUT",
-"iso2": "at",
-"name": "Österreich"
-},
-{
-"iso3": "CHE",
-"iso2": "ch",
-"name": "Schweiz"
-},
-{
-"iso3": "HUN",
-"iso2": "hu",
-"name": "Ungarn"
-},
-{
-"iso3": "ROU",
-"iso2": "ro",
-"name": "Rumänien"
-},
-{
-"iso3": "BGR",
-"iso2": "bg",
-"name": "Bulgarien"
-},
-{
-"iso3": "GRC",
-"iso2": "gr",
-"name": "Griechenland"
-},
-{
-"iso3": "TUR",
-"iso2": "tr",
-"name": "Türkei"
-},
-{
-"iso3": "UKR",
-"iso2": "ua",
-"name": "Ukraine"
-},
-{
-"iso3": "HRV",
-"iso2": "hr",
-"name": "Kroatien"
-},
-{
-"iso3": "SRB",
-"iso2": "rs",
-"name": "Serbien"
-},
-{
-"iso3": "BIH",
-"iso2": "ba",
-"name": "Bosnien und Herzegowina"
-},
-{
-"iso3": "ALB",
-"iso2": "al",
-"name": "Albanien"
-},
-{
-"iso3": "ISL",
-"iso2": "is",
-"name": "Island"
-},
-{
-"iso3": "NLD",
-"iso2": "nl",
-"name": "Niederlande"
-},
-{
-"iso3": "BEL",
-"iso2": "be",
-"name": "Belgien"
-},
-{
-"iso3": "USA",
-"iso2": "us",
-"name": "USA"
-},
-{
-"iso3": "CAN",
-"iso2": "ca",
-"name": "Kanada"
-},
-{
-"iso3": "MEX",
-"iso2": "mx",
-"name": "Mexiko"
-},
-{
-"iso3": "BRA",
-"iso2": "br",
-"name": "Brasilien"
-},
-{
-"iso3": "ARG",
-"iso2": "ar",
-"name": "Argentinien"
-},
-{
-"iso3": "CHL",
-"iso2": "cl",
-"name": "Chile"
-},
-{
-"iso3": "PER",
-"iso2": "pe",
-"name": "Peru"
-},
-{
-"iso3": "COL",
-"iso2": "co",
-"name": "Kolumbien"
-},
-{
-"iso3": "VEN",
-"iso2": "ve",
-"name": "Venezuela"
-},
-{
-"iso3": "CUB",
-"iso2": "cu",
-"name": "Kuba"
-},
-{
-"iso3": "EGY",
-"iso2": "eg",
-"name": "Ägypten"
-},
-{
-"iso3": "MAR",
-"iso2": "ma",
-"name": "Marokko"
-},
-{
-"iso3": "DZA",
-"iso2": "dz",
-"name": "Algerien"
-},
-{
-"iso3": "NGA",
-"iso2": "ng",
-"name": "Nigeria"
-},
-{
-"iso3": "ZAF",
-"iso2": "za",
-"name": "Südafrika"
-},
-{
-"iso3": "KEN",
-"iso2": "ke",
-"name": "Kenia"
-},
-{
-"iso3": "ETH",
-"iso2": "et",
-"name": "Äthiopien"
-},
-{
-"iso3": "MDG",
-"iso2": "mg",
-"name": "Madagaskar"
-},
-{
-"iso3": "SAU",
-"iso2": "sa",
-"name": "Saudi-Arabien"
-},
-{
-"iso3": "IRN",
-"iso2": "ir",
-"name": "Iran"
-},
-{
-"iso3": "IRQ",
-"iso2": "iq",
-"name": "Irak"
-},
-{
-"iso3": "ISR",
-"iso2": "il",
-"name": "Israel"
-},
-{
-"iso3": "IND",
-"iso2": "in",
-"name": "Indien"
-},
-{
-"iso3": "PAK",
-"iso2": "pk",
-"name": "Pakistan"
-},
-{
-"iso3": "CHN",
-"iso2": "cn",
-"name": "China"
-},
-{
-"iso3": "JPN",
-"iso2": "jp",
-"name": "Japan"
-},
-{
-"iso3": "KOR",
-"iso2": "kr",
-"name": "Südkorea"
-},
-{
-"iso3": "THA",
-"iso2": "th",
-"name": "Thailand"
-},
-{
-"iso3": "VNM",
-"iso2": "vn",
-"name": "Vietnam"
-},
-{
-"iso3": "IDN",
-"iso2": "id",
-"name": "Indonesien"
-},
-{
-"iso3": "PHL",
-"iso2": "ph",
-"name": "Philippinen"
-},
-{
-"iso3": "AUS",
-"iso2": "au",
-"name": "Australien"
-},
-{
-"iso3": "NZL",
-"iso2": "nz",
-"name": "Neuseeland"
-},
-{
-"iso3": "RUS",
-"iso2": "ru",
-"name": "Russland"
-},
-{
-"iso3": "KAZ",
-"iso2": "kz",
-"name": "Kasachstan"
-},
-{
-"iso3": "MNG",
-"iso2": "mn",
-"name": "Mongolei"
-},
-{
-"iso3": "AFG",
-"iso2": "af",
-"name": "Afghanistan"
-},
-{
-"iso3": "SOM",
-"iso2": "so",
-"name": "Somalia"
-},
-{
-"iso3": "LKA",
-"iso2": "lk",
-"name": "Sri Lanka"
-},
-{
-"iso3": "KOS",
-"iso2": "xk",
-"name": "Kosovo"
-},
-{
-"iso3": "MKD",
-"iso2": "mk",
-"name": "Nordmazedonien"
-},
-{
-"iso3": "MNE",
-"iso2": "me",
-"name": "Montenegro"
-},
-{
-"iso3": "SVN",
-"iso2": "si",
-"name": "Slowenien"
-},
-{
-"iso3": "SVK",
-"iso2": "sk",
-"name": "Slowakei"
-},
-{
-"iso3": "LTU",
-"iso2": "lt",
-"name": "Litauen"
-},
-{
-"iso3": "LVA",
-"iso2": "lv",
-"name": "Lettland"
-},
-{
-"iso3": "EST",
-"iso2": "ee",
-"name": "Estland"
-},
-{
-"iso3": "BLR",
-"iso2": "by",
-"name": "Belarus"
-},
-{
-"iso3": "GEO",
-"iso2": "ge",
-"name": "Georgien"
-},
-{
-"iso3": "ARM",
-"iso2": "am",
-"name": "Armenien"
-},
-{
-"iso3": "AZE",
-"iso2": "az",
-"name": "Aserbaidschan"
-},
-{
-"iso3": "JAM",
-"iso2": "jm",
-"name": "Jamaika"
-}
+ {
+  "iso3": "ITA",
+  "iso2": "it",
+  "name": "Italien",
+  "name_en": "Italy"
+ },
+ {
+  "iso3": "FRA",
+  "iso2": "fr",
+  "name": "Frankreich",
+  "name_en": "France"
+ },
+ {
+  "iso3": "DEU",
+  "iso2": "de",
+  "name": "Deutschland",
+  "name_en": "Germany"
+ },
+ {
+  "iso3": "ESP",
+  "iso2": "es",
+  "name": "Spanien",
+  "name_en": "Spain"
+ },
+ {
+  "iso3": "PRT",
+  "iso2": "pt",
+  "name": "Portugal",
+  "name_en": "Portugal"
+ },
+ {
+  "iso3": "GBR",
+  "iso2": "gb",
+  "name": "Grossbritannien",
+  "name_en": "United Kingdom"
+ },
+ {
+  "iso3": "IRL",
+  "iso2": "ie",
+  "name": "Irland",
+  "name_en": "Ireland"
+ },
+ {
+  "iso3": "NOR",
+  "iso2": "no",
+  "name": "Norwegen",
+  "name_en": "Norway"
+ },
+ {
+  "iso3": "SWE",
+  "iso2": "se",
+  "name": "Schweden",
+  "name_en": "Sweden"
+ },
+ {
+  "iso3": "FIN",
+  "iso2": "fi",
+  "name": "Finnland",
+  "name_en": "Finland"
+ },
+ {
+  "iso3": "DNK",
+  "iso2": "dk",
+  "name": "Dänemark",
+  "name_en": "Denmark"
+ },
+ {
+  "iso3": "POL",
+  "iso2": "pl",
+  "name": "Polen",
+  "name_en": "Poland"
+ },
+ {
+  "iso3": "CZE",
+  "iso2": "cz",
+  "name": "Tschechien",
+  "name_en": "Czechia"
+ },
+ {
+  "iso3": "AUT",
+  "iso2": "at",
+  "name": "Österreich",
+  "name_en": "Austria"
+ },
+ {
+  "iso3": "CHE",
+  "iso2": "ch",
+  "name": "Schweiz",
+  "name_en": "Switzerland"
+ },
+ {
+  "iso3": "HUN",
+  "iso2": "hu",
+  "name": "Ungarn",
+  "name_en": "Hungary"
+ },
+ {
+  "iso3": "ROU",
+  "iso2": "ro",
+  "name": "Rumänien",
+  "name_en": "Romania"
+ },
+ {
+  "iso3": "BGR",
+  "iso2": "bg",
+  "name": "Bulgarien",
+  "name_en": "Bulgaria"
+ },
+ {
+  "iso3": "GRC",
+  "iso2": "gr",
+  "name": "Griechenland",
+  "name_en": "Greece"
+ },
+ {
+  "iso3": "TUR",
+  "iso2": "tr",
+  "name": "Türkei",
+  "name_en": "Turkey"
+ },
+ {
+  "iso3": "UKR",
+  "iso2": "ua",
+  "name": "Ukraine",
+  "name_en": "Ukraine"
+ },
+ {
+  "iso3": "HRV",
+  "iso2": "hr",
+  "name": "Kroatien",
+  "name_en": "Croatia"
+ },
+ {
+  "iso3": "SRB",
+  "iso2": "rs",
+  "name": "Serbien",
+  "name_en": "Serbia"
+ },
+ {
+  "iso3": "BIH",
+  "iso2": "ba",
+  "name": "Bosnien und Herzegowina",
+  "name_en": "Bosnia and Herzegovina"
+ },
+ {
+  "iso3": "ALB",
+  "iso2": "al",
+  "name": "Albanien",
+  "name_en": "Albania"
+ },
+ {
+  "iso3": "ISL",
+  "iso2": "is",
+  "name": "Island",
+  "name_en": "Iceland"
+ },
+ {
+  "iso3": "NLD",
+  "iso2": "nl",
+  "name": "Niederlande",
+  "name_en": "Netherlands"
+ },
+ {
+  "iso3": "BEL",
+  "iso2": "be",
+  "name": "Belgien",
+  "name_en": "Belgium"
+ },
+ {
+  "iso3": "USA",
+  "iso2": "us",
+  "name": "USA",
+  "name_en": "USA"
+ },
+ {
+  "iso3": "CAN",
+  "iso2": "ca",
+  "name": "Kanada",
+  "name_en": "Canada"
+ },
+ {
+  "iso3": "MEX",
+  "iso2": "mx",
+  "name": "Mexiko",
+  "name_en": "Mexico"
+ },
+ {
+  "iso3": "BRA",
+  "iso2": "br",
+  "name": "Brasilien",
+  "name_en": "Brazil"
+ },
+ {
+  "iso3": "ARG",
+  "iso2": "ar",
+  "name": "Argentinien",
+  "name_en": "Argentina"
+ },
+ {
+  "iso3": "CHL",
+  "iso2": "cl",
+  "name": "Chile",
+  "name_en": "Chile"
+ },
+ {
+  "iso3": "PER",
+  "iso2": "pe",
+  "name": "Peru",
+  "name_en": "Peru"
+ },
+ {
+  "iso3": "COL",
+  "iso2": "co",
+  "name": "Kolumbien",
+  "name_en": "Colombia"
+ },
+ {
+  "iso3": "VEN",
+  "iso2": "ve",
+  "name": "Venezuela",
+  "name_en": "Venezuela"
+ },
+ {
+  "iso3": "CUB",
+  "iso2": "cu",
+  "name": "Kuba",
+  "name_en": "Cuba"
+ },
+ {
+  "iso3": "EGY",
+  "iso2": "eg",
+  "name": "Ägypten",
+  "name_en": "Egypt"
+ },
+ {
+  "iso3": "MAR",
+  "iso2": "ma",
+  "name": "Marokko",
+  "name_en": "Morocco"
+ },
+ {
+  "iso3": "DZA",
+  "iso2": "dz",
+  "name": "Algerien",
+  "name_en": "Algeria"
+ },
+ {
+  "iso3": "NGA",
+  "iso2": "ng",
+  "name": "Nigeria",
+  "name_en": "Nigeria"
+ },
+ {
+  "iso3": "ZAF",
+  "iso2": "za",
+  "name": "Südafrika",
+  "name_en": "South Africa"
+ },
+ {
+  "iso3": "KEN",
+  "iso2": "ke",
+  "name": "Kenia",
+  "name_en": "Kenya"
+ },
+ {
+  "iso3": "ETH",
+  "iso2": "et",
+  "name": "Äthiopien",
+  "name_en": "Ethiopia"
+ },
+ {
+  "iso3": "MDG",
+  "iso2": "mg",
+  "name": "Madagaskar",
+  "name_en": "Madagascar"
+ },
+ {
+  "iso3": "SAU",
+  "iso2": "sa",
+  "name": "Saudi-Arabien",
+  "name_en": "Saudi Arabia"
+ },
+ {
+  "iso3": "IRN",
+  "iso2": "ir",
+  "name": "Iran",
+  "name_en": "Iran"
+ },
+ {
+  "iso3": "IRQ",
+  "iso2": "iq",
+  "name": "Irak",
+  "name_en": "Iraq"
+ },
+ {
+  "iso3": "ISR",
+  "iso2": "il",
+  "name": "Israel",
+  "name_en": "Israel"
+ },
+ {
+  "iso3": "IND",
+  "iso2": "in",
+  "name": "Indien",
+  "name_en": "India"
+ },
+ {
+  "iso3": "PAK",
+  "iso2": "pk",
+  "name": "Pakistan",
+  "name_en": "Pakistan"
+ },
+ {
+  "iso3": "CHN",
+  "iso2": "cn",
+  "name": "China",
+  "name_en": "China"
+ },
+ {
+  "iso3": "JPN",
+  "iso2": "jp",
+  "name": "Japan",
+  "name_en": "Japan"
+ },
+ {
+  "iso3": "KOR",
+  "iso2": "kr",
+  "name": "Südkorea",
+  "name_en": "South Korea"
+ },
+ {
+  "iso3": "THA",
+  "iso2": "th",
+  "name": "Thailand",
+  "name_en": "Thailand"
+ },
+ {
+  "iso3": "VNM",
+  "iso2": "vn",
+  "name": "Vietnam",
+  "name_en": "Vietnam"
+ },
+ {
+  "iso3": "IDN",
+  "iso2": "id",
+  "name": "Indonesien",
+  "name_en": "Indonesia"
+ },
+ {
+  "iso3": "PHL",
+  "iso2": "ph",
+  "name": "Philippinen",
+  "name_en": "Philippines"
+ },
+ {
+  "iso3": "AUS",
+  "iso2": "au",
+  "name": "Australien",
+  "name_en": "Australia"
+ },
+ {
+  "iso3": "NZL",
+  "iso2": "nz",
+  "name": "Neuseeland",
+  "name_en": "New Zealand"
+ },
+ {
+  "iso3": "RUS",
+  "iso2": "ru",
+  "name": "Russland",
+  "name_en": "Russia"
+ },
+ {
+  "iso3": "KAZ",
+  "iso2": "kz",
+  "name": "Kasachstan",
+  "name_en": "Kazakhstan"
+ },
+ {
+  "iso3": "MNG",
+  "iso2": "mn",
+  "name": "Mongolei",
+  "name_en": "Mongolia"
+ },
+ {
+  "iso3": "AFG",
+  "iso2": "af",
+  "name": "Afghanistan",
+  "name_en": "Afghanistan"
+ },
+ {
+  "iso3": "SOM",
+  "iso2": "so",
+  "name": "Somalia",
+  "name_en": "Somalia"
+ },
+ {
+  "iso3": "LKA",
+  "iso2": "lk",
+  "name": "Sri Lanka",
+  "name_en": "Sri Lanka"
+ },
+ {
+  "iso3": "KOS",
+  "iso2": "xk",
+  "name": "Kosovo",
+  "name_en": "Kosovo"
+ },
+ {
+  "iso3": "MKD",
+  "iso2": "mk",
+  "name": "Nordmazedonien",
+  "name_en": "North Macedonia"
+ },
+ {
+  "iso3": "MNE",
+  "iso2": "me",
+  "name": "Montenegro",
+  "name_en": "Montenegro"
+ },
+ {
+  "iso3": "SVN",
+  "iso2": "si",
+  "name": "Slowenien",
+  "name_en": "Slovenia"
+ },
+ {
+  "iso3": "SVK",
+  "iso2": "sk",
+  "name": "Slowakei",
+  "name_en": "Slovakia"
+ },
+ {
+  "iso3": "LTU",
+  "iso2": "lt",
+  "name": "Litauen",
+  "name_en": "Lithuania"
+ },
+ {
+  "iso3": "LVA",
+  "iso2": "lv",
+  "name": "Lettland",
+  "name_en": "Latvia"
+ },
+ {
+  "iso3": "EST",
+  "iso2": "ee",
+  "name": "Estland",
+  "name_en": "Estonia"
+ },
+ {
+  "iso3": "BLR",
+  "iso2": "by",
+  "name": "Belarus",
+  "name_en": "Belarus"
+ },
+ {
+  "iso3": "GEO",
+  "iso2": "ge",
+  "name": "Georgien",
+  "name_en": "Georgia"
+ },
+ {
+  "iso3": "ARM",
+  "iso2": "am",
+  "name": "Armenien",
+  "name_en": "Armenia"
+ },
+ {
+  "iso3": "AZE",
+  "iso2": "az",
+  "name": "Aserbaidschan",
+  "name_en": "Azerbaijan"
+ },
+ {
+  "iso3": "JAM",
+  "iso2": "jm",
+  "name": "Jamaika",
+  "name_en": "Jamaica"
+ }
 ]

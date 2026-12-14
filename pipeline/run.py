@@ -91,34 +91,34 @@ def make(fmt, st, out_dir, idx):
         L = json.load(open(os.path.join(REPO, "data", "laender.json")))
         free = [x for x in L if x["iso3"] not in st["used"]["land"]] or L
         c = random.choice(free); st["used"]["land"] = (st["used"]["land"] + [c["iso3"]])[-60:]
-        sh([sys.executable, os.path.join(GEN, "land.py"), c["iso3"], c["name"], raw, str(seed)])
-        cap = "Errätst du das Land, bevor es 100% sind? 🤔🌍 Schreib's in die Kommentare 👇\n#erratedasland #geographie #quiz #satisfying #landkarte"
-        title = "Errätst du dieses Land? 🌍 #shorts"; name = f"land_{c['iso3'].lower()}"
+        sh([sys.executable, os.path.join(GEN, "land.py"), c["iso3"], c.get("name_en", c["name"]), raw, str(seed)])
+        cap = "Can you guess the country before it hits 100%? 🤔🌍 Drop it in the comments 👇\n#guessthecountry #geography #quiz #satisfying #maps"
+        title = "Can you guess this country? 🌍 #shorts"; name = f"land_{c['iso3'].lower()}"
     elif fmt == "flagge":
         L = json.load(open(os.path.join(REPO, "data", "laender.json")))
         free = [x for x in L if x["iso2"] not in st["used"]["flagge"]] or L
         c = random.choice(free); st["used"]["flagge"] = (st["used"]["flagge"] + [c["iso2"]])[-60:]
         fl = os.path.join(out_dir, f"flag_{c['iso2']}.png")
         urllib.request.urlretrieve(f"https://flagcdn.com/w1280/{c['iso2']}.png", fl)
-        sh([sys.executable, os.path.join(GEN, "flagge.py"), fl, c["name"], raw, str(seed)])
-        cap = "Welche Flagge ist das? Errate sie vor 100% 👀🏳️\n#flaggenquiz #flaggen #quiz #geographie #satisfying"
-        title = "Welche Flagge ist das? 🏳️ #shorts"; name = f"flagge_{c['iso2']}"
+        sh([sys.executable, os.path.join(GEN, "flagge.py"), fl, c.get("name_en", c["name"]), raw, str(seed)])
+        cap = "Which flag is this? Guess it before 100% 👀🏳️\n#flagquiz #flags #quiz #geography #satisfying"
+        title = "Which flag is this? 🏳️ #shorts"; name = f"flagge_{c['iso2']}"
     elif fmt == "ringe":
         st["mel_i"] = st.get("mel_i", -1) + 1; mel = MELODIES[st["mel_i"] % len(MELODIES)]
         sh([sys.executable, os.path.join(GEN, "ringe.py"), raw, str(seed), mel])
-        cap = "Warte auf das Finale 🎶 Jeder Treffer spielt eine Note\n#satisfying #bouncingball #asmr #musik #oddlysatisfying"
-        title = "Jeder Treffer = eine Note 🎶 #shorts"; name = f"ringe_{mel}"
+        cap = "Wait for the finale 🎶 Every hit plays a note\n#satisfying #bouncingball #asmr #music #oddlysatisfying"
+        title = "Every hit = one note 🎶 #shorts"; name = f"ringe_{mel}"
     elif fmt == "rennen":
         sh([sys.executable, os.path.join(GEN, "rennen.py"), "auto", "8", raw, str(seed)])
         m = json.load(open(raw.replace(".mp4", ".json")))
         a, b = " + ".join(m["labels"][0][:2]).lower(), " + ".join(m["labels"][1][:2]).lower()
-        cap = f"Weiss ({a}) vs. Rot ({b}) – wer gewinnt? Tipp in die Kommentare 👇\n#kugelrennen #simulation #physik #satisfying #wergewinnt"
-        title = "Wer gewinnt das Kugelrennen? ⚪🔴 #shorts"; name = "rennen"
+        cap = f"White ({a}) vs. Red ({b}) – who wins? Comment your guess 👇\n#marblerace #simulation #physics #satisfying #whowins"
+        title = "Who wins the ball race? ⚪🔴 #shorts"; name = "rennen"
     elif fmt.startswith("story:"):
         part = fmt.split(":", 1)[1]; P = json.load(open(part))
         sh([sys.executable, os.path.join(GEN, "story.py"), part, raw])
-        cap = f"{P['serie']} – Teil {P['teil']} 😳 Folge für Teil {P['teil'] + 1}!\n#story #mystery #animation #serie #gruselig"
-        title = f"{P['serie']} – Teil {P['teil']} 😳 #shorts"; name = f"story_teil{P['teil']:02d}"
+        cap = f"{P['serie']} – Part {P['teil']} 😳 Follow for part {P['teil'] + 1}!\n#story #mystery #animation #series #creepy"
+        title = f"{P['serie']} – Part {P['teil']} 😳 #shorts"; name = f"story_teil{P['teil']:02d}"
     final = os.path.join(out_dir, f"{stamp}_{idx:02d}_{name}.mp4")
     sh([sys.executable, os.path.join(GEN, "mindestlaenge.py"), raw, final, "61"])
     return {"file": os.path.basename(final), "path": final, "caption": cap, "title": title, "format": fmt.split(":")[0],

@@ -145,9 +145,9 @@ ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fm
                       stdin=subprocess.PIPE)
 
 def header(pct, col):
-    text_center("ERRATE DAS LAND", 360, 46, (0.85, 0.85, 0.95), 0.9)
+    text_center("GUESS THE COUNTRY", 360, 46, (0.85, 0.85, 0.95), 0.9)
     text_center(f"{int(round(pct * 100))}%", 500, 130, col)
-    text_center("HARD MODE: KEINE GRENZEN", 580, 40, RED)
+    text_center("HARD MODE: NO BORDERS", 580, 40, RED)
 
 for (tn, p, tr, harr, pct) in state:
     bg(); header(pct, RED)

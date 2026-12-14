@@ -12,6 +12,8 @@ TikTok, Instagram (Reels) und YouTube (Shorts) ein.
 | Kugelrennen 2.0 | `gen/rennen.py` | 9 Faktoren, automatisch ausgeglichene Duelle |
 | Story-Serie | `gen/story.py` | Teil-Datei `story/teile/teil_NN.json` → Video mit KI-Stimme |
 
+Sprache: Alle selbst erzeugten Videos, Bildtexte und Post-Texte sind **englisch**. Die Clips aus eigenen YouTube-Videos bleiben deutsch.
+
 Regel: jedes Video ≥ 61 s. Kürzere werden mit `gen/mindestlaenge.py` hintereinander wiederholt.
 
 ## Ablauf eines Laufs
@@ -33,8 +35,10 @@ Wenn nicht, nächsten Teil schreiben:
 - 10–12 Szenen, zusammen ca. 170–190 Wörter Erzähltext (≈ 61–70 s)
 - Erste Szene kurzer Rückblick, letzte Szene Typ `end` mit Cliffhanger-Frage
 - Nur Szenentypen aus `gen/story.py` verwenden (oder dort neue ergänzen)
-- Stimmen: Erzähler `de-DE-FlorianMultilingualNeural` (Feld "voice" im Teil). Unheimliche Figur, Nachrichten,
-  Stimmen hinter Türen: eigene Szene mit `"voice": "de-DE-KillianNeural"` (mind. 1–2 solche Szenen pro Teil)
+- **Sprache: Englisch** (ab Teil 2, Serientitel "The 13th Floor"): Erzähltext und alle Bildtexte (params) auf Englisch,
+  ca. 150–190 Wörter
+- Stimmen: Erzähler `en-US-AndrewMultilingualNeural` (Feld "voice" im Teil). Unheimliche Figur, Nachrichten,
+  Stimmen hinter Türen: eigene Szene mit `"voice": "en-US-ChristopherNeural"` (mind. 1–2 solche Szenen pro Teil)
 - Danach Zusammenfassung in `serie.json` ergänzen
 
 ## Clips aus eigenen Videos (Vorrang)

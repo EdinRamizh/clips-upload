@@ -12,11 +12,11 @@ MELODY = sys.argv[3] if len(sys.argv) > 3 else "fuer_elise"
 MELODIES = {
  "fuer_elise": ("Für Elise", "E5 D#5 E5 D#5 E5 B4 D5 C5 A4 C4 E4 A4 B4 E4 G#4 B4 C5 E4 E5 D#5 E5 D#5 E5 B4 D5 C5 A4 "
                 "C4 E4 A4 B4 E4 C5 B4 A4 B4 C5 D5 E5 G4 F5 E5 D5 F4 E5 D5 C5 E4 D5 C5 B4"),
- "ode_an_die_freude": ("Ode an die Freude", "E5 E5 F5 G5 G5 F5 E5 D5 C5 C5 D5 E5 E5 D5 D5 E5 E5 F5 G5 G5 F5 E5 D5 C5 C5 D5 E5 D5 C5 C5 "
+ "ode_an_die_freude": ("Ode to Joy", "E5 E5 F5 G5 G5 F5 E5 D5 C5 C5 D5 E5 E5 D5 D5 E5 E5 F5 G5 G5 F5 E5 D5 C5 C5 D5 E5 D5 C5 C5 "
                 "D5 D5 E5 C5 D5 E5 F5 E5 C5 D5 E5 F5 E5 D5 C5 D5 G4 E5 E5 F5 G5 G5 F5 E5 D5 C5 C5 D5 E5 D5 C5 C5"),
  "jingle_bells": ("Jingle Bells", "E5 E5 E5 E5 E5 E5 E5 G5 C5 D5 E5 F5 F5 F5 F5 F5 E5 E5 E5 E5 D5 D5 E5 D5 G5 "
                 "E5 E5 E5 E5 E5 E5 E5 G5 C5 D5 E5 F5 F5 F5 F5 F5 E5 E5 E5 G5 G5 F5 D5 C5"),
- "bergkoenig": ("In der Halle des Bergkönigs", "A4 B4 C5 D5 E5 C5 E5 D#5 B4 D#5 D5 A#4 D5 A4 B4 C5 D5 E5 C5 E5 A5 G5 E5 C5 E5 G5 "
+ "bergkoenig": ("Hall of the Mountain King", "A4 B4 C5 D5 E5 C5 E5 D#5 B4 D#5 D5 A#4 D5 A4 B4 C5 D5 E5 C5 E5 A5 G5 E5 C5 E5 G5 "
                 "E5 F#5 G#5 A5 B5 G#5 B5 C6 G#5 C6 B5 G#5 B5 E5 F#5 G#5 A5 B5 G#5 B5 C6 G#5 C6 B5"),
 }
 MEL_NAME, MEL_NOTES = MELODIES[MELODY]
@@ -130,8 +130,8 @@ for fr in range(MAX_S * FPS):
       g.add_color_stop_rgba(0, 0.6, 1, 0.75, 0.7); g.add_color_stop_rgba(1, 0.3, 1, 0.6, 0)
       cr.new_path(); cr.set_source(g); cr.arc(pos[0], pos[1], 45, 0, 6.283); cr.fill()
       cr.new_path(); cr.set_source_rgb(0.9, 1, 0.95); cr.arc(pos[0], pos[1], R_BALL, 0, 6.283); cr.fill()
-    text_c("Warte auf das Finale", W / 2, 300, 52, (1, 1, 1, 0.92))
-    text_c(f"Jeder Treffer = eine Note · {MEL_NAME}", W / 2, 370, 34, (1, 1, 1, 0.6), cairo.FONT_WEIGHT_NORMAL)
+    text_c("Wait for the finale", W / 2, 300, 52, (1, 1, 1, 0.92))
+    text_c(f"Every hit = one note · {MEL_NAME}", W / 2, 370, 34, (1, 1, 1, 0.6), cairo.FONT_WEIGHT_NORMAL)
     ff.stdin.write(bytes(surf.get_data()))
     if score() == 0:
         end_frame = fr; break
@@ -154,8 +154,8 @@ for i in range(2 * FPS):
     buf[:] = img
     cr.set_source_rgb(0.05, 0.04, 0.08); cr.arc(CX, CY, R_IN - 6, 0, 6.283); cr.fill()
     text_c(f"{score()}", CX, CY + 30, 84, (1, 1, 1, 1))
-    text_c("Folge für mehr", W / 2, 300, 60, (1, 1, 1, min(1, i / 20)))
-    text_c("Welcher Song als nächstes?", W / 2, 370, 36, (1, 1, 1, 0.7 * min(1, i / 20)), cairo.FONT_WEIGHT_NORMAL)
+    text_c("Follow for more", W / 2, 300, 60, (1, 1, 1, min(1, i / 20)))
+    text_c("Which song next?", W / 2, 370, 36, (1, 1, 1, 0.7 * min(1, i / 20)), cairo.FONT_WEIGHT_NORMAL)
     ff.stdin.write(bytes(surf.get_data()))
 ff.stdin.close(); ff.wait()
 print("Treffer:", len(hits), "Restscore:", score(), "Dauer:", round(t, 1))

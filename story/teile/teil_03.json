@@ -1,44 +1,144 @@
 {
- "serie": "Das 13. Stockwerk",
+ "serie": "The 13th Floor",
  "teil": 3,
- "voice": "de-DE-FlorianMultilingualNeural",
- "held": {"name": "Mira", "farbe": "e85d4a"},
+ "voice": "en-US-AndrewMultilingualNeural",
+ "held": {
+  "name": "Mira",
+  "farbe": "e85d4a"
+ },
  "scenes": [
-  {"type": "text",
-   "text": "Was bisher geschah: Hinter der Tür mit ihrem Namen lag ihr eigenes Büro. Und jede Tür im Treppenhaus trug die Nummer dreizehn.",
-   "params": {"lines": ["WAS BISHER", "GESCHAH"], "colors": ["ffffff", "ff4040"]}},
-  {"type": "stairs",
-   "text": "Mira blieb stehen. Ihr Atem ging schnell. Von unten hallten Schritte herauf. Langsame, schwere Schritte.",
-   "params": {"sign": "EXIT"}, "sfx": ["knock@3.5"]},
-  {"type": "stairs", "voice": "de-DE-KillianNeural",
-   "text": "Mira. Bleib, wo du bist.",
-   "params": {"sign": "EXIT"}, "sfx": ["boom@0.2"]},
-  {"type": "display",
-   "text": "Sie hatte keine Wahl. Sie riss die nächste Tür auf. Die Tür mit der Dreizehn.",
-   "params": {"big": "13", "sub": "TÜR", "q": "ÖFFNEN?"}, "sfx": ["boom@3.2"]},
-  {"type": "corridor",
-   "text": "Wieder der Flur. Wieder die flackernde Lampe. Aber diesmal war etwas anders. Am Ende des Flurs wartete der Lift."},
-  {"type": "lift_outside",
-   "text": "Die Anzeige über den Türen leuchtete auf. Dann glitten die Türen ganz von selbst auseinander.",
-   "params": {"from_floor": 13, "arrive": "13", "open_at": 3.0}, "sfx": ["ding@3.0"]},
-  {"type": "lift_inside",
-   "text": "Mira stieg ein und drückte auf E. Der Lift fuhr nach unten. Zwölf. Elf. Zehn.",
-   "params": {"start_floor": 13, "up": false, "shock_at": 99}},
-  {"type": "display",
-   "text": "Dann ein Ruck. Der Lift blieb stehen. Zwischen zwei Stockwerken. Und das Licht ging aus.",
-   "params": {"big": "?", "sub": "STOCKWERK", "q": "STILLSTAND"}, "sfx": ["boom@0.5"]},
-  {"type": "phone",
-   "text": "Im Dunkeln leuchtete ihr Handy auf. Eine Nachricht.",
-   "params": {"time": "23:47", "appear_at": 99, "line1": "", "line2": ""}},
-  {"type": "phone", "voice": "de-DE-KillianNeural",
-   "text": "Du warst schon einmal hier, Mira. Vor genau einem Jahr.",
-   "params": {"time": "23:47", "appear_at": 0.2, "line1": "Vor genau", "line2": "einem Jahr."}, "sfx": ["boom@0.1"]},
-  {"type": "office",
-   "text": "Und plötzlich kam die Erinnerung zurück. Eine Nacht im Büro. Ein Kollege, der mit ihr in den Lift gestiegen war. Und der nie wieder herauskam.",
-   "params": {"clock": "23:47", "eyes": "shock"}, "sfx": ["boom@6.0"]},
-  {"type": "end",
-   "text": "Wer war der Mann im Lift? Folge, um Teil vier nicht zu verpassen.",
-   "params": {"l1": "WER WAR", "l2": "DER MANN?", "l3": "TEIL 4 FOLGT", "l4": "Folge, um es nicht zu verpassen"},
-   "sfx": ["boom@0"]}
- ]
+  {
+   "type": "text",
+   "text": "Previously: Behind the door with her name was her own office. And every door in the stairwell said thirteen.",
+   "params": {
+    "lines": [
+     "PREVIOUSLY",
+     "ON..."
+    ],
+    "colors": [
+     "ffffff",
+     "ff4040"
+    ]
+   }
+  },
+  {
+   "type": "stairs",
+   "text": "Mira stopped. She was breathing hard. Footsteps echoed up from below. Slow, heavy footsteps.",
+   "params": {
+    "sign": "EXIT"
+   },
+   "sfx": [
+    "knock@3.5"
+   ]
+  },
+  {
+   "type": "stairs",
+   "voice": "en-US-ChristopherNeural",
+   "text": "Mira. Stay where you are.",
+   "params": {
+    "sign": "EXIT"
+   },
+   "sfx": [
+    "boom@0.2"
+   ]
+  },
+  {
+   "type": "display",
+   "text": "She had no choice. She yanked open the next door. The door with the thirteen.",
+   "params": {
+    "big": "13",
+    "sub": "DOOR",
+    "q": "OPEN IT?"
+   },
+   "sfx": [
+    "boom@3.2"
+   ]
+  },
+  {
+   "type": "corridor",
+   "text": "The hallway again. The flickering light again. But this time something was different. At the end of the hallway, the elevator was waiting."
+  },
+  {
+   "type": "lift_outside",
+   "text": "The display above the doors lit up. Then the doors slid open all by themselves.",
+   "params": {
+    "from_floor": 13,
+    "arrive": "13",
+    "open_at": 3.0
+   },
+   "sfx": [
+    "ding@3.0"
+   ]
+  },
+  {
+   "type": "lift_inside",
+   "text": "Mira stepped in and pressed G. The elevator went down. Twelve. Eleven. Ten.",
+   "params": {
+    "start_floor": 13,
+    "up": false,
+    "shock_at": 99
+   }
+  },
+  {
+   "type": "display",
+   "text": "Then a jolt. The elevator stopped. Between two floors. And the lights went out.",
+   "params": {
+    "big": "?",
+    "sub": "FLOOR",
+    "q": "STUCK"
+   },
+   "sfx": [
+    "boom@0.5"
+   ]
+  },
+  {
+   "type": "phone",
+   "text": "In the dark, her phone lit up. A message.",
+   "params": {
+    "time": "23:47",
+    "appear_at": 99,
+    "line1": "",
+    "line2": ""
+   }
+  },
+  {
+   "type": "phone",
+   "voice": "en-US-ChristopherNeural",
+   "text": "You've been here before, Mira. Exactly one year ago.",
+   "params": {
+    "time": "23:47",
+    "appear_at": 0.2,
+    "line1": "Exactly one",
+    "line2": "year ago."
+   },
+   "sfx": [
+    "boom@0.1"
+   ]
+  },
+  {
+   "type": "office",
+   "text": "And suddenly the memory came back. A night at the office. A coworker who stepped into the elevator with her. And never came out.",
+   "params": {
+    "clock": "23:47",
+    "eyes": "shock"
+   },
+   "sfx": [
+    "boom@6.0"
+   ]
+  },
+  {
+   "type": "end",
+   "text": "Who was the man in the elevator? Follow so you don't miss part four.",
+   "params": {
+    "l1": "WHO WAS",
+    "l2": "THE MAN?",
+    "l3": "PART 4 COMING",
+    "l4": "Follow so you don't miss it"
+   },
+   "sfx": [
+    "boom@0"
+   ]
+  }
+ ],
+ "sprache": "en"
 }

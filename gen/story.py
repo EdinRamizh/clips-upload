@@ -5,12 +5,12 @@ Aufruf: python3 gen/story.py story/teile/teil_02.json out.mp4
 
 Teil-Datei:
 {
-  "serie": "Das 13. Stockwerk", "teil": 2, "voice": "de-DE-FlorianMultilingualNeural",
+  "serie": "The 13th Floor", "teil": 2, "voice": "en-US-AndrewMultilingualNeural",
   "held": {"name": "Mira", "farbe": "e85d4a"},
   "scenes": [ {"type": "office", "text": "Erzähltext ...", "params": {...}, "sfx": ["boom@0.2", "ding@1.0"]},
-              {"type": "phone", "voice": "de-DE-KillianNeural", "text": "Du hast es vergessen, Mira.", ...}, ... ]
-Stimmen: Erzähler de-DE-FlorianMultilingualNeural (Standard). Unheimliche Figur / Nachrichten /
-Stimmen hinter Türen: eigene Szene mit "voice": "de-DE-KillianNeural".
+              {"type": "phone", "voice": "en-US-ChristopherNeural", "text": "Du hast es vergessen, Mira.", ...}, ... ]
+Stimmen: Erzähler en-US-AndrewMultilingualNeural (Standard). Unheimliche Figur / Nachrichten /
+Stimmen hinter Türen: eigene Szene mit "voice": "en-US-ChristopherNeural".
 }
 Szenentypen (params optional):
   office      {clock}                       Büro bei Nacht mit Fenster
@@ -40,8 +40,8 @@ TMP = tempfile.mkdtemp()
 
 # ---------- Stimme ----------
 # Erzähler: Florian (natürlich). Unheimliche Figuren/Nachrichten: Szene mit "voice": STIMME_DIALOG
-ERZAEHLER = "de-DE-FlorianMultilingualNeural"
-STIMME_DIALOG = "de-DE-KillianNeural"
+ERZAEHLER = "en-US-AndrewMultilingualNeural"
+STIMME_DIALOG = "en-US-ChristopherNeural"
 timeline = []; voice = []; t0 = 0.4
 for i, s in enumerate(P["scenes"]):
     txt = os.path.join(TMP, f"s{i}.txt"); mp3 = os.path.join(TMP, f"s{i}.mp3"); js = os.path.join(TMP, f"s{i}.json")
@@ -156,7 +156,7 @@ def lift_outside(t, el, p):
     vgrad(0, H, (0.16, 0.15, 0.22), (0.08, 0.07, 0.12)); rect(0, 1420, W, 500, (0.12, 0.1, 0.14))
     lift_doors(330, 620, 420, 800); rrect(430, 470, 220, 100, 12, (0.02, 0.02, 0.03))
     f0 = p.get("from_floor", 12); lvl = max(1, f0 - int(el * 3))
-    text(str(lvl) if el < 3.5 else p.get("arrive", "E"), 540, 545, 64, (1, 0.6, 0.2))
+    text(str(lvl) if el < 3.5 else p.get("arrive", "G"), 540, 545, 64, (1, 0.6, 0.2))
     rrect(800, 950, 70, 140, 14, (0.35, 0.37, 0.42)); circ(835, 995, 18, (1, 0.6, 0.2), 0.95); circ(835, 1050, 18, (0.6, 0.6, 0.6))
     op = min(1, max(0, (el - p.get("open_at", 4.0)) / 1.0))
     if op > 0: lift_doors(330, 620, 420, 800, op)
@@ -168,8 +168,8 @@ def lift_inside(t, el, p):
     cr.set_source(g); cr.paint(); rect(0, 1500, W, 420, (0.3, 0.28, 0.27))
     for i in range(12): rect(70 + i * 82, 280, 6, 1220, (1, 1, 1), 0.06)
     rrect(780, 700, 200, 460, 16, (0.25, 0.27, 0.31))
-    for i, lab in enumerate(["12", "11", "10", "9", "8", "7", "E"]):
-        circ(880, 760 + i * 60, 22, (1, 0.6, 0.2) if lab == "E" else (0.55, 0.57, 0.6)); text(lab, 880, 769 + i * 60, 20, INK)
+    for i, lab in enumerate(["12", "11", "10", "9", "8", "7", "G"]):
+        circ(880, 760 + i * 60, 22, (1, 0.6, 0.2) if lab == "G" else (0.55, 0.57, 0.6)); text(lab, 880, 769 + i * 60, 20, INK)
     rrect(380, 150, 320, 150, 14, (0.02, 0.02, 0.03))
     up = p.get("up", True); s0 = p.get("start_floor", 7)
     num = s0 + int(el * 1.4) * (1 if up else -1); num = min(num, p.get("max_floor", 12)) if up else max(num, 1)
@@ -213,12 +213,12 @@ def phone(t, el, p):
     cr.set_source_rgb(0.03, 0.03, 0.05); cr.paint()
     rrect(200, 1450, 680, 600, 200, INK)
     rrect(270, 330, 540, 1100, 60, (0.08, 0.08, 0.1)); rrect(292, 355, 496, 1050, 44, (0.1, 0.12, 0.2))
-    text(p.get("time", "23:58"), 540, 520, 110, (1, 1, 1)); text(p.get("status", "Kein Netz"), 360, 410, 28, (1, 0.4, 0.4), center=False)
+    text(p.get("time", "23:58"), 540, 520, 110, (1, 1, 1)); text(p.get("status", "No signal"), 360, 410, 28, (1, 0.4, 0.4), center=False)
     at = p.get("appear_at", 2.4)
     if el > at:
         a = min(1, (el - at) / 0.3); yy = 700 - 40 * (1 - a)
         rrect(320, yy, 440, 230, 30, (0.95, 0.95, 0.97), a)
-        text(f"{p.get('sender', 'UNBEKANNT')} · jetzt", 350, yy + 55, 26, (0.4, 0.4, 0.45), a, center=False)
+        text(f"{p.get('sender', 'UNKNOWN')} · now", 350, yy + 55, 26, (0.4, 0.4, 0.45), a, center=False)
         text(p.get("line1", ""), 350, yy + 125, 46, INK, a, center=False); text(p.get("line2", ""), 350, yy + 185, 46, INK, a, center=False)
     g = cairo.RadialGradient(540, 800, 50, 540, 800, 800); g.add_color_stop_rgba(0, 0.4, 0.5, 1, 0.12); g.add_color_stop_rgba(1, 0, 0, 0, 0)
     cr.set_source(g); cr.paint()
@@ -307,7 +307,7 @@ for fi in range(int(TOTAL * FPS)):
     DRAW[s["type"]](t, el, s.get("params", {})); cr.restore()
     if el < 0.25: rect(0, 0, W, H, (0, 0, 0), 1 - el / 0.25)
     if s["type"] not in ("end",):
-        text(P["serie"].upper(), 540, 120, 40, (1, 1, 1), 0.85); text(f"TEIL {P['teil']}", 540, 170, 30, (1, 0.3, 0.3), 0.9)
+        text(P["serie"].upper(), 540, 120, 40, (1, 1, 1), 0.85); text(f"PART {P['teil']}", 540, 170, 30, (1, 0.3, 0.3), 0.9)
         captions(t, sc["words"])
     ff.stdin.write(bytes(surf.get_data()))
 ff.stdin.close(); ff.wait()

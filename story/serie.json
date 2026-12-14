@@ -1,5 +1,5 @@
 {
- "serie": "Das 13. Stockwerk",
+ "serie": "The 13th Floor",
  "held": "Mira K., Büroangestellte, Korallen-Pulli, schwarzer runder Kopf",
  "ton": "Mystery/Grusel, kurze Sätze, jeder Teil endet mit Cliffhanger-Frage",
  "teile": [
@@ -21,5 +21,7 @@
   "Wer war der Kollege im Lift, und was geschah mit ihm?",
   "Warum ist die Zeit eingefroren (23:47)?",
   "Wem gehören die Schritte im Treppenhaus?"
- ]
+ ],
+ "serie_de": "Das 13. Stockwerk",
+ "sprache": "en (ab Teil 2); Zusammenfassungen intern auf Deutsch"
 }

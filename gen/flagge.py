@@ -93,8 +93,8 @@ def frame_base(canvas, pct, pct_col):
     buf[Y0:Y0 + FH, X0:X0 + FW, :3] = canvas
     cr.new_path(); cr.set_source_rgba(1, 1, 1, 0.25); cr.set_line_width(3); cr.rectangle(X0 - 2, Y0 - 2, FW + 4, FH + 4); cr.stroke()
     txt(f"{int(round(pct * 100))}%", W / 2, 520, 120, (*pct_col, 1))
-    txt("PIXEL-FLAGGE: WELCHES LAND?", W / 2, 590, 38, (1, 0.3, 0.35, 1))
-    txt("Errate es vor 100%", W / 2, 400, 36, (1, 1, 1, 0.65), False)
+    txt("PIXEL FLAG: WHICH COUNTRY?", W / 2, 590, 38, (1, 0.3, 0.35, 1))
+    txt("Guess it before 100%", W / 2, 400, 36, (1, 1, 1, 0.65), False)
 
 for (tn, p, tr, lv, ns) in frames:
     frame_base(draw_flag(lv, tn), ns / total_splits * 0.97, (0.85, 0.88, 0.95))

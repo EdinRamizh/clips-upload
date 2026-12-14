@@ -30,10 +30,10 @@ POOL = {
     "giant":     lambda r: r.choice([2.0, 3.0]),                # grössere Kugel = Schaden x Grösse
 }
 def label(k, v):
-    return {"power_mul": f"KRAFT ×{v} PRO EBENE", "power_add": f"KRAFT +{v} PRO EBENE",
-            "balls_add": f"+{v} KUGELN PRO EBENE", "balls_mul": "KUGELN ×2 PRO EBENE",
-            "crit": f"{int(v*100)}% KRIT (×5)", "split": f"{int(v*100)}% TEILUNG",
-            "poison": f"GIFT {v}/S", "speed": f"TEMPO ×{v}", "giant": f"RIESENKUGEL ×{v}"}[k]
+    return {"power_mul": f"POWER ×{v} PER LEVEL", "power_add": f"POWER +{v} PER LEVEL",
+            "balls_add": f"+{v} BALLS PER LEVEL", "balls_mul": "BALLS ×2 PER LEVEL",
+            "crit": f"{int(v*100)}% CRIT (×5)", "split": f"{int(v*100)}% SPLIT",
+            "poison": f"POISON {v}/S", "speed": f"SPEED ×{v}", "giant": f"GIANT BALL ×{v}"}[k]
 
 def random_side(r):
     base = {"n": r.choice([1, 1, 3, 10, 50, 100]), "power": r.choice([1, 2, 5, 10])}
@@ -208,20 +208,20 @@ if __name__ == "__main__" and sys.argv[1] == "render":
         return e
     def fmt(v):
         v = int(v)
-        for unit, d in (("Mrd", 10**9), ("Mio", 10**6)):
-            if v >= d: return f"{v / d:.1f} {unit}"
-        return f"{v:,}".replace(",", "'")
+        for unit, d in (("B", 10**9), ("M", 10**6)):
+            if v >= d: return f"{v / d:.1f}{unit}"
+        return f"{v:,}"
     labels = [[label(k, v) for k, v in c["rules"].items()] for c in cfgs]
     for fi, st in enumerate(states):
         tn = (fi + 1) / FPS
         g = cairo.LinearGradient(0, 0, 0, H); g.add_color_stop_rgb(0, 0.07, 0.03, 0.04); g.add_color_stop_rgb(1, 0.015, 0.015, 0.02)
         cr.set_source(g); cr.paint()
-        txt("WER GEWINNT?", W / 2, 120, 62, (1, 1, 1)); txt("Tipp in die Kommentare", W / 2, 170, 28, (1, 1, 1), 0.6, False)
+        txt("WHO WINS?", W / 2, 120, 62, (1, 1, 1)); txt("Comment your guess", W / 2, 170, 28, (1, 1, 1), 0.6, False)
         fr_hits, fr_br, fr_cr = log[fi]
         for i, (xs, ys, lvl, hpv, power, n, rad) in enumerate(st):
             col = COL[i]; x0, x1 = COLS[i]; xm = (x0 + x1) / 2
-            txt("KUGELN", xm - 95, 235, 20, (1, 1, 1), 0.6); txt(fmt(n), xm - 95, 285, 46, col)
-            txt("KRAFT", xm + 95, 235, 20, (1, 1, 1), 0.6); txt(fmt(power), xm + 95, 285, 46, col)
+            txt("BALLS", xm - 95, 235, 20, (1, 1, 1), 0.6); txt(fmt(n), xm - 95, 285, 46, col)
+            txt("POWER", xm + 95, 235, 20, (1, 1, 1), 0.6); txt(fmt(power), xm + 95, 285, 46, col)
             for li, lab in enumerate(labels[i]):
                 e = txt(lab, xm, 340 + li * 40, 24, col, 0.95)
             cr.new_path(); cr.set_line_width(4); cr.set_source_rgba(*col, 0.9); cr.rectangle(x0, TOP, x1 - x0, FIN - TOP); cr.stroke()
@@ -244,7 +244,7 @@ if __name__ == "__main__" and sys.argv[1] == "render":
                 if 0 <= age < 0.4:
                     cr.set_source_rgba(*col, 0.6 * (1 - age / 0.4)); cr.rectangle(x0, WALL_Y[bl_] - 30 * (1 + age * 4), x1 - x0, 60 * (1 + age * 4)); cr.fill()
             if fr_cr[i]:
-                txt("KRIT!", xm, (WALL_Y[min(lvl, LEVELS - 1)] if lvl < LEVELS else FIN) - 40, 40, (1, 0.85, 0.2), 0.9)
+                txt("CRIT!", xm, (WALL_Y[min(lvl, LEVELS - 1)] if lvl < LEVELS else FIN) - 40, 40, (1, 0.85, 0.2), 0.9)
             if n <= 30:
                 for xx_, yy_ in zip(xs, ys):
                     gg = cairo.RadialGradient(xx_, yy_, 0, xx_, yy_, rad * 4); gg.add_color_stop_rgba(0, *BALLC[i], 0.5); gg.add_color_stop_rgba(1, *BALLC[i], 0)
@@ -253,12 +253,12 @@ if __name__ == "__main__" and sys.argv[1] == "render":
             rr = rad if n <= 30 else rad * 0.75
             for xx_, yy_ in zip(xs, ys): cr.new_sub_path(); cr.arc(xx_, yy_, rr, 0, 6.283)
             cr.fill()
-            txt(f"EBENE {min(lvl, LEVELS)}/{LEVELS}", xm, FIN + 85, 28, col, 0.8)
+            txt(f"LEVEL {min(lvl, LEVELS)}/{LEVELS}", xm, FIN + 85, 28, col, 0.8)
         if winner is not None and tn >= t_win:
             a = min(1, (tn - t_win) / 0.3)
             cr.set_source_rgba(0, 0, 0, 0.65 * a); cr.rectangle(0, 860, W, 260); cr.fill()
-            txt(f"{'WEISS' if winner == 0 else 'ROT'} GEWINNT!", W / 2, 1010, 84, COL[winner], a)
-            txt("Hattest du recht?", W / 2, 1075, 34, (1, 1, 1), 0.8 * a, False)
+            txt(f"{'WHITE' if winner == 0 else 'RED'} WINS!", W / 2, 1010, 84, COL[winner], a)
+            txt("Were you right?", W / 2, 1075, 34, (1, 1, 1), 0.8 * a, False)
         ff.stdin.write(bytes(surf.get_data()))
     ff.stdin.close(); ff.wait()
     dur = len(states) / FPS + 0.3; audio = np.zeros(int(dur * SR))
