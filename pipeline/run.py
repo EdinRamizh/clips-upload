@@ -6,7 +6,8 @@ Aufruf:    python3 pipeline/run.py [--max N] [--dry]
 Ablauf
  1. Bereits gepostete Videos (alle Kanäle 'sent'/'error') aus state + media-Branch entfernen
  2. Pro Kanal zählen, wie viele Posts geplant sind -> bis auf ZIEL (10, Gratis-Limit) auffüllen
- 3. Formate im Wechsel erzeugen; fälliger Story-Teil (story/teile/teil_NN.json) kommt zuerst
+ 3. Zuerst offene Clips aus state/clips.json (Dateien auf Branch "clips"); erst wenn keine mehr offen sind:
+    Formate im Wechsel erzeugen, fälliger Story-Teil (story/teile/teil_NN.json) kommt zuerst
  4. Jedes Video auf >= 61 s bringen (gen/mindestlaenge.py)
  5. media-Branch neu schreiben (nur noch offene Videos), Force-Push -> öffentliche Raw-Links
  6. Pro Video und Kanal createPost(addToQueue) -> Buffer postet zu den Slot-Zeiten
@@ -19,6 +20,8 @@ GEN = os.path.join(REPO, "gen")
 STATE_P = os.path.join(REPO, "state", "state.json")
 OWNER_REPO = "EdinRamizh/clips-upload"
 RAW = f"https://raw.githubusercontent.com/{OWNER_REPO}/media/"
+RAW_CLIPS = f"https://raw.githubusercontent.com/{OWNER_REPO}/clips/"
+CLIPS_P = os.path.join(REPO, "state", "clips.json")
 ORG = "6b1ef59cf4d9d5b488299753"
 ZIEL = 10
 KEY = os.environ.get("BUFFER_API_KEY", "").strip()
@@ -48,6 +51,10 @@ def gql(q, v=None):
 def load_state():
     if os.path.exists(STATE_P): return json.load(open(STATE_P))
     return {"pending": {}, "used": {"land": [], "flagge": []}, "counter": 0, "story_posted": [], "history": []}
+def load_clips():
+    return json.load(open(CLIPS_P)) if os.path.exists(CLIPS_P) else {"clips": []}
+def save_clips(c):
+    json.dump(c, open(CLIPS_P, "w"), ensure_ascii=False, indent=1)
 def save_state(s):
     os.makedirs(os.path.dirname(STATE_P), exist_ok=True); json.dump(s, open(STATE_P, "w"), ensure_ascii=False, indent=1)
 
@@ -76,7 +83,11 @@ def scheduled_count(cid):
 def make(fmt, st, out_dir, idx):
     seed = random.randrange(10**6); stamp = datetime.datetime.now().strftime("%Y%m%d_%H%M")
     raw = os.path.join(out_dir, f"raw_{idx}.mp4")
-    if fmt == "land":
+    if fmt.startswith("clip:"):
+        cid = fmt.split(":", 1)[1]; c = next(x for x in load_clips()["clips"] if x["id"] == cid)
+        urllib.request.urlretrieve(RAW_CLIPS + cid + ".mp4", raw)
+        cap = c["caption"]; title = (c["titel"][:90] + " #shorts"); name = f"clip_{cid}"
+    elif fmt == "land":
         L = json.load(open(os.path.join(REPO, "data", "laender.json")))
         free = [x for x in L if x["iso3"] not in st["used"]["land"]] or L
         c = random.choice(free); st["used"]["land"] = (st["used"]["land"] + [c["iso3"]])[-60:]
@@ -110,7 +121,8 @@ def make(fmt, st, out_dir, idx):
         title = f"{P['serie']} – Teil {P['teil']} 😳 #shorts"; name = f"story_teil{P['teil']:02d}"
     final = os.path.join(out_dir, f"{stamp}_{idx:02d}_{name}.mp4")
     sh([sys.executable, os.path.join(GEN, "mindestlaenge.py"), raw, final, "61"])
-    return {"file": os.path.basename(final), "path": final, "caption": cap, "title": title, "format": fmt.split(":")[0]}
+    return {"file": os.path.basename(final), "path": final, "caption": cap, "title": title, "format": fmt.split(":")[0],
+            "clip_id": fmt.split(":", 1)[1] if fmt.startswith("clip:") else None}
 
 def queue(item, chans):
     url = RAW + item["file"]; ids = {}
@@ -164,6 +176,11 @@ def main():
         sts = [post_status(pid) for pid in info["posts"].values()]
         if all(s in ("sent", "error", "missing") for s in sts):
             done.append(f); st["history"].append({"file": f, "status": sts, "at": time.strftime("%Y-%m-%d %H:%M")})
+            if info.get("format") == "clip":
+                cl = load_clips()
+                for c in cl["clips"]:
+                    if c.get("datei") == f: c["status"] = "gepostet"
+                save_clips(cl)
             del st["pending"][f]
     st["history"] = st["history"][-300:]
     log("fertig gepostet & entfernt:", len(done))
@@ -177,7 +194,10 @@ def main():
     nxt = max(st["story_posted"] or [0]) + 1
     part = os.path.join(REPO, "story", "teile", f"teil_{nxt:02d}.json")
     today = time.strftime("%Y-%m-%d")
-    if need and os.path.exists(part) and st.get("story_day") != today:
+    clips = load_clips()
+    offen = [c["id"] for c in clips["clips"] if c.get("status") == "offen"]
+    plan += ["clip:" + cid for cid in offen[:need]]          # eigene Clips haben Vorrang
+    if len(plan) < need and os.path.exists(part) and st.get("story_day") != today:
         plan.append("story:" + part)
     while len(plan) < need:
         plan.append(ROTATION[st["counter"] % len(ROTATION)]); st["counter"] += 1
@@ -199,6 +219,10 @@ def main():
     for it in items:
         log("Buffer:", it["file"]); ids = queue(it, chans)
         st["pending"][it["file"]] = {"posts": ids, "format": it["format"], "created": time.strftime("%Y-%m-%d %H:%M")}
+        if it["format"] == "clip" and ids:
+            for c in clips["clips"]:
+                if c["id"] == it["clip_id"]: c["status"] = "eingereiht"; c["datei"] = it["file"]
+            save_clips(clips)
         if it["format"] == "story":
             st["story_posted"].append(nxt); st["story_day"] = today
     save_state(st)

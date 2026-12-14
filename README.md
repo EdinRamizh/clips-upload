@@ -21,7 +21,8 @@ BUFFER_API_KEY=... python3 pipeline/run.py
 ```
 1. Gepostete Videos aus `state/state.json` + Branch `media` entfernen
 2. Buffer-Warteschlange je Kanal auf 10 auffüllen (Gratis-Limit)
-3. Fälliger Story-Teil (max. 1 pro Tag) + Simulationsformate im Wechsel
+3. **Zuerst offene Clips** aus `state/clips.json` (Reihenfolge der Liste). Erst wenn keiner mehr offen ist:
+   fälliger Story-Teil (max. 1 pro Tag) + Simulationsformate im Wechsel
 4. Videos auf Branch `media` (Force-Push, keine Historie) → Raw-Links für Buffer
 5. `addToQueue` → Buffer postet zu den Slot-Zeiten
 
@@ -35,3 +36,11 @@ Wenn nicht, nächsten Teil schreiben:
 - Stimmen: Erzähler `de-DE-FlorianMultilingualNeural` (Feld "voice" im Teil). Unheimliche Figur, Nachrichten,
   Stimmen hinter Türen: eigene Szene mit `"voice": "de-DE-KillianNeural"` (mind. 1–2 solche Szenen pro Teil)
 - Danach Zusammenfassung in `serie.json` ergänzen
+
+## Clips aus eigenen Videos (Vorrang)
+- `state/clips.json`: Liste der Clips mit Caption und Status `offen` → `eingereiht` → `gepostet`
+- Die Videodateien liegen auf Branch `clips` (`<clip_id>.mp4`, 1080×1920, 30 fps, komprimiert)
+- Neue Clips (z. B. aus OpusClip): HD exportieren, komprimieren
+  (`ffmpeg -i in.mp4 -vf fps=30 -c:v libx264 -preset veryfast -crf 23 -maxrate 4M -bufsize 8M -c:a aac -b:a 128k out.mp4`),
+  auf Branch `clips` legen und mit Status `offen` in `state/clips.json` eintragen
+- Clips unter 61 s werden wie alle Videos mit `gen/mindestlaenge.py` wiederholt
