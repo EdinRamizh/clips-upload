@@ -13,7 +13,7 @@ Ablauf
  6. Pro Video und Kanal createPost(addToQueue) -> Buffer postet zu den Slot-Zeiten
  7. state/state.json auf main committen
 """
-import json, os, random, subprocess, sys, time, urllib.request, datetime, shutil, glob
+import json, os, re, random, subprocess, sys, time, urllib.request, datetime, shutil, glob
 
 REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 GEN = os.path.join(REPO, "gen")
@@ -79,6 +79,16 @@ def scheduled_count(cid):
         if not d["posts"]["pageInfo"]["hasNextPage"]: return n
         after = d["posts"]["pageInfo"]["endCursor"]
 
+# ---------- Hashtags ----------
+def tagged(text, genre):
+    """Hashtags in text durch die meistgenutzten des Genres (data/hashtags.json) ersetzen."""
+    H = json.load(open(os.path.join(REPO, "data", "hashtags.json")))
+    body = re.sub(r"\s*#[\w\u00C0-\u017F]+", "", text).rstrip()
+    tags = []
+    for t in H.get(genre, []) + H.get("basis", []):
+        if t.lower() not in [x.lower() for x in tags]: tags.append(t)
+    return body + "\n" + " ".join(tags)
+
 # ---------- Erzeugen ----------
 def make(fmt, st, out_dir, idx):
     seed = random.randrange(10**6); stamp = datetime.datetime.now().strftime("%Y%m%d_%H%M")
@@ -86,7 +96,7 @@ def make(fmt, st, out_dir, idx):
     if fmt.startswith("clip:"):
         cid = fmt.split(":", 1)[1]; c = next(x for x in load_clips()["clips"] if x["id"] == cid)
         urllib.request.urlretrieve(RAW_CLIPS + cid + ".mp4", raw)
-        cap = c["caption"]; title = (c["titel"][:90] + " #shorts"); name = f"clip_{cid}"
+        cap = tagged(c["caption"], c.get("genre", load_clips().get("genre", "essen"))); title = (c["titel"][:90] + " #shorts"); name = f"clip_{cid}"
     elif fmt == "land":
         L = json.load(open(os.path.join(REPO, "data", "laender.json")))
         free = [x for x in L if x["iso3"] not in st["used"]["land"]] or L
@@ -119,6 +129,7 @@ def make(fmt, st, out_dir, idx):
         sh([sys.executable, os.path.join(GEN, "story.py"), part, raw])
         cap = f"{P['serie']} – Part {P['teil']} 😳 Follow for part {P['teil'] + 1}!\n#story #mystery #animation #series #creepy"
         title = f"{P['serie']} – Part {P['teil']} 😳 #shorts"; name = f"story_teil{P['teil']:02d}"
+    if not fmt.startswith("clip:"): cap = tagged(cap, fmt.split(":")[0])
     final = os.path.join(out_dir, f"{stamp}_{idx:02d}_{name}.mp4")
     sh([sys.executable, os.path.join(GEN, "mindestlaenge.py"), raw, final, "61"])
     return {"file": os.path.basename(final), "path": final, "caption": cap, "title": title, "format": fmt.split(":")[0],

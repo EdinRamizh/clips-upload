@@ -1,0 +1,10 @@
+{
+ "hinweis": "Meistgenutzte Hashtags je Genre. Werden von pipeline/run.py an jede Caption gehängt (alte Hashtags in der Caption werden ersetzt). 'basis' kommt immer dazu.",
+ "basis": ["#fyp", "#viral", "#foryou"],
+ "rennen": ["#satisfying", "#oddlysatisfying", "#simulation", "#marblerace", "#physics"],
+ "land": ["#geography", "#quiz", "#geographyquiz", "#maps", "#countries"],
+ "flagge": ["#flags", "#flagquiz", "#geography", "#quiz", "#countries"],
+ "ringe": ["#satisfying", "#oddlysatisfying", "#asmr", "#music", "#bouncingball"],
+ "story": ["#horror", "#scary", "#storytime", "#creepy", "#animation"],
+ "essen": ["#food", "#foodie", "#spicy", "#mukbang", "#foodtiktok"]
+}

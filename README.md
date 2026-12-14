@@ -48,3 +48,8 @@ Wenn nicht, nächsten Teil schreiben:
   (`ffmpeg -i in.mp4 -vf fps=30 -c:v libx264 -preset veryfast -crf 23 -maxrate 4M -bufsize 8M -c:a aac -b:a 128k out.mp4`),
   auf Branch `clips` legen und mit Status `offen` in `state/clips.json` eintragen
 - Clips unter 61 s werden wie alle Videos mit `gen/mindestlaenge.py` wiederholt
+
+## Hashtags
+Jede Caption bekommt automatisch die meistgenutzten Hashtags ihres Genres aus `data/hashtags.json`
+(plus `basis`: #fyp #viral #foryou). Hashtags in Captions/`clips.json` werden dabei ersetzt.
+Clips: Genre über Feld `genre` am Clip oder oben in `state/clips.json` (Standard `essen`).
