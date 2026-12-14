@@ -10,12 +10,16 @@
   {
    "teil": 2,
    "zusammenfassung": "Mira findet Zimmer 1307 mit ihrem eigenen Namen auf dem Schild. Nachricht: 'Du hast es vergessen.' Es klopft von innen, die Tür öffnet sich: dahinter ihr eigenes Büro, Uhr wieder 23:47. Sie flieht übers Treppenhaus, aber jede Tür trägt die Nummer 13."
+  },
+  {
+   "teil": 3,
+   "zusammenfassung": "Schritte und eine Stimme im Treppenhaus ('Bleib, wo du bist'). Mira flieht durch eine 13er-Tür zurück in den Flur, wo der Lift wartet. Er fährt nach unten und bleibt im Dunkeln zwischen zwei Stockwerken stehen. Nachricht: 'Du warst schon einmal hier. Vor genau einem Jahr.' Mira erinnert sich an einen Kollegen, der mit ihr in den Lift stieg und nie wieder herauskam."
   }
  ],
  "offene_fragen": [
   "Wer schreibt die Nachrichten?",
-  "Was hat Mira vergessen?",
+  "Wer war der Kollege im Lift, und was geschah mit ihm?",
   "Warum ist die Zeit eingefroren (23:47)?",
-  "War Mira schon einmal hier?"
+  "Wem gehören die Schritte im Treppenhaus?"
  ]
 }
