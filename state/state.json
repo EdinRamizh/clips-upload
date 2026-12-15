@@ -1,23 +1,5 @@
 {
  "pending": {
-  "20261214_1050_03_clip_RDAOoF2AAG.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b1fbc13ec15a6402f167db9",
-    "6b1ef6c9ce80d47a49a230ba": "6b1fbc136f0b790b1df7441c",
-    "6b1ef6a0ce80d47a49a22f51": "6b1fbc13ec15a6402f167dbb"
-   },
-   "format": "clip",
-   "created": "2026-12-14 10:51"
-  },
-  "20261214_1050_04_clip_D7BpHlsg5b.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b1fbc14ec15a6402f167dbd",
-    "6b1ef6c9ce80d47a49a230ba": "6b1fbc14393dc6031be39686",
-    "6b1ef6a0ce80d47a49a22f51": "6b1fbc15ec15a6402f16809b"
-   },
-   "format": "clip",
-   "created": "2026-12-14 10:51"
-  },
   "20261214_1250_00_clip_x8dHSYX2z2.mp4": {
    "posts": {
     "6b1efc10ce80d47a49a29413": "6b1fd83248491a1b49a6603f",
@@ -89,6 +71,24 @@
    },
    "format": "clip",
    "created": "2026-12-14 20:52"
+  },
+  "20261215_0450_00_clip_jFAARTKLHv.mp4": {
+   "posts": {
+    "6b1efc10ce80d47a49a29413": "6b20b92cd80f7d0390306759",
+    "6b1ef6c9ce80d47a49a230ba": "6b20b92c68aa17b8659858b0",
+    "6b1ef6a0ce80d47a49a22f51": "6b20b92df0389ed5ed41799d"
+   },
+   "format": "clip",
+   "created": "2026-12-15 04:51"
+  },
+  "20261215_0450_01_clip_jPrkz59JVK.mp4": {
+   "posts": {
+    "6b1efc10ce80d47a49a29413": "6b20b92d832793e4d40d7b9d",
+    "6b1ef6c9ce80d47a49a230ba": "6b20b92e832793e4d40d7ba5",
+    "6b1ef6a0ce80d47a49a22f51": "6b20b92e68aa17b8659858b3"
+   },
+   "format": "clip",
+   "created": "2026-12-15 04:51"
   }
  },
  "used": {
@@ -222,6 +222,24 @@
     "sent"
    ],
    "at": "2026-12-14 20:50"
+  },
+  {
+   "file": "20261214_1050_03_clip_RDAOoF2AAG.mp4",
+   "status": [
+    "error",
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-15 04:50"
+  },
+  {
+   "file": "20261214_1050_04_clip_D7BpHlsg5b.mp4",
+   "status": [
+    "error",
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-15 04:50"
   }
  ],
  "story_day": "2026-12-13"
