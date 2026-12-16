@@ -6,5 +6,6 @@
  "flagge": ["#flags", "#flagquiz", "#geography", "#quiz", "#countries"],
  "ringe": ["#satisfying", "#oddlysatisfying", "#asmr", "#music", "#bouncingball"],
  "story": ["#horror", "#scary", "#storytime", "#creepy", "#animation"],
- "essen": ["#food", "#foodie", "#spicy", "#mukbang", "#foodtiktok"]
+ "essen": ["#food", "#foodie", "#spicy", "#mukbang", "#foodtiktok"],
+ "talk": ["#comedy", "#funny", "#lustig", "#podcast", "#deutsch"]
 }
