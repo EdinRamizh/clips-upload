@@ -1,50 +1,5 @@
 {
  "pending": {
-  "20261215_1250_04_clip_G5KLZ7Bsqa.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b2129d9c4522cd6ff045189",
-    "6b1ef6c9ce80d47a49a230ba": "6b2129d9189bd94cb90e84d1",
-    "6b1ef6a0ce80d47a49a22f51": "6b2129da1900d488d19c3858"
-   },
-   "format": "clip",
-   "created": "2026-12-15 12:51"
-  },
-  "20261215_2050_00_clip_VmEbNE4APw.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b219a6c4a64895771eb5fcc",
-    "6b1ef6c9ce80d47a49a230ba": "6b219a6d653045a6cdc2b328",
-    "6b1ef6a0ce80d47a49a22f51": "6b219a6e62f2d14a9bfce138"
-   },
-   "format": "clip",
-   "created": "2026-12-15 20:52"
-  },
-  "20261215_2050_01_clip_0VwEY2LC6H.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b219a6f4a64895771eb5ff6",
-    "6b1ef6c9ce80d47a49a230ba": "6b219a70c91e8ca8224150ed",
-    "6b1ef6a0ce80d47a49a22f51": "6b219a705356aafa371e81e5"
-   },
-   "format": "clip",
-   "created": "2026-12-15 20:52"
-  },
-  "20261215_2050_02_clip_66SbQgeNfy.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b219a72c91e8ca822415261",
-    "6b1ef6c9ce80d47a49a230ba": "6b219a729f30ec2de908a417",
-    "6b1ef6a0ce80d47a49a22f51": "6b219a725356aafa371e81f5"
-   },
-   "format": "clip",
-   "created": "2026-12-15 20:52"
-  },
-  "20261215_2050_03_clip_iNWuUEkF1z.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b219a74653045a6cdc2b54d",
-    "6b1ef6c9ce80d47a49a230ba": "6b219a74653045a6cdc2b58a",
-    "6b1ef6a0ce80d47a49a22f51": "6b219a749f30ec2de908a497"
-   },
-   "format": "clip",
-   "created": "2026-12-15 20:52"
-  },
   "20261215_2050_04_clip_nHuFNIG86q.mp4": {
    "posts": {
     "6b1efc10ce80d47a49a29413": "6b219a764a64895771eb6096",
@@ -89,21 +44,69 @@
    },
    "format": "clip",
    "created": "2026-12-16 04:51"
+  },
+  "20261216_1250_00_clip_k4Cg3iXlfV.mp4": {
+   "posts": {
+    "6b1efc10ce80d47a49a29413": "6b227bd041a6a8b0dcfe9ff4",
+    "6b1ef6c9ce80d47a49a230ba": "6b227bd1b0e87a7d3af7d50c",
+    "6b1ef6a0ce80d47a49a22f51": "6b227bd25baeb8004f85c540"
+   },
+   "format": "clip",
+   "created": "2026-12-16 12:53"
+  },
+  "20261216_1250_01_story_teil02.mp4": {
+   "posts": {
+    "6b1efc10ce80d47a49a29413": "6b227bd2e04d59e611479c8a",
+    "6b1ef6c9ce80d47a49a230ba": "6b227bd3bed70e7abdd4402a",
+    "6b1ef6a0ce80d47a49a22f51": "6b227bd349baafa0cb89186e"
+   },
+   "format": "story",
+   "created": "2026-12-16 12:53"
+  },
+  "20261216_1251_02_land_fra.mp4": {
+   "posts": {
+    "6b1efc10ce80d47a49a29413": "6b227bd45baeb8004f85cb26",
+    "6b1ef6c9ce80d47a49a230ba": "6b227bd441a6a8b0dcfe9ff8",
+    "6b1ef6a0ce80d47a49a22f51": "6b227bd5b0e87a7d3af7d9c4"
+   },
+   "format": "land",
+   "created": "2026-12-16 12:53"
+  },
+  "20261216_1252_03_ringe_fuer_elise.mp4": {
+   "posts": {
+    "6b1efc10ce80d47a49a29413": "6b227bd549baafa0cb8918aa",
+    "6b1ef6c9ce80d47a49a230ba": "6b227bd6e04d59e61147a04f",
+    "6b1ef6a0ce80d47a49a22f51": "6b227bd7bed70e7abdd444d6"
+   },
+   "format": "ringe",
+   "created": "2026-12-16 12:53"
+  },
+  "20261216_1253_04_flagge_fr.mp4": {
+   "posts": {
+    "6b1efc10ce80d47a49a29413": "6b227bd741a6a8b0dcfe9ffb",
+    "6b1ef6c9ce80d47a49a230ba": "6b227bd949baafa0cb8918ae",
+    "6b1ef6a0ce80d47a49a22f51": "6b227bd95baeb8004f85ccc1"
+   },
+   "format": "flagge",
+   "created": "2026-12-16 12:54"
   }
  },
  "used": {
   "land": [
    "ETH",
-   "PAK"
+   "PAK",
+   "FRA"
   ],
   "flagge": [
    "me",
-   "sa"
+   "sa",
+   "fr"
   ]
  },
- "counter": 9,
+ "counter": 12,
  "story_posted": [
-  1
+  1,
+  2
  ],
  "history": [
   {
@@ -366,7 +369,53 @@
     "sent"
    ],
    "at": "2026-12-16 04:50"
+  },
+  {
+   "file": "20261215_1250_04_clip_G5KLZ7Bsqa.mp4",
+   "status": [
+    "error",
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-16 12:50"
+  },
+  {
+   "file": "20261215_2050_00_clip_VmEbNE4APw.mp4",
+   "status": [
+    "sent",
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-16 12:50"
+  },
+  {
+   "file": "20261215_2050_01_clip_0VwEY2LC6H.mp4",
+   "status": [
+    "error",
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-16 12:50"
+  },
+  {
+   "file": "20261215_2050_02_clip_66SbQgeNfy.mp4",
+   "status": [
+    "error",
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-16 12:50"
+  },
+  {
+   "file": "20261215_2050_03_clip_iNWuUEkF1z.mp4",
+   "status": [
+    "error",
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-16 12:50"
   }
  ],
- "story_day": "2026-12-13"
+ "story_day": "2026-12-16",
+ "mel_i": 0
 }
