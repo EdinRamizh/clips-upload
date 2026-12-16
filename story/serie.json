@@ -14,11 +14,16 @@
   {
    "teil": 3,
    "zusammenfassung": "Schritte und eine Stimme im Treppenhaus ('Bleib, wo du bist'). Mira flieht durch eine 13er-Tür zurück in den Flur, wo der Lift wartet. Er fährt nach unten und bleibt im Dunkeln zwischen zwei Stockwerken stehen. Nachricht: 'Du warst schon einmal hier. Vor genau einem Jahr.' Mira erinnert sich an einen Kollegen, der mit ihr in den Lift stieg und nie wieder herauskam."
+  },
+  {
+   "teil": 4,
+   "zusammenfassung": "Mira erinnert sich an den Namen: Daniel aus der Buchhaltung, der immer lange arbeitete. Der Lift fährt wieder hoch, Nachricht: 'Er wartet immer noch auf dich, Mira.' Anzeige rot: 13. Am Ende des dunklen Flurs eine Tür mit Schild 'DANIEL R.' – von innen klopft es, eine Stimme fleht: 'Mira? Bist du das? Lass mich raus.'"
   }
  ],
  "offene_fragen": [
   "Wer schreibt die Nachrichten?",
-  "Wer war der Kollege im Lift, und was geschah mit ihm?",
+  "Ist wirklich Daniel hinter der Tür – oder etwas anderes?",
+  "Was geschah vor einem Jahr im Lift?",
   "Warum ist die Zeit eingefroren (23:47)?",
   "Wem gehören die Schritte im Treppenhaus?"
  ],

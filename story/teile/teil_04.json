@@ -1,0 +1,137 @@
+{
+ "serie": "The 13th Floor",
+ "teil": 4,
+ "voice": "en-US-AndrewMultilingualNeural",
+ "held": {
+  "name": "Mira",
+  "farbe": "e85d4a"
+ },
+ "scenes": [
+  {
+   "type": "text",
+   "text": "Previously: The elevator stopped in the dark. And Mira remembered a coworker who stepped in with her one year ago. And never came out.",
+   "params": {
+    "lines": [
+     "PREVIOUSLY",
+     "ON..."
+    ],
+    "colors": [
+     "ffffff",
+     "ff4040"
+    ]
+   }
+  },
+  {
+   "type": "display",
+   "text": "His name came back to her first. Daniel. Daniel from accounting. He always worked late. Just like her.",
+   "params": {
+    "big": "?",
+    "sub": "FLOOR",
+    "q": "DANIEL"
+   }
+  },
+  {
+   "type": "lift_inside",
+   "text": "Then the elevator moved again. But not down. Slowly, it started to climb. Mira pressed every button. Nothing happened.",
+   "params": {
+    "start_floor": 9,
+    "up": true,
+    "shock_at": 99
+   }
+  },
+  {
+   "type": "phone",
+   "text": "Her phone buzzed. One new message. No sender.",
+   "params": {
+    "time": "23:47",
+    "appear_at": 99,
+    "line1": "",
+    "line2": ""
+   },
+   "sfx": [
+    "ding@1.0"
+   ]
+  },
+  {
+   "type": "phone",
+   "voice": "en-US-ChristopherNeural",
+   "text": "He is still waiting for you, Mira.",
+   "params": {
+    "time": "23:47",
+    "sender": "UNKNOWN",
+    "appear_at": 0.2,
+    "line1": "He is still",
+    "line2": "waiting for you."
+   },
+   "sfx": [
+    "boom@0.1"
+   ]
+  },
+  {
+   "type": "display",
+   "text": "Ten. Eleven. Twelve. The numbers stopped. And then the display turned red.",
+   "params": {
+    "big": "13",
+    "sub": "FLOOR",
+    "q": "AGAIN"
+   },
+   "sfx": [
+    "boom@3.0"
+   ]
+  },
+  {
+   "type": "lift_outside",
+   "text": "With a soft ding, the doors slid open. The hallway was dark. Only one light was on.",
+   "params": {
+    "from_floor": 12,
+    "arrive": "13",
+    "open_at": 2.5
+   },
+   "sfx": [
+    "ding@2.5"
+   ]
+  },
+  {
+   "type": "corridor",
+   "text": "Mira walked toward it. Step by step. The carpet swallowed every sound. The light was shining above a single door at the very end of the hallway."
+  },
+  {
+   "type": "door",
+   "text": "There was a name on the sign. Not hers this time. Daniel R. Accounting. And then, from inside, someone knocked.",
+   "params": {
+    "sign": "DANIEL R.",
+    "eyes": "shock"
+   },
+   "sfx": [
+    "knock@4.0"
+   ]
+  },
+  {
+   "type": "door",
+   "voice": "en-US-ChristopherNeural",
+   "text": "Mira? Is that you? Please. Let me out.",
+   "params": {
+    "sign": "DANIEL R.",
+    "eyes": "shock"
+   },
+   "sfx": [
+    "knock@0.2",
+    "knock@1.6"
+   ]
+  },
+  {
+   "type": "end",
+   "text": "Is Daniel really behind that door? Or something else? Follow so you don't miss part five.",
+   "params": {
+    "l1": "IS IT",
+    "l2": "DANIEL?",
+    "l3": "PART 5 COMING",
+    "l4": "Follow so you don't miss it"
+   },
+   "sfx": [
+    "boom@0"
+   ]
+  }
+ ],
+ "sprache": "en"
+}
