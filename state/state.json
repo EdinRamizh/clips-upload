@@ -1,59 +1,5 @@
 {
  "pending": {
-  "20261216_2057_04_clip_dxtuwK0JGp.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b22ed5b3fa8ea8f4f469cf1",
-    "6b1ef6c9ce80d47a49a230ba": "6b22ed5cc1701d6494a2cac1",
-    "6b1ef6a0ce80d47a49a22f51": "6b22ed5c5ee1b74468d555e7"
-   },
-   "format": "clip",
-   "created": "2026-12-16 20:58"
-  },
-  "20261216_2057_05_clip_loR7EKHqxX.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b22ed5d6cc3958aef07efc9",
-    "6b1ef6c9ce80d47a49a230ba": "6b22ed5ec1701d6494a2cae0",
-    "6b1ef6a0ce80d47a49a22f51": "6b22ed5ec1701d6494a2cae1"
-   },
-   "format": "clip",
-   "created": "2026-12-16 20:58"
-  },
-  "20261216_2057_06_clip_sR1aZZ3ort.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b22ed5fc1701d6494a2cae5",
-    "6b1ef6c9ce80d47a49a230ba": "6b22ed6073b7df8d0896c9a4",
-    "6b1ef6a0ce80d47a49a22f51": "6b22ed6073b7df8d0896c9a7"
-   },
-   "format": "clip",
-   "created": "2026-12-16 20:58"
-  },
-  "20261217_0450_00_clip_dhgprP6L0u.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b235c20df101201b0cf22ab",
-    "6b1ef6c9ce80d47a49a230ba": "6b235c20b22d0a9fb2452faa",
-    "6b1ef6a0ce80d47a49a22f51": "6b235c214de1011d29f5532b"
-   },
-   "format": "clip",
-   "created": "2026-12-17 04:50"
-  },
-  "20261217_0450_01_clip_HAHVr1AFnx.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b235c217f34d5a51fd2c1b4",
-    "6b1ef6c9ce80d47a49a230ba": "6b235c22b22d0a9fb2452fab",
-    "6b1ef6a0ce80d47a49a22f51": "6b235c22df101201b0cf22ae"
-   },
-   "format": "clip",
-   "created": "2026-12-17 04:50"
-  },
-  "20261217_1250_00_clip_zOPp1rtQPN.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b23ccb94e080d0247796419",
-    "6b1ef6c9ce80d47a49a230ba": "6b23ccba71e42469669046ca",
-    "6b1ef6a0ce80d47a49a22f51": "6b23ccbaa74c78c07885bdfe"
-   },
-   "format": "clip",
-   "created": "2026-12-17 12:51"
-  },
   "20261217_1250_01_clip_GqEdbEJP2D.mp4": {
    "posts": {
     "6b1efc10ce80d47a49a29413": "6b23ccbb4e080d0247796428",
@@ -89,13 +35,68 @@
    },
    "format": "clip",
    "created": "2026-12-17 12:51"
+  },
+  "20261217_2050_00_clip_UY6DW3qOVj.mp4": {
+   "posts": {
+    "6b1efc10ce80d47a49a29413": "6b243e4d14222dcac6281558",
+    "6b1ef6c9ce80d47a49a230ba": "6b243e4e14222dcac6281591",
+    "6b1ef6a0ce80d47a49a22f51": "6b243e4e22e2ae60a185cfa0"
+   },
+   "format": "clip",
+   "created": "2026-12-17 20:55"
+  },
+  "20261217_2050_01_clip_B4P4cebfjV.mp4": {
+   "posts": {
+    "6b1efc10ce80d47a49a29413": "6b243e4fb196dd4b84fa9539",
+    "6b1ef6c9ce80d47a49a230ba": "6b243e508cee44eda41dd13c",
+    "6b1ef6a0ce80d47a49a22f51": "6b243e50b196dd4b84fa953d"
+   },
+   "format": "clip",
+   "created": "2026-12-17 20:56"
+  },
+  "20261217_2050_02_story_teil03.mp4": {
+   "posts": {
+    "6b1efc10ce80d47a49a29413": "6b243e518cee44eda41dd13f",
+    "6b1ef6c9ce80d47a49a230ba": "6b243e5222e2ae60a185d063",
+    "6b1ef6a0ce80d47a49a22f51": "6b243e5214222dcac6281598"
+   },
+   "format": "story",
+   "created": "2026-12-17 20:56"
+  },
+  "20261217_2052_03_rennen.mp4": {
+   "posts": {
+    "6b1efc10ce80d47a49a29413": "6b243e53b196dd4b84fa9a93",
+    "6b1ef6c9ce80d47a49a230ba": "6b243e5480d995fd03b22d33",
+    "6b1ef6a0ce80d47a49a22f51": "6b243e558cee44eda41dd143"
+   },
+   "format": "rennen",
+   "created": "2026-12-17 20:56"
+  },
+  "20261217_2053_04_land_alb.mp4": {
+   "posts": {
+    "6b1efc10ce80d47a49a29413": "6b243e5580d995fd03b22d36",
+    "6b1ef6c9ce80d47a49a230ba": "6b243e5614222dcac62815e2",
+    "6b1ef6a0ce80d47a49a22f51": "6b243e5622e2ae60a185d066"
+   },
+   "format": "land",
+   "created": "2026-12-17 20:56"
+  },
+  "20261217_2054_05_ringe_jingle_bells.mp4": {
+   "posts": {
+    "6b1efc10ce80d47a49a29413": "6b243e578cee44eda41dd1a1",
+    "6b1ef6c9ce80d47a49a230ba": "6b243e5880d995fd03b22e75",
+    "6b1ef6a0ce80d47a49a22f51": "6b243e5880d995fd03b22e76"
+   },
+   "format": "ringe",
+   "created": "2026-12-17 20:56"
   }
  },
  "used": {
   "land": [
    "ETH",
    "PAK",
-   "FRA"
+   "FRA",
+   "ALB"
   ],
   "flagge": [
    "me",
@@ -103,10 +104,11 @@
    "fr"
   ]
  },
- "counter": 12,
+ "counter": 15,
  "story_posted": [
   1,
-  2
+  2,
+  3
  ],
  "history": [
   {
@@ -540,8 +542,62 @@
     "sent"
    ],
    "at": "2026-12-17 12:50"
+  },
+  {
+   "file": "20261216_2057_04_clip_dxtuwK0JGp.mp4",
+   "status": [
+    "error",
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-17 20:50"
+  },
+  {
+   "file": "20261216_2057_05_clip_loR7EKHqxX.mp4",
+   "status": [
+    "error",
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-17 20:50"
+  },
+  {
+   "file": "20261216_2057_06_clip_sR1aZZ3ort.mp4",
+   "status": [
+    "error",
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-17 20:50"
+  },
+  {
+   "file": "20261217_0450_00_clip_dhgprP6L0u.mp4",
+   "status": [
+    "error",
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-17 20:50"
+  },
+  {
+   "file": "20261217_0450_01_clip_HAHVr1AFnx.mp4",
+   "status": [
+    "error",
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-17 20:50"
+  },
+  {
+   "file": "20261217_1250_00_clip_zOPp1rtQPN.mp4",
+   "status": [
+    "error",
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-17 20:50"
   }
  ],
- "story_day": "2026-12-16",
- "mel_i": 0
+ "story_day": "2026-12-17",
+ "mel_i": 1
 }
