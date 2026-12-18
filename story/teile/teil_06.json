@@ -1,0 +1,132 @@
+{
+ "serie": "The 13th Floor",
+ "teil": 6,
+ "voice": "en-US-AndrewMultilingualNeural",
+ "held": {
+  "name": "Mira",
+  "farbe": "e85d4a"
+ },
+ "scenes": [
+  {
+   "type": "text",
+   "text": "Previously: Daniel's door opened on its own. Inside, an office frozen at 23:47. And on his chair, a visitor badge with Mira's face.",
+   "params": {
+    "lines": [
+     "PREVIOUSLY",
+     "ON..."
+    ],
+    "colors": [
+     "ffffff",
+     "ff4040"
+    ]
+   }
+  },
+  {
+   "type": "display",
+   "text": "Mira picked up the badge. Her hands were shaking. On the back, someone had written in red ink. Visitor since last year.",
+   "params": {
+    "big": "365",
+    "sub": "DAYS AS VISITOR",
+    "q": "MIRA K."
+   },
+   "sfx": [
+    "boom@3.0"
+   ]
+  },
+  {
+   "type": "office",
+   "text": "Then the screen on her desk woke up. One unsent email. From Daniel. Dated exactly one year ago.",
+   "params": {
+    "clock": "23:47",
+    "eyes": "shock"
+   },
+   "sfx": [
+    "ding@0.8"
+   ]
+  },
+  {
+   "type": "phone",
+   "voice": "en-US-ChristopherNeural",
+   "text": "Mira, if you read this, don't take the elevator. It only lets one of us leave.",
+   "params": {
+    "time": "23:47",
+    "sender": "DANIEL R.",
+    "status": "Draft",
+    "appear_at": 0.2,
+    "line1": "Don't take",
+    "line2": "the elevator."
+   },
+   "sfx": [
+    "boom@0.1"
+   ]
+  },
+  {
+   "type": "office",
+   "text": "One of us. Mira read the words again and again. If Daniel got out, then who stayed behind? Her chest went cold. She already knew the answer.",
+   "params": {
+    "clock": "23:47"
+   }
+  },
+  {
+   "type": "door",
+   "text": "Behind her, the door slowly closed. The lock clicked. And from the dark hallway, someone knocked. Three times.",
+   "params": {
+    "sign": "MIRA K.",
+    "eyes": "shock"
+   },
+   "sfx": [
+    "knock@1.5",
+    "boom@3.2"
+   ]
+  },
+  {
+   "type": "door",
+   "voice": "en-US-ChristopherNeural",
+   "text": "You finally remember. Welcome back, Mira. You never left.",
+   "params": {
+    "sign": "MIRA K.",
+    "eyes": "shock"
+   },
+   "sfx": [
+    "boom@2.8"
+   ]
+  },
+  {
+   "type": "office",
+   "text": "Then something changed. For the first time all night, the clock on the wall moved. One single minute.",
+   "params": {
+    "clock": "23:48",
+    "eyes": "shock"
+   },
+   "sfx": [
+    "boom@1.5"
+   ]
+  },
+  {
+   "type": "lift_outside",
+   "text": "Far down the hallway, a soft ding. The elevator had arrived. Someone was stepping out onto the thirteenth floor.",
+   "params": {
+    "from_floor": 1,
+    "arrive": "13",
+    "open_at": 3.5
+   },
+   "sfx": [
+    "ding@3.5"
+   ]
+  },
+  {
+   "type": "end",
+   "text": "Time is moving again. So who just came up to the thirteenth floor? Follow so you don't miss part seven.",
+   "params": {
+    "l1": "WHO JUST",
+    "l2": "ARRIVED?",
+    "l3": "PART 7 COMING",
+    "l4": "Follow so you don't miss it"
+   },
+   "sfx": [
+    "boom@0"
+   ]
+  }
+ ],
+ "sprache": "en"
+}
