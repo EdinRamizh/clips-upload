@@ -152,18 +152,32 @@ def queue(item, chans):
 def push_media(keep, new_files):
     d = "/tmp/media_push"; shutil.rmtree(d, ignore_errors=True)
     url = f"https://github.com/{OWNER_REPO}"
-    r = subprocess.run(["git", "clone", "-q", "--depth", "1", "-b", "media", url, d], capture_output=True, text=True)
+    for k in range(4):               # Netz-Aussetzer abfangen
+        shutil.rmtree(d, ignore_errors=True)
+        r = subprocess.run(["git", "clone", "-q", "--depth", "1", "-b", "media", url, d], capture_output=True, text=True)
+        if r.returncode == 0: break
+        time.sleep(15)
     if r.returncode != 0:
+        # nur neu anlegen, wenn media wirklich nicht existiert – sonst gingen offene Videos verloren
+        ls = subprocess.run(["git", "ls-remote", url, "media"], capture_output=True, text=True)
+        if ls.returncode != 0 or ls.stdout.strip(): raise RuntimeError("Klonen von media fehlgeschlagen: " + r.stderr[-300:])
         os.makedirs(d); sh(["git", "init", "-q"], cwd=d); sh(["git", "remote", "add", "origin", url], cwd=d)
+    missing = [f for f in keep if not os.path.exists(os.path.join(d, f))]
+    if missing: log("!! auf media fehlen offene Videos:", missing)
     for f in glob.glob(os.path.join(d, "*")):
         if os.path.basename(f) not in keep: os.remove(f)
     for p in new_files: shutil.copy(p, d)
     sh(["git", "checkout", "-q", "--orphan", "neu"], cwd=d); sh(["git", "add", "-A"], cwd=d)
     sh(["git", "-c", "user.name=Claude", "-c", "user.email=noreply@anthropic.com", "commit", "-qm", "media", "--allow-empty"], cwd=d)
-    subprocess.run(["git", "push", "-q", "-f", "origin", "neu:media"], cwd=d, capture_output=True, text=True)
-    out = subprocess.run(["git", "ls-remote", "origin", "media"], cwd=d, capture_output=True, text=True).stdout
     loc = subprocess.run(["git", "rev-parse", "HEAD"], cwd=d, capture_output=True, text=True).stdout.strip()
-    if loc not in out: raise RuntimeError("Push auf media-Branch fehlgeschlagen")
+    for k in range(4):               # HTTP 502 / RPC failed bei großen Pushes → erneut versuchen
+        r = subprocess.run(["git", "-c", "http.postBuffer=524288000", "push", "-q", "-f", "origin", "neu:media"],
+                           cwd=d, capture_output=True, text=True)
+        out = subprocess.run(["git", "ls-remote", "origin", "media"], cwd=d, capture_output=True, text=True).stdout
+        if loc in out: return
+        log("!! media-Push Versuch", k + 1, "fehlgeschlagen:", r.stderr.strip()[-200:])
+        time.sleep(20 * (k + 1))
+    raise RuntimeError("Push auf media-Branch fehlgeschlagen")
 
 def commit_main(msg):
     """state/ und story/ auf main sichern (Rebase bei Konflikt)."""
