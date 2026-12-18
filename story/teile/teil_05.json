@@ -1,0 +1,131 @@
+{
+ "serie": "The 13th Floor",
+ "teil": 5,
+ "voice": "en-US-AndrewMultilingualNeural",
+ "held": {
+  "name": "Mira",
+  "farbe": "e85d4a"
+ },
+ "scenes": [
+  {
+   "type": "text",
+   "text": "Previously: The elevator took Mira back to the thirteenth floor. At the end of the hallway, a door with Daniel's name. And a voice begging to be let out.",
+   "params": {
+    "lines": [
+     "PREVIOUSLY",
+     "ON..."
+    ],
+    "colors": [
+     "ffffff",
+     "ff4040"
+    ]
+   }
+  },
+  {
+   "type": "door",
+   "text": "Mira froze. Her hand was already on the handle. But something felt wrong. The voice was too calm. Too close.",
+   "params": {
+    "sign": "DANIEL R.",
+    "eyes": "shock"
+   }
+  },
+  {
+   "type": "door",
+   "text": "So she asked the one thing only Daniel would know. What did you always bring me on Fridays?",
+   "params": {
+    "sign": "DANIEL R.",
+    "eyes": "normal"
+   }
+  },
+  {
+   "type": "door",
+   "voice": "en-US-ChristopherNeural",
+   "text": "Nothing, Mira. I never brought you anything. You always forget.",
+   "params": {
+    "sign": "DANIEL R.",
+    "eyes": "shock"
+   },
+   "sfx": [
+    "knock@0.2",
+    "boom@2.5"
+   ]
+  },
+  {
+   "type": "phone",
+   "text": "Her phone lit up again. Same unknown sender. Same frozen time.",
+   "params": {
+    "time": "23:47",
+    "appear_at": 99,
+    "line1": "",
+    "line2": ""
+   },
+   "sfx": [
+    "ding@1.0"
+   ]
+  },
+  {
+   "type": "phone",
+   "voice": "en-US-ChristopherNeural",
+   "text": "Don't open it. Daniel got out a year ago. Something else stayed.",
+   "params": {
+    "time": "23:47",
+    "sender": "UNKNOWN",
+    "appear_at": 0.2,
+    "line1": "Don't open it.",
+    "line2": "Something stayed."
+   },
+   "sfx": [
+    "boom@0.1"
+   ]
+  },
+  {
+   "type": "corridor",
+   "text": "Mira stepped back. The knocking stopped. One by one, the lights in the hallway went out behind her. Only the light above the door was left."
+  },
+  {
+   "type": "door",
+   "text": "Then the handle turned. On its own. Slowly, the door began to open. Warm light spilled into the dark hallway.",
+   "params": {
+    "sign": "DANIEL R.",
+    "open_at": 2.0,
+    "eyes": "shock"
+   },
+   "sfx": [
+    "boom@2.0"
+   ]
+  },
+  {
+   "type": "office",
+   "text": "Inside was an office. Two desks. Two chairs. On one desk, a name tag. Mira K. On the other, a cold cup of coffee. And the clock on the wall said 23:47.",
+   "params": {
+    "clock": "23:47"
+   }
+  },
+  {
+   "type": "display",
+   "text": "And on Daniel's empty chair lay a badge. A visitor badge. With today's date. And her own photo.",
+   "params": {
+    "big": "13",
+    "sub": "VISITOR",
+    "q": "MIRA K."
+   },
+   "sfx": [
+    "boom@3.5"
+   ]
+  },
+  {
+   "type": "end",
+   "text": "If Daniel got out, who has been waiting for Mira all this time? Follow so you don't miss part six.",
+   "params": {
+    "l1": "WHO IS",
+    "l2": "WAITING?",
+    "l3": "PART 6 COMING",
+    "l4": "Follow so you don't miss it"
+   },
+   "sfx": [
+    "boom@0"
+   ]
+  }
+ ],
+ "sprache": "en"
+}

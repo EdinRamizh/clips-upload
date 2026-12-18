@@ -1,32 +1,5 @@
 {
  "pending": {
-  "20261217_1250_01_clip_GqEdbEJP2D.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b23ccbb4e080d0247796428",
-    "6b1ef6c9ce80d47a49a230ba": "6b23ccbcdb27d2eb87f80301",
-    "6b1ef6a0ce80d47a49a22f51": "6b23ccbc4e080d0247796429"
-   },
-   "format": "clip",
-   "created": "2026-12-17 12:51"
-  },
-  "20261217_1250_02_clip_7W5VQpYtTc.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b23ccbdef9a4ad72be4aea9",
-    "6b1ef6c9ce80d47a49a230ba": "6b23ccbe4e080d024779642d",
-    "6b1ef6a0ce80d47a49a22f51": "6b23ccbea74c78c07885c34f"
-   },
-   "format": "clip",
-   "created": "2026-12-17 12:51"
-  },
-  "20261217_1250_03_clip_I00g8otdF2.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b23ccbfa74c78c07885c351",
-    "6b1ef6c9ce80d47a49a230ba": "6b23ccc0ef9a4ad72be4aeb3",
-    "6b1ef6a0ce80d47a49a22f51": "6b23ccc0db27d2eb87f80568"
-   },
-   "format": "clip",
-   "created": "2026-12-17 12:51"
-  },
   "20261217_1250_04_clip_tGrGxdOcYN.mp4": {
    "posts": {
     "6b1efc10ce80d47a49a29413": "6b23ccc1ef9a4ad72be4aeb6",
@@ -89,6 +62,33 @@
    },
    "format": "ringe",
    "created": "2026-12-17 20:56"
+  },
+  "20261218_0454_00_story_teil04.mp4": {
+   "posts": {
+    "6b1efc10ce80d47a49a29413": "6b24af6b1944729d88a90fe2",
+    "6b1ef6c9ce80d47a49a230ba": "6b24af6c51188606e610a0e9",
+    "6b1ef6a0ce80d47a49a22f51": "6b24af6c9ad967ec1eed4c6d"
+   },
+   "format": "story",
+   "created": "2026-12-18 04:58"
+  },
+  "20261218_0455_01_flagge_lv.mp4": {
+   "posts": {
+    "6b1efc10ce80d47a49a29413": "6b24af6d4487d8c9691e317e",
+    "6b1ef6c9ce80d47a49a230ba": "6b24af6dc0c7ba1de1759e89",
+    "6b1ef6a0ce80d47a49a22f51": "6b24af6e9ad967ec1eed4c6f"
+   },
+   "format": "flagge",
+   "created": "2026-12-18 04:58"
+  },
+  "20261218_0455_02_rennen.mp4": {
+   "posts": {
+    "6b1efc10ce80d47a49a29413": "6b24af6efe56bf747ce78a88",
+    "6b1ef6c9ce80d47a49a230ba": "6b24af6ffe56bf747ce78a89",
+    "6b1ef6a0ce80d47a49a22f51": "6b24af6f1944729d88a90ff4"
+   },
+   "format": "rennen",
+   "created": "2026-12-18 04:58"
   }
  },
  "used": {
@@ -101,14 +101,16 @@
   "flagge": [
    "me",
    "sa",
-   "fr"
+   "fr",
+   "lv"
   ]
  },
- "counter": 15,
+ "counter": 17,
  "story_posted": [
   1,
   2,
-  3
+  3,
+  4
  ],
  "history": [
   {
@@ -596,8 +598,35 @@
     "sent"
    ],
    "at": "2026-12-17 20:50"
+  },
+  {
+   "file": "20261217_1250_01_clip_GqEdbEJP2D.mp4",
+   "status": [
+    "error",
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-18 04:54"
+  },
+  {
+   "file": "20261217_1250_02_clip_7W5VQpYtTc.mp4",
+   "status": [
+    "error",
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-18 04:54"
+  },
+  {
+   "file": "20261217_1250_03_clip_I00g8otdF2.mp4",
+   "status": [
+    "error",
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-18 04:54"
   }
  ],
- "story_day": "2026-12-17",
+ "story_day": "2026-12-18",
  "mel_i": 1
 }

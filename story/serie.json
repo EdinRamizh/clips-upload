@@ -18,14 +18,19 @@
   {
    "teil": 4,
    "zusammenfassung": "Mira erinnert sich an den Namen: Daniel aus der Buchhaltung, der immer lange arbeitete. Der Lift fährt wieder hoch, Nachricht: 'Er wartet immer noch auf dich, Mira.' Anzeige rot: 13. Am Ende des dunklen Flurs eine Tür mit Schild 'DANIEL R.' – von innen klopft es, eine Stimme fleht: 'Mira? Bist du das? Lass mich raus.'"
+  },
+  {
+   "teil": 5,
+   "zusammenfassung": "Mira zögert an Daniels Tür und stellt eine Kontrollfrage (was er freitags mitbrachte). Die Stimme antwortet: 'Nichts. Du vergisst immer.' Nachricht: 'Nicht öffnen. Daniel kam vor einem Jahr raus. Etwas anderes blieb.' Die Lichter gehen aus, die Tür öffnet sich von selbst: dahinter ein Büro mit zwei Tischen (Mira K. / kalter Kaffee), Uhr 23:47. Auf Daniels Stuhl liegt ein Besucherausweis mit heutigem Datum und Miras Foto."
   }
  ],
  "offene_fragen": [
   "Wer schreibt die Nachrichten?",
-  "Ist wirklich Daniel hinter der Tür – oder etwas anderes?",
+  "Wenn Daniel rauskam – wer oder was blieb hinter der Tür?",
   "Was geschah vor einem Jahr im Lift?",
   "Warum ist die Zeit eingefroren (23:47)?",
-  "Wem gehören die Schritte im Treppenhaus?"
+  "Wem gehören die Schritte im Treppenhaus?",
+  "Warum ist Mira auf dem Ausweis nur 'Besucherin'?"
  ],
  "serie_de": "Das 13. Stockwerk",
  "sprache": "en (ab Teil 2); Zusammenfassungen intern auf Deutsch"
