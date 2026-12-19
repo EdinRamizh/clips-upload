@@ -26,6 +26,10 @@
   {
    "teil": 6,
    "zusammenfassung": "Auf der Rückseite des Ausweises steht in Rot: 'Besucherin seit letztem Jahr'. Miras Bildschirm zeigt einen ungesendeten Entwurf von Daniel, genau ein Jahr alt: 'Nimm nicht den Lift. Er lässt nur einen von uns gehen.' Mira ahnt, dass sie diejenige ist, die zurückblieb. Die Tür schließt sich, es klopft dreimal, eine Stimme: 'Willkommen zurück, Mira. Du bist nie gegangen.' Zum ersten Mal springt die Uhr auf 23:48, draußen kommt der Lift im 13. Stock an – jemand steigt aus."
+  },
+  {
+   "teil": 7,
+   "zusammenfassung": "Schwere Schritte im flackernden Flur. Nachricht: 'Lass dich nicht von ihm sehen. Er kommt nur, wenn jemand bereit ist zu gehen.' Vor Miras Tür klopft es einmal, eine Stimme: 'Mira? Ich bin's, Daniel. Ich bin zurückgekommen, um dich zu holen.' Die Stimme klingt zu ruhig. Unter der Tür wird ein Besucherausweis durchgeschoben: DANIEL R., heutiges Datum. Nachricht: 'Der Lift lässt einen gehen, nicht zwei. Wenn du öffnest, bleibt einer für immer.' Der Lift öffnet sich wartend, die Uhr läuft (23:49)."
   }
  ],
  "offene_fragen": [
@@ -34,9 +38,10 @@
   "Was geschah vor einem Jahr im Lift?",
   "Warum ist die Zeit eingefroren (23:47)?",
   "Wem gehören die Schritte im Treppenhaus?",
-  "Wer ist mit dem Lift im 13. Stock angekommen?",
   "Warum läuft die Zeit plötzlich wieder (23:48)?",
-  "Ist Mira selbst seit einem Jahr gefangen?"
+  "Ist Mira selbst seit einem Jahr gefangen?",
+  "Ist es wirklich Daniel vor der Tür?",
+  "Wer darf gehen, wenn Mira öffnet?"
  ],
  "serie_de": "Das 13. Stockwerk",
  "sprache": "en (ab Teil 2); Zusammenfassungen intern auf Deutsch"

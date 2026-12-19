@@ -1,0 +1,142 @@
+{
+ "serie": "The 13th Floor",
+ "teil": 7,
+ "voice": "en-US-AndrewMultilingualNeural",
+ "held": {
+  "name": "Mira",
+  "farbe": "e85d4a"
+ },
+ "scenes": [
+  {
+   "type": "text",
+   "text": "Previously: Mira learned she never left the thirteenth floor. The clock moved to 23:48. And the elevator arrived.",
+   "params": {
+    "lines": [
+     "PREVIOUSLY",
+     "ON..."
+    ],
+    "colors": [
+     "ffffff",
+     "ff4040"
+    ]
+   }
+  },
+  {
+   "type": "corridor",
+   "text": "Footsteps. Slow and heavy, coming down the hallway. The light above flickered with every single step.",
+   "params": {},
+   "sfx": [
+    "boom@2.5"
+   ]
+  },
+  {
+   "type": "office",
+   "text": "Mira pressed her back against the wall. She held her breath and listened. The footsteps came closer.",
+   "params": {
+    "clock": "23:48",
+    "eyes": "shock"
+   }
+  },
+  {
+   "type": "phone",
+   "voice": "en-US-ChristopherNeural",
+   "text": "Don't let him see you. He only comes up when someone is ready to leave.",
+   "params": {
+    "time": "23:48",
+    "sender": "UNKNOWN",
+    "status": "No signal",
+    "appear_at": 0.2,
+    "line1": "Don't let him",
+    "line2": "see you."
+   },
+   "sfx": [
+    "ding@0.1"
+   ]
+  },
+  {
+   "type": "door",
+   "text": "The footsteps stopped right outside her door. Silence. Then a soft knock. Just once.",
+   "params": {
+    "sign": "MIRA K.",
+    "eyes": "shock"
+   },
+   "sfx": [
+    "knock@2.0"
+   ]
+  },
+  {
+   "type": "door",
+   "voice": "en-US-ChristopherNeural",
+   "text": "Mira? It's me. Daniel. I came back for you. Open the door, we don't have much time.",
+   "params": {
+    "sign": "MIRA K.",
+    "eyes": "shock"
+   },
+   "sfx": [
+    "boom@3.5"
+   ]
+  },
+  {
+   "type": "office",
+   "text": "Daniel. After one whole year. Her hand was already on the handle. But something felt wrong. His voice sounded too calm.",
+   "params": {
+    "clock": "23:48",
+    "eyes": "shock"
+   }
+  },
+  {
+   "type": "display",
+   "text": "Then a card slid under the door. A visitor badge. With Daniel's name. And today's date.",
+   "params": {
+    "big": "VISITOR",
+    "sub": "DANIEL R.",
+    "q": "TODAY"
+   },
+   "sfx": [
+    "boom@2.8"
+   ]
+  },
+  {
+   "type": "phone",
+   "voice": "en-US-ChristopherNeural",
+   "text": "The elevator lets one leave. Not two. If you open, one of you stays forever.",
+   "params": {
+    "time": "23:49",
+    "sender": "UNKNOWN",
+    "status": "No signal",
+    "appear_at": 0.2,
+    "line1": "One of you",
+    "line2": "stays forever."
+   },
+   "sfx": [
+    "ding@0.1"
+   ]
+  },
+  {
+   "type": "lift_outside",
+   "text": "Down the hallway, the elevator doors opened again. Waiting. And the clock kept ticking.",
+   "params": {
+    "from_floor": 13,
+    "arrive": "13",
+    "open_at": 2.5
+   },
+   "sfx": [
+    "ding@2.5"
+   ]
+  },
+  {
+   "type": "end",
+   "text": "Is it really Daniel behind the door? And if Mira opens it, who gets to leave? Follow so you don't miss part eight.",
+   "params": {
+    "l1": "IS IT REALLY",
+    "l2": "DANIEL?",
+    "l3": "PART 8 COMING",
+    "l4": "Follow so you don't miss it"
+   },
+   "sfx": [
+    "boom@0"
+   ]
+  }
+ ],
+ "sprache": "en"
+}
