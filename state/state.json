@@ -1,23 +1,5 @@
 {
  "pending": {
-  "20261219_1254_02_rennen.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b2671bdb69b913abbc33b15",
-    "6b1ef6c9ce80d47a49a230ba": "6b2671bda35e6e409dc01295",
-    "6b1ef6a0ce80d47a49a22f51": "6b2671bed0c4ec9f2a5a6adf"
-   },
-   "format": "rennen",
-   "created": "2026-12-19 12:59"
-  },
-  "20261219_1257_03_land_usa.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b2671bed0c4ec9f2a5a6ae1",
-    "6b1ef6c9ce80d47a49a230ba": "6b2671bfa35e6e409dc014af",
-    "6b1ef6a0ce80d47a49a22f51": "6b2671bf87352906be1f6d4d"
-   },
-   "format": "land",
-   "created": "2026-12-19 12:59"
-  },
   "20261219_1258_04_ringe_ode_an_die_freude.mp4": {
    "posts": {
     "6b1efc10ce80d47a49a29413": "6b2671c04d1fecd24aa9e136",
@@ -89,6 +71,24 @@
    },
    "format": "land",
    "created": "2026-12-19 20:58"
+  },
+  "20261220_0451_00_story_teil06.mp4": {
+   "posts": {
+    "6b1efc10ce80d47a49a29413": "6b2751398853afb10b06052f",
+    "6b1ef6c9ce80d47a49a230ba": "6b275139ba690c34a11a7af9",
+    "6b1ef6a0ce80d47a49a22f51": "6b275139544619e160de38c9"
+   },
+   "format": "story",
+   "created": "2026-12-20 04:53"
+  },
+  "20261220_0452_01_ringe_fuer_elise.mp4": {
+   "posts": {
+    "6b1efc10ce80d47a49a29413": "6b27513a544619e160de38ca",
+    "6b1ef6c9ce80d47a49a230ba": "6b27513bba690c34a11a7afa",
+    "6b1ef6a0ce80d47a49a22f51": "6b27513b425e7504c47bbcf7"
+   },
+   "format": "ringe",
+   "created": "2026-12-20 04:53"
   }
  },
  "used": {
@@ -118,13 +118,14 @@
    "fi"
   ]
  },
- "counter": 42,
+ "counter": 43,
  "story_posted": [
   1,
   2,
   3,
   4,
-  5
+  5,
+  6
  ],
  "history": [
   {
@@ -873,8 +874,26 @@
     "sent"
    ],
    "at": "2026-12-19 20:50"
+  },
+  {
+   "file": "20261219_1254_02_rennen.mp4",
+   "status": [
+    "error",
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-20 04:51"
+  },
+  {
+   "file": "20261219_1257_03_land_usa.mp4",
+   "status": [
+    "error",
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-20 04:51"
   }
  ],
- "story_day": "2026-12-19",
- "mel_i": 7
+ "story_day": "2026-12-20",
+ "mel_i": 8
 }
