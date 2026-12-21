@@ -34,6 +34,10 @@
   {
    "teil": 8,
    "zusammenfassung": "Mira öffnet nicht, sondern schaut durch den Türspalt: kein Schatten, keine Füße – niemand steht draußen. Die Stimme flüstert: 'Du vergisst immer. Du kommst immer zurück.' Nachricht: 'Das ist nicht Daniel. Daniel ist im Lift. Lauf.' Mira nimmt den Ausweis und stürmt in den leeren Flur. Im offenen Lift steht ein Mann mit dem Rücken zu ihr in Daniels grauer Jacke. Die Anzeige zeigt erstmals seit einem Jahr 'G' (Erdgeschoss), 'ein Passagier'. Hinter ihr knallt ihre Bürotür zu, von innen flüstert jemand ihren Namen (23:50)."
+  },
+  {
+   "teil": 9,
+   "zusammenfassung": "Mira rennt zum Lift. Nachricht: 'Ein Passagier. Wähle, Mira. Er oder du.' Hinter ihr hämmert etwas an ihre Bürotür. Sie steigt ein, die Türen schließen sich, der Mann dreht sich um: Daniels Gesicht, aber mit schwarzen Augen. Er dankt ihr, ein Jahr habe er gewartet, dass jemand seinen Platz einnimmt. Die Anzeige bleibt auf '-1' (Keller, 'nur noch ein Passagier'). Als Mira nach ihm greift, ist der Lift leer – nur Daniels graue Jacke liegt am Boden."
   }
  ],
  "offene_fragen": [
@@ -47,7 +51,9 @@
   "Ist es wirklich Daniel vor der Tür?",
   "Wer darf gehen, wenn Mira öffnet?",
   "Wer steht in Daniels Jacke im Lift?",
-  "Wer (oder was) ist jetzt in Miras Büro?"
+  "Wer (oder was) ist jetzt in Miras Büro?",
+  "Wohin ist Daniel verschwunden?",
+  "Was wartet im Keller (-1)?"
  ],
  "serie_de": "Das 13. Stockwerk",
  "sprache": "en (ab Teil 2); Zusammenfassungen intern auf Deutsch"

@@ -1,0 +1,33 @@
+{
+ "serie": "The 13th Floor",
+ "teil": 9,
+ "voice": "en-US-AndrewMultilingualNeural",
+ "held": {"name": "Mira", "farbe": "e85d4a"},
+ "scenes": [
+  {"type": "text", "text": "Previously: A man in Daniel's jacket waited in the elevator. And someone whispered Mira's name from inside her office.",
+   "params": {"lines": ["PREVIOUSLY", "ON..."], "colors": ["ffffff", "ff4040"]}},
+  {"type": "corridor", "text": "Mira did not look back. She ran down the flickering hallway, the visitor badge pressed tightly in her hand.",
+   "params": {}},
+  {"type": "lift_outside", "text": "She stopped at the open doors. The man in the grey jacket still stood with his back to her. Silent. Waiting.",
+   "params": {"from_floor": 13, "arrive": "13", "open_at": 0.3}, "sfx": ["ding@0.3"]},
+  {"type": "phone", "voice": "en-US-ChristopherNeural", "text": "One passenger. Choose, Mira. Him or you.",
+   "params": {"time": "23:51", "sender": "UNKNOWN", "status": "No signal", "appear_at": 0.2, "line1": "One passenger.", "line2": "Him or you."},
+   "sfx": ["ding@0.1"]},
+  {"type": "office", "text": "Behind her, the knocking from her office grew louder. Faster. As if something was trying to break through the door.",
+   "params": {"clock": "23:51", "eyes": "shock"}, "sfx": ["knock@0.8", "knock@2.0", "boom@3.2"]},
+  {"type": "lift_inside", "text": "Mira stepped inside. The doors closed behind her. Slowly, the man began to turn around.",
+   "params": {"start_floor": 13, "up": false, "shock_at": 3.5}, "sfx": ["boom@3.5"]},
+  {"type": "lift_inside", "voice": "en-US-ChristopherNeural", "text": "Thank you, Mira. I have waited a whole year for someone to take my place.",
+   "params": {"start_floor": 12, "up": false}},
+  {"type": "text", "text": "It was Daniel's face. Pale. Tired. But his eyes were black, like the window at midnight.",
+   "params": {"lines": ["HIS EYES", "WERE BLACK"], "colors": ["ffffff", "ff4040"]}, "sfx": ["boom@1.0"]},
+  {"type": "display", "text": "The red display flickered wildly. Then it stopped. Not on G. Not on thirteen. On a floor that should not exist.",
+   "params": {"big": "-1", "sub": "BASEMENT", "q": "ONE PASSENGER LEFT"}, "sfx": ["boom@3.0"]},
+  {"type": "wall_turn", "text": "Mira turned to grab Daniel's arm. But the elevator was empty. Only his grey jacket lay on the floor.",
+   "params": {"turn_at": 1.5, "vanish_at": 3.0}, "sfx": ["boom@3.0"]},
+  {"type": "end", "text": "Where did Daniel go? And what is waiting in the basement? Follow so you don't miss part ten.",
+   "params": {"l1": "WHAT IS IN", "l2": "THE BASEMENT?", "l3": "PART 10 COMING", "l4": "Follow so you don't miss it"},
+   "sfx": ["boom@0"]}
+ ],
+ "sprache": "en"
+}
