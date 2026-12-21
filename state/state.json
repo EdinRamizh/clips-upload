@@ -1,14 +1,5 @@
 {
  "pending": {
-  "20261220_1258_04_flagge_de.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b27c3b8cdca2b4c2a80a3a2",
-    "6b1ef6c9ce80d47a49a230ba": "6b27c3b9544619e16005fe87",
-    "6b1ef6a0ce80d47a49a22f51": "6b27c3b9ba690c34a141ff9e"
-   },
-   "format": "flagge",
-   "created": "2026-12-20 13:02"
-  },
   "20261220_1259_05_rennen.mp4": {
    "posts": {
     "6b1efc10ce80d47a49a29413": "6b27c3ba8853afb10b2c676e",
@@ -89,6 +80,15 @@
    },
    "format": "rennen",
    "created": "2026-12-20 20:58"
+  },
+  "20261221_0450_00_story_teil07.mp4": {
+   "posts": {
+    "6b1efc10ce80d47a49a29413": "6b28a255e5e3a1422b49241b",
+    "6b1ef6c9ce80d47a49a230ba": "6b28a25569ca630ae26ec1c4",
+    "6b1ef6a0ce80d47a49a22f51": "6b28a2560a2e7b2b42b8e52d"
+   },
+   "format": "story",
+   "created": "2026-12-21 04:51"
   }
  },
  "used": {
@@ -132,7 +132,8 @@
   3,
   4,
   5,
-  6
+  6,
+  7
  ],
  "history": [
   {
@@ -1025,8 +1026,17 @@
     "sent"
    ],
    "at": "2026-12-20 20:50"
+  },
+  {
+   "file": "20261220_1258_04_flagge_de.mp4",
+   "status": [
+    "error",
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-21 04:50"
   }
  ],
- "story_day": "2026-12-20",
+ "story_day": "2026-12-21",
  "mel_i": 11
 }
