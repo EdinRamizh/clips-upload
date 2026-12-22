@@ -1,0 +1,33 @@
+{
+ "serie": "The 13th Floor",
+ "teil": 10,
+ "voice": "en-US-AndrewMultilingualNeural",
+ "held": {"name": "Mira", "farbe": "e85d4a"},
+ "scenes": [
+  {"type": "text", "text": "Previously: Daniel turned around with black eyes. Then he vanished. Only his grey jacket was left on the elevator floor.",
+   "params": {"lines": ["PREVIOUSLY", "ON..."], "colors": ["ffffff", "ff4040"]}},
+  {"type": "lift_inside", "text": "Mira picked up the jacket. It was still warm. In the pocket she felt something small, cold and metal.",
+   "params": {"start_floor": 3, "up": false, "shock_at": 3.0}},
+  {"type": "text", "text": "A key. On its tag, written in faded ink, were two words: Room thirteen.",
+   "params": {"lines": ["ROOM", "THIRTEEN"], "colors": ["ffffff", "ff4040"]}, "sfx": ["boom@1.2"]},
+  {"type": "display", "text": "The elevator shook. The display still burned red. Minus one. Then the doors slowly opened.",
+   "params": {"big": "-1", "sub": "BASEMENT", "q": "DOORS OPENING"}, "sfx": ["ding@2.8"]},
+  {"type": "corridor", "text": "The basement was cold and wet. A long hallway, lit by a single lamp. Water dripped somewhere in the dark.",
+   "params": {}},
+  {"type": "phone", "voice": "en-US-ChristopherNeural", "text": "You finally came down, Mira. Everyone does in the end.",
+   "params": {"time": "23:52", "sender": "UNKNOWN", "status": "No signal", "appear_at": 0.2, "line1": "You finally came down.", "line2": "Everyone does."},
+   "sfx": ["ding@0.1"]},
+  {"type": "door", "text": "At the end of the hallway stood a steel door. The number on it was scratched in by hand: thirteen.",
+   "params": {"sign": "13", "eyes": "shock"}, "sfx": ["boom@2.5"]},
+  {"type": "door", "voice": "en-US-ChristopherNeural", "text": "Don't use the key, Mira. Please. It is not a way out.",
+   "params": {"sign": "13", "eyes": "shock"}, "sfx": ["knock@0.3", "knock@0.9"]},
+  {"type": "wall_turn", "text": "It was Daniel's voice. But it came from behind her. Mira spun around. The elevator was gone.",
+   "params": {"turn_at": 1.8, "vanish_at": 3.2}, "sfx": ["boom@3.2"]},
+  {"type": "office", "text": "Her phone lit up with one last image. Her own office, upstairs. And at her desk, someone sat in her chair.",
+   "params": {"clock": "23:52", "eyes": "shock"}, "sfx": ["boom@3.0"]},
+  {"type": "end", "text": "Who is sitting at Mira's desk? And what is behind door thirteen? Follow so you don't miss part eleven.",
+   "params": {"l1": "WHO TOOK", "l2": "HER PLACE?", "l3": "PART 11 COMING", "l4": "Follow so you don't miss it"},
+   "sfx": ["boom@0"]}
+ ],
+ "sprache": "en"
+}
