@@ -1,23 +1,5 @@
 {
  "pending": {
-  "20261221_1256_03_rennen.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b291528ef20f70279ac9840",
-    "6b1ef6c9ce80d47a49a230ba": "6b2915290490cf808161e172",
-    "6b1ef6a0ce80d47a49a22f51": "6b29152aef20f70279ac9a20"
-   },
-   "format": "rennen",
-   "created": "2026-12-21 13:01"
-  },
-  "20261221_1258_04_land_mar.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b29152b30765c7d27f49a83",
-    "6b1ef6c9ce80d47a49a230ba": "6b29152bef20f70279ac9a84",
-    "6b1ef6a0ce80d47a49a22f51": "6b29152c30765c7d27f4a037"
-   },
-   "format": "land",
-   "created": "2026-12-21 13:01"
-  },
   "20261221_1259_05_ringe_jingle_bells.mp4": {
    "posts": {
     "6b1efc10ce80d47a49a29413": "6b29152d5697d6cc9214c127",
@@ -89,6 +71,24 @@
    },
    "format": "land",
    "created": "2026-12-21 20:57"
+  },
+  "20261222_0450_00_story_teil08.mp4": {
+   "posts": {
+    "6b1efc10ce80d47a49a29413": "6b29f405b73269c5661c1b2e",
+    "6b1ef6c9ce80d47a49a230ba": "6b29f405b3b57be55d177bf4",
+    "6b1ef6a0ce80d47a49a22f51": "6b29f406b73269c5661c1b30"
+   },
+   "format": "story",
+   "created": "2026-12-22 04:52"
+  },
+  "20261222_0451_01_ringe_bergkoenig.mp4": {
+   "posts": {
+    "6b1efc10ce80d47a49a29413": "6b29f406b73269c5661c1b31",
+    "6b1ef6c9ce80d47a49a230ba": "6b29f407b3fbd43a63afa19a",
+    "6b1ef6a0ce80d47a49a22f51": "6b29f40763db521ce11e156c"
+   },
+   "format": "ringe",
+   "created": "2026-12-22 04:52"
   }
  },
  "used": {
@@ -132,7 +132,7 @@
    "au"
   ]
  },
- "counter": 70,
+ "counter": 71,
  "story_posted": [
   1,
   2,
@@ -140,7 +140,8 @@
   4,
   5,
   6,
-  7
+  7,
+  8
  ],
  "history": [
   {
@@ -1159,8 +1160,26 @@
     "sent"
    ],
    "at": "2026-12-21 20:50"
+  },
+  {
+   "file": "20261221_1256_03_rennen.mp4",
+   "status": [
+    "error",
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-22 04:50"
+  },
+  {
+   "file": "20261221_1258_04_land_mar.mp4",
+   "status": [
+    "error",
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-22 04:50"
   }
  ],
- "story_day": "2026-12-21",
- "mel_i": 14
+ "story_day": "2026-12-22",
+ "mel_i": 15
 }
