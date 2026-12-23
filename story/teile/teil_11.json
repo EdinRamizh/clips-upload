@@ -1,0 +1,33 @@
+{
+ "serie": "The 13th Floor",
+ "teil": 11,
+ "voice": "en-US-AndrewMultilingualNeural",
+ "held": {"name": "Mira", "farbe": "e85d4a"},
+ "scenes": [
+  {"type": "text", "text": "Previously: Mira found a key in Daniel's jacket. Room thirteen. In the basement, a steel door waited. And someone sat at her desk upstairs.",
+   "params": {"lines": ["PREVIOUSLY", "ON..."], "colors": ["ffffff", "ff4040"]}},
+  {"type": "office", "text": "Mira stared at the picture on her phone. The figure at her desk wore a coral sweater. Just like hers.",
+   "params": {"clock": "23:53", "eyes": "shock"}, "sfx": ["boom@2.6"]},
+  {"type": "phone", "voice": "en-US-ChristopherNeural", "text": "She remembers everything, Mira. You don't. That is why she gets to stay.",
+   "params": {"time": "23:53", "sender": "UNKNOWN", "status": "No signal", "appear_at": 0.2, "line1": "She remembers.", "line2": "You don't."},
+   "sfx": ["ding@0.1"]},
+  {"type": "corridor", "text": "The lamp above her buzzed and flickered. The water stopped dripping. Everything went silent.",
+   "params": {}},
+  {"type": "door", "text": "Mira pushed the key into the steel door. It fit perfectly. Too perfectly, as if it had been made for her hand.",
+   "params": {"sign": "13", "eyes": "shock"}, "sfx": ["knock@1.5"]},
+  {"type": "door", "voice": "en-US-ChristopherNeural", "text": "Turn it, Mira. Daniel turned it too. One year ago.",
+   "params": {"sign": "13", "open_at": 2.6}, "sfx": ["boom@2.6"]},
+  {"type": "stairs", "text": "Behind the door was no room. Only stairs, leading up into the dark. Mira counted the floors as she climbed.",
+   "params": {}},
+  {"type": "display", "text": "One. Five. Nine. Twelve. And then the number she already knew.",
+   "params": {"big": "13", "sub": "NO EXIT", "q": "FLOOR REACHED"}, "sfx": ["ding@2.4"]},
+  {"type": "office", "text": "The stairs ended in her own office. The clock said twenty three fifty three. Her coffee was still warm.",
+   "params": {"clock": "23:53"}},
+  {"type": "wall_turn", "text": "The woman in her chair slowly turned around. She had Mira's face. And she was smiling.",
+   "params": {"turn_at": 1.5, "vanish_at": 3.4}, "sfx": ["boom@1.5"]},
+  {"type": "end", "text": "Two Miras. Only one can leave. Which one is real? Follow so you don't miss part twelve.",
+   "params": {"l1": "WHICH MIRA", "l2": "IS REAL?", "l3": "PART 12 COMING", "l4": "Follow so you don't miss it"},
+   "sfx": ["boom@0"]}
+ ],
+ "sprache": "en"
+}

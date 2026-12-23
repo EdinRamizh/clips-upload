@@ -1,50 +1,5 @@
 {
  "pending": {
-  "20261222_1300_04_flagge_no.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b2a66d77e85aa5318d0a6ed",
-    "6b1ef6c9ce80d47a49a230ba": "6b2a66db8c14d634a8616c1a",
-    "6b1ef6a0ce80d47a49a22f51": "6b2a66dc7e85aa5318d0a937"
-   },
-   "format": "flagge",
-   "created": "2026-12-22 13:02"
-  },
-  "20261222_2050_00_rennen.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b2ad69332ae528f001cd762",
-    "6b1ef6c9ce80d47a49a230ba": "6b2ad694ebc0fa7a71eabcc2",
-    "6b1ef6a0ce80d47a49a22f51": "6b2ad69597b6cc5521550b57"
-   },
-   "format": "rennen",
-   "created": "2026-12-22 20:59"
-  },
-  "20261222_2053_01_land_kaz.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b2ad6958eb991d929750d3b",
-    "6b1ef6c9ce80d47a49a230ba": "6b2ad6968eb991d929750d51",
-    "6b1ef6a0ce80d47a49a22f51": "6b2ad69612a5a7357cf5d622"
-   },
-   "format": "land",
-   "created": "2026-12-22 20:59"
-  },
-  "20261222_2054_02_ringe_jingle_bells.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b2ad697686d599fa874cd4e",
-    "6b1ef6c9ce80d47a49a230ba": "6b2ad69812a5a7357cf5d649",
-    "6b1ef6a0ce80d47a49a22f51": "6b2ad698ebc0fa7a71eabe69"
-   },
-   "format": "ringe",
-   "created": "2026-12-22 20:59"
-  },
-  "20261222_2055_03_flagge_by.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b2ad6998eb991d929750dc8",
-    "6b1ef6c9ce80d47a49a230ba": "6b2ad6998eb991d929750dd0",
-    "6b1ef6a0ce80d47a49a22f51": "6b2ad69a12a5a7357cf5d68f"
-   },
-   "format": "flagge",
-   "created": "2026-12-22 20:59"
-  },
   "20261222_2055_04_rennen.mp4": {
    "posts": {
     "6b1efc10ce80d47a49a29413": "6b2ad69bebc0fa7a71eabe6d",
@@ -89,6 +44,51 @@
    },
    "format": "flagge",
    "created": "2026-12-23 04:52"
+  },
+  "20261223_1255_00_rennen.mp4": {
+   "posts": {
+    "6b1efc10ce80d47a49a29413": "6b2bb88319dbaca213c75095",
+    "6b1ef6c9ce80d47a49a230ba": "6b2bb88319dbaca213c750cb",
+    "6b1ef6a0ce80d47a49a22f51": "6b2bb886affece6c4524a727"
+   },
+   "format": "rennen",
+   "created": "2026-12-23 13:03"
+  },
+  "20261223_1259_01_land_jpn.mp4": {
+   "posts": {
+    "6b1efc10ce80d47a49a29413": "6b2bb88761f6e81aca92b6b1",
+    "6b1ef6c9ce80d47a49a230ba": "6b2bb88861f6e81aca92b77b",
+    "6b1ef6a0ce80d47a49a22f51": "6b2bb88aaffece6c4524aa51"
+   },
+   "format": "land",
+   "created": "2026-12-23 13:03"
+  },
+  "20261223_1300_02_ringe_bergkoenig.mp4": {
+   "posts": {
+    "6b1efc10ce80d47a49a29413": "6b2bb88c61f6e81aca92bb92",
+    "6b1ef6c9ce80d47a49a230ba": "6b2bb88d61f6e81aca92bc31",
+    "6b1ef6a0ce80d47a49a22f51": "6b2bb891affece6c4524b103"
+   },
+   "format": "ringe",
+   "created": "2026-12-23 13:03"
+  },
+  "20261223_1300_03_flagge_ro.mp4": {
+   "posts": {
+    "6b1efc10ce80d47a49a29413": "6b2bb89270eda2ae8e3be9b1",
+    "6b1ef6c9ce80d47a49a230ba": "6b2bb89319dbaca213c7586f",
+    "6b1ef6a0ce80d47a49a22f51": "6b2bb89408c4107d98279fae"
+   },
+   "format": "flagge",
+   "created": "2026-12-23 13:03"
+  },
+  "20261223_1301_04_rennen.mp4": {
+   "posts": {
+    "6b1efc10ce80d47a49a29413": "6b2bb89408c4107d98279fc1",
+    "6b1ef6c9ce80d47a49a230ba": "6b2bb89508c4107d9827a01f",
+    "6b1ef6a0ce80d47a49a22f51": "6b2bb89661f6e81aca92c21e"
+   },
+   "format": "rennen",
+   "created": "2026-12-23 13:03"
   }
  },
  "used": {
@@ -113,7 +113,8 @@
    "AZE",
    "SVK",
    "KAZ",
-   "THA"
+   "THA",
+   "JPN"
   ],
   "flagge": [
    "me",
@@ -136,10 +137,11 @@
    "ar",
    "no",
    "by",
-   "ba"
+   "ba",
+   "ro"
   ]
  },
- "counter": 84,
+ "counter": 89,
  "story_posted": [
   1,
   2,
@@ -1312,8 +1314,53 @@
     "sent"
    ],
    "at": "2026-12-23 04:50"
+  },
+  {
+   "file": "20261222_1300_04_flagge_no.mp4",
+   "status": [
+    "error",
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-23 12:55"
+  },
+  {
+   "file": "20261222_2050_00_rennen.mp4",
+   "status": [
+    "error",
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-23 12:55"
+  },
+  {
+   "file": "20261222_2053_01_land_kaz.mp4",
+   "status": [
+    "error",
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-23 12:55"
+  },
+  {
+   "file": "20261222_2054_02_ringe_jingle_bells.mp4",
+   "status": [
+    "error",
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-23 12:55"
+  },
+  {
+   "file": "20261222_2055_03_flagge_by.mp4",
+   "status": [
+    "error",
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-23 12:55"
   }
  ],
  "story_day": "2026-12-23",
- "mel_i": 18
+ "mel_i": 19
 }
