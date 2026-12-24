@@ -1,0 +1,33 @@
+{
+ "serie": "The 13th Floor",
+ "teil": 12,
+ "voice": "en-US-AndrewMultilingualNeural",
+ "held": {"name": "Mira", "farbe": "e85d4a"},
+ "scenes": [
+  {"type": "text", "text": "Previously: The key opened the steel door. The stairs led Mira back to her own office. And in her chair sat a woman with her face.",
+   "params": {"lines": ["PREVIOUSLY", "ON..."], "colors": ["ffffff", "ff4040"]}},
+  {"type": "office", "text": "The other Mira stood up. Same sweater. Same tired eyes. But her smile never moved.",
+   "params": {"clock": "23:54", "eyes": "shock"}, "sfx": ["boom@2.2"]},
+  {"type": "door", "voice": "en-US-ChristopherNeural", "text": "You took long enough, Mira. I have been you for a whole year. Nobody noticed.",
+   "params": {"sign": "MIRA K."}, "sfx": ["knock@0.4"]},
+  {"type": "phone", "voice": "en-US-ChristopherNeural", "text": "Ask her about the elevator. She was never inside it.",
+   "params": {"time": "23:54", "sender": "DANIEL R.", "status": "No signal", "appear_at": 0.2, "line1": "Ask her about", "line2": "the elevator."},
+   "sfx": ["ding@0.1"]},
+  {"type": "office", "text": "The message came from Daniel. Mira's hands were shaking, but she asked anyway. What happened in the elevator one year ago?",
+   "params": {"clock": "23:54"}},
+  {"type": "corridor", "text": "The other Mira stopped smiling. The lamps in the hallway went dark, one after another, coming closer.",
+   "params": {}, "sfx": ["boom@3.0"]},
+  {"type": "door", "voice": "en-US-ChristopherNeural", "text": "Nothing happened, Mira. You simply stayed behind. And I walked out wearing your face.",
+   "params": {"sign": "13"}},
+  {"type": "lift_outside", "text": "Behind them, the elevator chimed. The doors slid open on their own. Inside, the light was warm and bright.",
+   "params": {"from_floor": 13, "open_at": 1.2}, "sfx": ["ding@1.0"]},
+  {"type": "display", "text": "The display glowed green for the very first time. Ground floor. One passenger. Only one.",
+   "params": {"big": "G", "sub": "1 PASSENGER", "q": "WHO GOES?"}, "sfx": ["ding@2.0"]},
+  {"type": "wall_turn", "text": "Both women looked at the open doors. Then at each other. And then they both started to run.",
+   "params": {"turn_at": 1.6, "vanish_at": 3.6}, "sfx": ["boom@1.6"]},
+  {"type": "end", "text": "One elevator. Two Miras. Only one will reach the ground floor. Who makes it out? Follow so you don't miss part thirteen.",
+   "params": {"l1": "WHO MAKES IT", "l2": "OUT?", "l3": "PART 13 COMING", "l4": "Follow so you don't miss it"},
+   "sfx": ["boom@0"]}
+ ],
+ "sprache": "en"
+}
