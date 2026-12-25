@@ -211,7 +211,9 @@ def main():
     log("fertig gepostet & entfernt:", len(done))
     # 2. Bedarf
     counts = {c["service"]: scheduled_count(c["id"]) for c in chans}
-    need = max(0, min(MAXN, ZIEL - max(counts.values() or [0])))
+    # Bedarf nach dem leersten Kanal; volle Kanäle bekommen die Zusatz-Videos nicht
+    need = max(0, min(MAXN, ZIEL - min(counts.values() or [ZIEL])))
+    need_all = max(0, ZIEL - max(counts.values() or [0]))   # so viele passen in jeden Kanal
     log("geplant:", counts, "-> neu:", need)
     # 3. Erzeugen
     out_dir = "/tmp/pipeline_out"; shutil.rmtree(out_dir, ignore_errors=True); os.makedirs(out_dir)
@@ -221,8 +223,8 @@ def main():
     today = time.strftime("%Y-%m-%d")
     clips = load_clips()
     offen = [c["id"] for c in clips["clips"] if c.get("status") == "offen"]
-    plan += ["clip:" + cid for cid in offen[:need]]          # eigene Clips haben Vorrang
-    if len(plan) < need and os.path.exists(part) and st.get("story_day") != today:
+    plan += ["clip:" + cid for cid in offen[:need_all]]      # eigene Clips haben Vorrang (nur an alle Kanäle)
+    if len(plan) < min(need, need_all) and os.path.exists(part) and st.get("story_day") != today:
         plan.append("story:" + part)
     while len(plan) < need:
         plan.append(ROTATION[st["counter"] % len(ROTATION)]); st["counter"] += 1
@@ -242,7 +244,9 @@ def main():
             except Exception: time.sleep(10)
     # 6. einreihen
     for it in items:
-        log("Buffer:", it["file"]); ids = queue(it, chans)
+        ziel = [c for c in chans if counts[c["service"]] < ZIEL]
+        log("Buffer:", it["file"]); ids = queue(it, ziel)
+        for c in ziel: counts[c["service"]] += 1
         st["pending"][it["file"]] = {"posts": ids, "format": it["format"], "created": time.strftime("%Y-%m-%d %H:%M")}
         if it["format"] == "clip" and ids:
             for c in clips["clips"]:
