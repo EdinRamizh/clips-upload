@@ -89,6 +89,27 @@
    },
    "format": "land",
    "created": "2026-12-25 04:57"
+  },
+  "20261225_0502_00_ringe_jingle_bells.mp4": {
+   "posts": {
+    "6b1ef6a0ce80d47a49a22f51": "6b2dec5fb153ef714d03a9e3"
+   },
+   "format": "ringe",
+   "created": "2026-12-25 05:09"
+  },
+  "20261225_0503_01_flagge_be.mp4": {
+   "posts": {
+    "6b1ef6a0ce80d47a49a22f51": "6b2dec609150bd720a1907ea"
+   },
+   "format": "flagge",
+   "created": "2026-12-25 05:09"
+  },
+  "20261225_0504_02_rennen.mp4": {
+   "posts": {
+    "6b1ef6a0ce80d47a49a22f51": "6b2dec6020526577bb3118b0"
+   },
+   "format": "rennen",
+   "created": "2026-12-25 05:09"
   }
  },
  "used": {
@@ -149,10 +170,11 @@
    "pt",
    "si",
    "hu",
-   "cl"
+   "cl",
+   "be"
   ]
  },
- "counter": 110,
+ "counter": 113,
  "story_posted": [
   1,
   2,
@@ -1582,5 +1604,5 @@
   }
  ],
  "story_day": "2026-12-25",
- "mel_i": 24
+ "mel_i": 25
 }
