@@ -1,0 +1,31 @@
+{
+ "serie": "The 13th Floor",
+ "teil": 13,
+ "voice": "en-US-AndrewMultilingualNeural",
+ "held": {"name": "Mira", "farbe": "e85d4a"},
+ "scenes": [
+  {"type": "text", "text": "Previously: The other Mira said she had worn Mira's face for a year. The elevator opened. Ground floor. One passenger. Both women ran.",
+   "params": {"lines": ["PREVIOUSLY", "ON..."], "colors": ["ffffff", "ff4040"]}},
+  {"type": "corridor", "text": "The hallway went dark behind them. Mira was faster. Her shoulder hit the elevator wall, and she pressed G again and again.",
+   "params": {}, "sfx": ["boom@1.8"]},
+  {"type": "lift_outside", "text": "The other Mira stopped outside. She did not try to get in. She only watched, smiling, as the doors began to close.",
+   "params": {"from_floor": 13, "arrive": "13", "open_at": 0.3}, "sfx": ["ding@0.2"]},
+  {"type": "door", "voice": "en-US-ChristopherNeural", "text": "Go on, Mira. That is exactly what Daniel did. He ran too.",
+   "params": {"sign": "13"}, "sfx": ["knock@0.5"]},
+  {"type": "lift_inside", "text": "The elevator moved. But the numbers on the panel were not going down. They were climbing.",
+   "params": {"up": true, "start_floor": 9, "max_floor": 13, "shock_at": 2.4}, "sfx": ["boom@2.4"]},
+  {"type": "phone", "voice": "en-US-ChristopherNeural", "text": "Ground floor does not exist for you. Not yet. First you have to remember.",
+   "params": {"time": "23:55", "sender": "DANIEL R.", "status": "No signal", "appear_at": 0.2, "line1": "First you have", "line2": "to remember."},
+   "sfx": ["ding@0.1"]},
+  {"type": "display", "text": "The display flickered. Thirteen. Then a date appeared beneath it. Exactly one year ago tonight.",
+   "params": {"big": "13", "sub": "DEC 25 · 23:55", "q": "REMEMBER?"}, "sfx": ["ding@1.5"]},
+  {"type": "office", "text": "And suddenly Mira did remember. The office party. Daniel laughing. Her finger on the button. The elevator stopping between floors.",
+   "params": {"clock": "23:55", "eyes": "shock"}, "sfx": ["boom@3.0"]},
+  {"type": "wall_turn", "text": "In the mirror on the elevator wall, someone stood right behind her. Wearing a gray jacket.",
+   "params": {"turn_at": 1.4, "vanish_at": 3.2}, "sfx": ["boom@1.4"]},
+  {"type": "end", "text": "Mira was in the elevator one year ago. With Daniel. What did she do to him? Follow so you don't miss part fourteen.",
+   "params": {"l1": "WHAT DID", "l2": "SHE DO?", "l3": "PART 14 COMING", "l4": "Follow so you don't miss it"},
+   "sfx": ["boom@0"]}
+ ],
+ "sprache": "en"
+}
