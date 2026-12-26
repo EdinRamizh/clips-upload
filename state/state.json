@@ -1,32 +1,5 @@
 {
  "pending": {
-  "20261225_1257_01_ringe_ode_an_die_freude.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b2e5b269150bd720a39cdb7",
-    "6b1ef6c9ce80d47a49a230ba": "6b2e5b27b153ef714d250615",
-    "6b1ef6a0ce80d47a49a22f51": "6b2e5b271444d0e1aa4641b8"
-   },
-   "format": "ringe",
-   "created": "2026-12-25 13:01"
-  },
-  "20261225_1257_02_flagge_cn.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b2e5b2820526577bb5389e4",
-    "6b1ef6c9ce80d47a49a230ba": "6b2e5b29b153ef714d2508ea",
-    "6b1ef6a0ce80d47a49a22f51": "6b2e5b293b7750b7ea884be4"
-   },
-   "format": "flagge",
-   "created": "2026-12-25 13:01"
-  },
-  "20261225_1258_03_rennen.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b2e5b2a20526577bb5389f6",
-    "6b1ef6c9ce80d47a49a230ba": "6b2e5b2a2b0a871074cb6516",
-    "6b1ef6a0ce80d47a49a22f51": "6b2e5b2b20526577bb538b2d"
-   },
-   "format": "rennen",
-   "created": "2026-12-25 13:01"
-  },
   "20261225_1259_04_land_nga.mp4": {
    "posts": {
     "6b1efc10ce80d47a49a29413": "6b2e5b2c2b0a871074cb651a",
@@ -103,6 +76,32 @@
    },
    "format": "land",
    "created": "2026-12-25 20:57"
+  },
+  "20261226_0450_00_story_teil12.mp4": {
+   "posts": {
+    "6b1efc10ce80d47a49a29413": "6b2f3a176a8dfd2bf70dd52a",
+    "6b1ef6c9ce80d47a49a230ba": "6b2f3a181190b2fe84dcb48a",
+    "6b1ef6a0ce80d47a49a22f51": "6b2f3a183b7750b7ead317db"
+   },
+   "format": "story",
+   "created": "2026-12-26 04:52"
+  },
+  "20261226_0451_01_ringe_jingle_bells.mp4": {
+   "posts": {
+    "6b1efc10ce80d47a49a29413": "6b2f3a1973b72b98a4f2edea",
+    "6b1ef6c9ce80d47a49a230ba": "6b2f3a1a3b7750b7ead3189b",
+    "6b1ef6a0ce80d47a49a22f51": "6b2f3a1a73b72b98a4f2edec"
+   },
+   "format": "ringe",
+   "created": "2026-12-26 04:52"
+  },
+  "20261226_0452_02_flagge_ch.mp4": {
+   "posts": {
+    "6b1efc10ce80d47a49a29413": "6b2f3a1b6a8dfd2bf70dd5c1",
+    "6b1ef6a0ce80d47a49a22f51": "6b2f3a1b9150bd720a852497"
+   },
+   "format": "flagge",
+   "created": "2026-12-26 04:52"
   }
  },
  "used": {
@@ -171,10 +170,11 @@
    "be",
    "cn",
    "af",
-   "ua"
+   "ua",
+   "ch"
   ]
  },
- "counter": 126,
+ "counter": 128,
  "story_posted": [
   1,
   2,
@@ -186,7 +186,8 @@
   8,
   9,
   10,
-  11
+  11,
+  12
  ],
  "history": [
   {
@@ -1721,8 +1722,35 @@
     "sent"
    ],
    "at": "2026-12-25 20:50"
+  },
+  {
+   "file": "20261225_1257_01_ringe_ode_an_die_freude.mp4",
+   "status": [
+    "error",
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-26 04:50"
+  },
+  {
+   "file": "20261225_1257_02_flagge_cn.mp4",
+   "status": [
+    "error",
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-26 04:50"
+  },
+  {
+   "file": "20261225_1258_03_rennen.mp4",
+   "status": [
+    "error",
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-26 04:50"
   }
  ],
- "story_day": "2026-12-25",
- "mel_i": 28
+ "story_day": "2026-12-26",
+ "mel_i": 29
 }
