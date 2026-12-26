@@ -1,0 +1,33 @@
+{
+ "serie": "The 13th Floor",
+ "teil": 14,
+ "voice": "en-US-AndrewMultilingualNeural",
+ "held": {"name": "Mira", "farbe": "e85d4a"},
+ "scenes": [
+  {"type": "text", "text": "Previously: The elevator climbed instead of falling. The display showed a date from one year ago. And in the mirror, someone in a gray jacket stood behind Mira.",
+   "params": {"lines": ["PREVIOUSLY", "ON..."], "colors": ["ffffff", "ff4040"]}},
+  {"type": "wall_turn", "text": "Mira spun around. Nobody was there. But the gray jacket on the floor was gone.",
+   "params": {"turn_at": 1.2, "vanish_at": 3.0}, "sfx": ["boom@1.2"]},
+  {"type": "lift_inside", "text": "The elevator jolted and stopped. Between twelve and thirteen. Exactly like one year ago.",
+   "params": {"up": true, "start_floor": 11, "max_floor": 12, "shock_at": 1.8}, "sfx": ["boom@1.8"]},
+  {"type": "office", "text": "And the memory came back, piece by piece. The party was over. Daniel had pulled her into the elevator, laughing, holding a key.",
+   "params": {"clock": "23:55", "eyes": "shock"}},
+  {"type": "door", "voice": "en-US-ChristopherNeural", "text": "Press thirteen, Mira. Just once. I want to see if it is real.",
+   "params": {"sign": "13"}, "sfx": ["knock@0.6"]},
+  {"type": "display", "text": "She had pressed it. The panel had glowed red. And the elevator had stopped right here, in the dark.",
+   "params": {"big": "13", "sub": "DEC 25 · 23:55", "q": "WHO PRESSED?"}, "sfx": ["ding@1.2"]},
+  {"type": "phone", "voice": "en-US-ChristopherNeural", "text": "You opened the doors that night, Mira. Not me. And only one of us came back.",
+   "params": {"time": "23:56", "sender": "DANIEL R.", "status": "No signal", "appear_at": 0.2, "line1": "You opened", "line2": "the doors."},
+   "sfx": ["ding@0.1"]},
+  {"type": "lift_outside", "text": "The doors began to slide open by themselves. Behind them was no hallway. Only a brick wall, and a gap at the top just wide enough to climb through.",
+   "params": {"from_floor": 13, "arrive": "13", "open_at": 1.5}, "sfx": ["ding@1.3"]},
+  {"type": "corridor", "text": "From the gap above came a voice Mira knew too well. Her own voice, whispering her name.",
+   "params": {}, "sfx": ["boom@2.6"]},
+  {"type": "door", "voice": "en-US-ChristopherNeural", "text": "Come up, Mira. You left something here last year.",
+   "params": {"sign": "MIRA K."}, "sfx": ["knock@0.4"]},
+  {"type": "end", "text": "One year ago, Mira opened the doors. Who really came back that night? Follow so you don't miss part fifteen.",
+   "params": {"l1": "WHO CAME", "l2": "BACK?", "l3": "PART 15 COMING", "l4": "Follow so you don't miss it"},
+   "sfx": ["boom@0"]}
+ ],
+ "sprache": "en"
+}
