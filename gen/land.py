@@ -53,7 +53,11 @@ inner = Polygon(pts)
 
 # ---------- Physik ----------
 R_BALL, REVEAL_R = 9.0, 55.0
-start = inner.buffer(-60).representative_point()
+start = None
+for _m in (60, 40, 25, 15, 10, 0):                 # schmale Länder (z. B. Chile)
+    _g = inner.buffer(-_m) if _m else inner
+    if not _g.is_empty:
+        start = _g.representative_point(); break
 pos = np.array([start.x, start.y], float)
 ang = random.uniform(0, 2 * math.pi)
 speed = 900.0                                        # px/s
