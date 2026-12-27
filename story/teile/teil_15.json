@@ -1,0 +1,139 @@
+{
+ "serie": "The 13th Floor",
+ "teil": 15,
+ "voice": "en-US-AndrewMultilingualNeural",
+ "held": {
+  "name": "Mira",
+  "farbe": "e85d4a"
+ },
+ "scenes": [
+  {
+   "type": "text",
+   "text": "Previously: The elevator stopped between twelve and thirteen. Behind the doors stood a brick wall, and Mira's own voice called her up.",
+   "params": {
+    "lines": [
+     "PREVIOUSLY",
+     "ON..."
+    ],
+    "colors": [
+     "ffffff",
+     "ff4040"
+    ]
+   }
+  },
+  {
+   "type": "stairs",
+   "text": "Mira climbed. Brick scraped her hands. Above the gap, a green sign glowed in the dark, but it did not say exit.",
+   "params": {
+    "sign": "FLOOR 13"
+   },
+   "sfx": [
+    "boom@2.2"
+   ]
+  },
+  {
+   "type": "corridor",
+   "text": "On the other side was a hallway she had never seen. Same carpet as her office. But every door was painted shut.",
+   "params": {}
+  },
+  {
+   "type": "phone",
+   "voice": "en-US-ChristopherNeural",
+   "text": "Don't pick it up, Mira. Whatever you find in there, leave it.",
+   "params": {
+    "time": "23:57",
+    "sender": "DANIEL R.",
+    "status": "No signal",
+    "appear_at": 0.2,
+    "line1": "Don't pick",
+    "line2": "it up."
+   },
+   "sfx": [
+    "ding@0.1"
+   ]
+  },
+  {
+   "type": "door",
+   "text": "Only one door at the end had a handle. On its sign, just two words.",
+   "params": {
+    "sign": "ROOM 13"
+   },
+   "sfx": [
+    "knock@1.0"
+   ]
+  },
+  {
+   "type": "door",
+   "voice": "en-US-ChristopherNeural",
+   "text": "It's open, Mira. It has always been open. You just never came back for it.",
+   "params": {
+    "sign": "ROOM 13",
+    "open_at": 2.6
+   },
+   "sfx": [
+    "knock@0.3"
+   ]
+  },
+  {
+   "type": "office",
+   "text": "Inside was a desk. Her desk. Her plant, her mug, her screen still glowing. The clock said one minute to midnight.",
+   "params": {
+    "clock": "23:59",
+    "eyes": "shock"
+   }
+  },
+  {
+   "type": "display",
+   "text": "On the keyboard lay an employee badge. Her name was printed on it. But the photo showed Daniel's face.",
+   "params": {
+    "big": "MIRA K.",
+    "sub": "PHOTO: DANIEL R.",
+    "q": "WHOSE BADGE?"
+   },
+   "sfx": [
+    "ding@1.0"
+   ]
+  },
+  {
+   "type": "wall_turn",
+   "text": "Behind her, the gap in the wall closed with a heavy thud. No way back down.",
+   "params": {
+    "turn_at": 1.0,
+    "vanish_at": 2.4
+   },
+   "sfx": [
+    "boom@2.4"
+   ]
+  },
+  {
+   "type": "phone",
+   "voice": "en-US-ChristopherNeural",
+   "text": "Now you know, Mira. We traded that night. And at midnight, the trade becomes forever.",
+   "params": {
+    "time": "23:59",
+    "sender": "DANIEL R.",
+    "status": "No signal",
+    "appear_at": 0.2,
+    "line1": "We traded",
+    "line2": "that night."
+   },
+   "sfx": [
+    "ding@0.1"
+   ]
+  },
+  {
+   "type": "end",
+   "text": "Mira's name. Daniel's face. Whose life has she been living for a whole year? Follow so you don't miss part sixteen.",
+   "params": {
+    "l1": "WHOSE",
+    "l2": "LIFE?",
+    "l3": "PART 16 COMING",
+    "l4": "Follow so you don't miss it"
+   },
+   "sfx": [
+    "boom@0"
+   ]
+  }
+ ],
+ "sprache": "en"
+}
