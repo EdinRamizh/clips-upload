@@ -1,32 +1,5 @@
 {
  "pending": {
-  "20261227_1259_01_rennen.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b30ff56099bea9d03ff3a7e",
-    "6b1ef6c9ce80d47a49a230ba": "6b30ff56099bea9d03ff3aa9",
-    "6b1ef6a0ce80d47a49a22f51": "6b30ff57cd21efd2628994ae"
-   },
-   "format": "rennen",
-   "created": "2026-12-27 13:06"
-  },
-  "20261227_1301_02_land_ukr.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b30ff57bdeb193644af75d9",
-    "6b1ef6c9ce80d47a49a230ba": "6b30ff587b4f623d9267af18",
-    "6b1ef6a0ce80d47a49a22f51": "6b30ff59d0309689437d557a"
-   },
-   "format": "land",
-   "created": "2026-12-27 13:06"
-  },
-  "20261227_1302_03_ringe_ode_an_die_freude.mp4": {
-   "posts": {
-    "6b1efc10ce80d47a49a29413": "6b30ff5ad0309689437d55d0",
-    "6b1ef6c9ce80d47a49a230ba": "6b30ff5a3e18cd5004a8d884",
-    "6b1ef6a0ce80d47a49a22f51": "6b30ff5acd21efd262899c1c"
-   },
-   "format": "ringe",
-   "created": "2026-12-27 13:06"
-  },
   "20261227_1303_04_flagge_dz.mp4": {
    "posts": {
     "6b1efc10ce80d47a49a29413": "6b30ff5b7b4f623d9267af99",
@@ -111,6 +84,30 @@
    },
    "format": "rennen",
    "created": "2026-12-27 20:57"
+  },
+  "20261228_0450_00_story_teil14.mp4": {
+   "posts": {
+    "6b1efc10ce80d47a49a29413": "6b31dd41da623337d26f803e",
+    "6b1ef6c9ce80d47a49a230ba": "6b31dd42d04507edc8c0db25",
+    "6b1ef6a0ce80d47a49a22f51": "6b31dd42cd21efd262e13fa5"
+   },
+   "format": "story",
+   "created": "2026-12-28 04:53"
+  },
+  "20261228_0451_01_land_pol.mp4": {
+   "posts": {
+    "6b1efc10ce80d47a49a29413": "6b31dd43d04507edc8c0db26",
+    "6b1ef6a0ce80d47a49a22f51": "6b31dd43ff2c8162dab02ca4"
+   },
+   "format": "land",
+   "created": "2026-12-28 04:53"
+  },
+  "20261228_0452_02_ringe_jingle_bells.mp4": {
+   "posts": {
+    "6b1ef6a0ce80d47a49a22f51": "6b31dd44da623337d26f80a5"
+   },
+   "format": "ringe",
+   "created": "2026-12-28 04:53"
   }
  },
  "used": {
@@ -153,7 +150,8 @@
    "MEX",
    "UKR",
    "CUB",
-   "BIH"
+   "BIH",
+   "POL"
   ],
   "flagge": [
    "me",
@@ -197,7 +195,7 @@
    "gb"
   ]
  },
- "counter": 157,
+ "counter": 159,
  "story_posted": [
   1,
   2,
@@ -211,7 +209,8 @@
   10,
   11,
   12,
-  13
+  13,
+  14
  ],
  "history": [
   {
@@ -2018,8 +2017,35 @@
     "sent"
    ],
    "at": "2026-12-27 20:50"
+  },
+  {
+   "file": "20261227_1259_01_rennen.mp4",
+   "status": [
+    "error",
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-28 04:50"
+  },
+  {
+   "file": "20261227_1301_02_land_ukr.mp4",
+   "status": [
+    "error",
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-28 04:50"
+  },
+  {
+   "file": "20261227_1302_03_ringe_ode_an_die_freude.mp4",
+   "status": [
+    "error",
+    "error",
+    "sent"
+   ],
+   "at": "2026-12-28 04:50"
   }
  ],
- "story_day": "2026-12-27",
- "mel_i": 36
+ "story_day": "2026-12-28",
+ "mel_i": 37
 }
