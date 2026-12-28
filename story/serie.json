@@ -62,6 +62,10 @@
   {
    "teil": 15,
    "zusammenfassung": "Mira klettert durch den Spalt in einen unbekannten Flur im 13. Stock (Schild 'FLOOR 13'), alle Türen zugestrichen. Nachricht von DANIEL R.: 'Heb es nicht auf. Lass es liegen.' Nur 'ROOM 13' hat einen Griff; Stimme: 'Es war immer offen. Du bist nur nie zurückgekommen.' Drinnen ihr eigener Schreibtisch (23:59), darauf ein Ausweis mit ihrem Namen, aber Daniels Foto. Der Spalt schließt sich hinter ihr. Daniel: 'Wir haben in jener Nacht getauscht. Um Mitternacht wird der Tausch endgültig.'"
+  },
+  {
+   "teil": 16,
+   "zusammenfassung": "Mira rührt den Ausweis nicht an; die Uhr bleibt auf 23:59. Ihr Bildschirm zeigt die Lobby-Kamera: eine Frau im Korallen-Pulli geht hinaus in den Schnee. Nachricht von DANIEL R.: 'Sie geht mit deinem Leben. Ist sie um Mitternacht draußen, kannst du nie folgen.' Im Flur öffnen sich die zugestrichenen Türen; Stimme hinter Tür 12: 'Gib zurück, was du genommen hast, dann lassen dich die Türen gehen. Behalte es, und du bleibst hier oben bei mir.' In ihrer Tasche findet Mira einen kleinen Messingschlüssel (Ersatzschlüssel Room 13). Wo die Ziegelwand war, steht eine Lifttür; sie öffnet sich um 00:00 – drinnen wartet schon jemand."
   }
  ],
  "offene_fragen": [
@@ -91,7 +95,9 @@
   "Wer spricht mit Miras Stimme hinter der Ziegelwand?",
   "Warum trägt Miras Ausweis Daniels Foto?",
   "Was wurde in jener Nacht getauscht – und was passiert um Mitternacht?",
-  "Wessen Leben lebt Mira seit einem Jahr?"
+  "Wessen Leben lebt Mira seit einem Jahr?",
+  "Warum hat Mira den Ersatzschlüssel zu Room 13?",
+  "Wer wartet um Mitternacht im Lift?"
  ],
  "serie_de": "Das 13. Stockwerk",
  "sprache": "en (ab Teil 2); Zusammenfassungen intern auf Deutsch"

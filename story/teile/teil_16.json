@@ -1,0 +1,137 @@
+{
+ "serie": "The 13th Floor",
+ "teil": 16,
+ "voice": "en-US-AndrewMultilingualNeural",
+ "held": {
+  "name": "Mira",
+  "farbe": "e85d4a"
+ },
+ "scenes": [
+  {
+   "type": "text",
+   "text": "Previously: Room thirteen held Mira's own desk. On it, a badge with her name, but Daniel's face.",
+   "params": {
+    "lines": [
+     "PREVIOUSLY",
+     "ON..."
+    ],
+    "colors": [
+     "ffffff",
+     "ff4040"
+    ]
+   }
+  },
+  {
+   "type": "office",
+   "text": "Mira did not touch the badge. The clock on the wall would not move past fifty nine.",
+   "params": {
+    "clock": "23:59",
+    "eyes": "shock"
+   }
+  },
+  {
+   "type": "display",
+   "text": "Then her screen flickered. A camera feed of the lobby. A woman in a coral sweater was walking out into the snow.",
+   "params": {
+    "big": "LOBBY",
+    "sub": "CAM 01 · LIVE",
+    "q": "IS THAT HER?"
+   },
+   "sfx": [
+    "ding@0.8"
+   ]
+  },
+  {
+   "type": "phone",
+   "voice": "en-US-ChristopherNeural",
+   "text": "She's leaving with your life, Mira. Once she's outside at midnight, you can never follow.",
+   "params": {
+    "time": "23:59",
+    "sender": "DANIEL R.",
+    "status": "No signal",
+    "appear_at": 0.2,
+    "line1": "She's leaving",
+    "line2": "with your life."
+   },
+   "sfx": [
+    "ding@0.1"
+   ]
+  },
+  {
+   "type": "corridor",
+   "text": "Mira ran into the hallway. The painted doors were cracking open, one by one. Nobody stepped out.",
+   "params": {}
+  },
+  {
+   "type": "door",
+   "voice": "en-US-ChristopherNeural",
+   "text": "Give back what you took, and the doors will let you go. Keep it, and you stay up here with me.",
+   "params": {
+    "sign": "ROOM 12",
+    "eyes": "shock"
+   },
+   "sfx": [
+    "knock@0.4",
+    "knock@1.2"
+   ]
+  },
+  {
+   "type": "display",
+   "text": "What did she take? She searched her pockets. Her fingers closed around something cold. A small brass key.",
+   "params": {
+    "big": "KEY",
+    "sub": "ROOM 13 · SPARE",
+    "q": "WHY DOES SHE HAVE IT?"
+   }
+  },
+  {
+   "type": "wall_turn",
+   "text": "Behind her, a soft chime. Where there had only been brick, stood a steel door.",
+   "params": {
+    "turn_at": 1.2,
+    "vanish_at": 3.0
+   },
+   "sfx": [
+    "ding@1.0"
+   ]
+  },
+  {
+   "type": "lift_outside",
+   "text": "The elevator. Its display counted down the seconds. Then the doors slid open, slowly, all by themselves.",
+   "params": {
+    "from_floor": 13,
+    "arrive": "00:00",
+    "open_at": 3.2
+   },
+   "sfx": [
+    "ding@3.0"
+   ]
+  },
+  {
+   "type": "display",
+   "text": "The clock struck midnight. And inside the elevator, someone was already waiting for her.",
+   "params": {
+    "big": "00:00",
+    "sub": "THE TRADE IS FINAL",
+    "q": "TOO LATE?"
+   },
+   "sfx": [
+    "boom@0.5"
+   ]
+  },
+  {
+   "type": "end",
+   "text": "A key she never should have had. A door at midnight. Who is waiting in the elevator? Follow so you don't miss part seventeen.",
+   "params": {
+    "l1": "WHO IS",
+    "l2": "WAITING?",
+    "l3": "PART 17 COMING",
+    "l4": "Follow so you don't miss it"
+   },
+   "sfx": [
+    "boom@0"
+   ]
+  }
+ ],
+ "sprache": "en"
+}
