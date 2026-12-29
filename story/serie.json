@@ -66,6 +66,10 @@
   {
    "teil": 16,
    "zusammenfassung": "Mira rührt den Ausweis nicht an; die Uhr bleibt auf 23:59. Ihr Bildschirm zeigt die Lobby-Kamera: eine Frau im Korallen-Pulli geht hinaus in den Schnee. Nachricht von DANIEL R.: 'Sie geht mit deinem Leben. Ist sie um Mitternacht draußen, kannst du nie folgen.' Im Flur öffnen sich die zugestrichenen Türen; Stimme hinter Tür 12: 'Gib zurück, was du genommen hast, dann lassen dich die Türen gehen. Behalte es, und du bleibst hier oben bei mir.' In ihrer Tasche findet Mira einen kleinen Messingschlüssel (Ersatzschlüssel Room 13). Wo die Ziegelwand war, steht eine Lifttür; sie öffnet sich um 00:00 – drinnen wartet schon jemand."
+  },
+  {
+   "teil": 17,
+   "zusammenfassung": "Im Lift steht ein Mann in grauer Jacke mit dem Rücken zu Mira. Mit Daniels Stimme: 'Du hast meinen Schlüssel ein ganzes Jahr behalten.' Als er sich umdreht, hat er Miras eigenes Gesicht. Die Uhr läuft wieder (00:01). Nachricht von DANIEL R.: 'Gib ihn ihm nicht. Das bin nicht ich. Ich bin noch hinter Tür 13.' Mira rennt zurück; Room 13 ist wieder verschlossen, von innen klopft jemand dreimal. Der Lift fährt ohne sie nach unten Richtung Lobby. Der Messingschlüssel passt zu beiden: Room 13 und Liftpanel – aber nur einmal."
   }
  ],
  "offene_fragen": [
@@ -97,7 +101,9 @@
   "Was wurde in jener Nacht getauscht – und was passiert um Mitternacht?",
   "Wessen Leben lebt Mira seit einem Jahr?",
   "Warum hat Mira den Ersatzschlüssel zu Room 13?",
-  "Wer wartet um Mitternacht im Lift?"
+  "Wer wartet um Mitternacht im Lift?",
+  "Welche Tür öffnet Mira mit dem einen Schlüssel – Room 13 oder den Lift?",
+  "Wer ist der Mann im Lift mit Daniels Stimme und Miras Gesicht?"
  ],
  "serie_de": "Das 13. Stockwerk",
  "sprache": "en (ab Teil 2); Zusammenfassungen intern auf Deutsch"

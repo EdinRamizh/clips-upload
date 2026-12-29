@@ -1,0 +1,31 @@
+{
+ "serie": "The 13th Floor",
+ "teil": 17,
+ "voice": "en-US-AndrewMultilingualNeural",
+ "held": {"name": "Mira", "farbe": "e85d4a"},
+ "scenes": [
+  {"type": "text", "text": "Previously: At midnight, the elevator opened by itself. And someone was already inside, waiting for Mira.",
+   "params": {"lines": ["PREVIOUSLY", "ON..."], "colors": ["ffffff", "ff4040"]}},
+  {"type": "lift_outside", "text": "A man in a grey jacket stood in the corner. His back was turned. He did not move.",
+   "params": {"from_floor": 13, "arrive": "00:00", "open_at": 0.3}, "sfx": ["ding@0.2"]},
+  {"type": "door", "voice": "en-US-ChristopherNeural", "text": "Hello, Mira. You kept my key for a whole year. Did you really think I would not come for it?",
+   "params": {"sign": "LIFT", "eyes": "shock"}, "sfx": ["knock@0.5"]},
+  {"type": "display", "text": "It was Daniel's voice. But when he finally turned around, the face in the shadows was her own.",
+   "params": {"big": "MIRA?", "sub": "LIFT · 00:00", "q": "WHO IS HE?"}, "sfx": ["boom@0.4"]},
+  {"type": "office", "text": "Mira stepped back. The brass key burned cold in her hand. The clock on the wall started ticking again.",
+   "params": {"clock": "00:01", "eyes": "shock"}},
+  {"type": "phone", "voice": "en-US-ChristopherNeural", "text": "Don't give it to him. That is not me. I am still behind door thirteen.",
+   "params": {"time": "00:01", "sender": "DANIEL R.", "status": "No signal", "appear_at": 0.2, "line1": "That is not me.", "line2": "I'm behind door 13."}, "sfx": ["ding@0.1"]},
+  {"type": "corridor", "text": "Two Daniels. Only one key. Mira ran back down the hallway, past the doors that were open now.",
+   "params": {}},
+  {"type": "door", "text": "Room thirteen was locked again. From the other side, someone was knocking. Slowly. Three times.",
+   "params": {"sign": "ROOM 13", "eyes": "shock"}, "sfx": ["knock@0.4", "knock@1.2", "knock@2.0"]},
+  {"type": "lift_inside", "text": "Behind her, the elevator began to move. Down. Without her. Floor by floor, toward the lobby and the snow.",
+   "params": {"up": false, "start_floor": 12, "shock_at": 3.0}},
+  {"type": "display", "text": "The key fit both locks. Room thirteen, and the elevator panel. She could only use it once.",
+   "params": {"big": "1 KEY", "sub": "2 DOORS", "q": "WHICH ONE?"}, "sfx": ["boom@0.5"]},
+  {"type": "end", "text": "One key. Two doors. Two Daniels. Which door should Mira open? Tell me in the comments, and follow for part eighteen.",
+   "params": {"l1": "WHICH", "l2": "DOOR?", "l3": "PART 18 COMING", "l4": "Follow so you don't miss it"}, "sfx": ["boom@0"]}
+ ],
+ "sprache": "en"
+}
