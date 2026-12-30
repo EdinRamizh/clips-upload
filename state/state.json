@@ -1,59 +1,5 @@
 {
  "pending": {
-  "20261229_2055_04_flagge_iq.mp4": {
-   "posts": {
-    "6b1ef6c9ce80d47a49a230ba": "6b3412f9929979eff76b3da5",
-    "6b1ef6a0ce80d47a49a22f51": "6b3412f9f825697b2269d620"
-   },
-   "format": "flagge",
-   "created": "2026-12-29 21:07"
-  },
-  "20261229_2056_05_rennen.mp4": {
-   "posts": {
-    "6b1ef6c9ce80d47a49a230ba": "6b3412fa131484acae251c47",
-    "6b1ef6a0ce80d47a49a22f51": "6b3412fbee76f8b08e1fba7d"
-   },
-   "format": "rennen",
-   "created": "2026-12-29 21:07"
-  },
-  "20261229_2059_06_land_chn.mp4": {
-   "posts": {
-    "6b1ef6a0ce80d47a49a22f51": "6b3412fc83506ddadde6df74"
-   },
-   "format": "land",
-   "created": "2026-12-29 21:07"
-  },
-  "20261230_0450_00_story_teil16.mp4": {
-   "posts": {
-    "6b1ef6c9ce80d47a49a230ba": "6b34826fee76f8b08e49ff83",
-    "6b1ef6a0ce80d47a49a22f51": "6b34827083506ddadd132146"
-   },
-   "format": "story",
-   "created": "2026-12-30 05:02"
-  },
-  "20261230_0451_01_land_egy.mp4": {
-   "posts": {
-    "6b1ef6c9ce80d47a49a230ba": "6b34827183506ddadd1321c0"
-   },
-   "format": "land",
-   "created": "2026-12-30 05:02"
-  },
-  "20261230_1253_00_ringe_bergkoenig.mp4": {
-   "posts": {
-    "6b1ef6c9ce80d47a49a230ba": "6b34f1d70ddb17bb3ed47bcc",
-    "6b1ef6a0ce80d47a49a22f51": "6b34f1d70ddb17bb3ed47bce"
-   },
-   "format": "ringe",
-   "created": "2026-12-30 12:58"
-  },
-  "20261230_1254_01_flagge_br.mp4": {
-   "posts": {
-    "6b1ef6c9ce80d47a49a230ba": "6b34f1d8efeef029ca048c69",
-    "6b1ef6a0ce80d47a49a22f51": "6b34f1d8897ea290667871d7"
-   },
-   "format": "flagge",
-   "created": "2026-12-30 12:58"
-  },
   "20261230_1254_02_rennen.mp4": {
    "posts": {
     "6b1ef6c9ce80d47a49a230ba": "6b34f1d92d966fc1e394feda",
@@ -85,6 +31,61 @@
    },
    "format": "flagge",
    "created": "2026-12-30 12:58"
+  },
+  "20261230_2050_00_rennen.mp4": {
+   "posts": {
+    "6b1ef6c9ce80d47a49a230ba": "6b35624f066df54c82af01ae",
+    "6b1ef6a0ce80d47a49a22f51": "6b35624f066df54c82af01b7"
+   },
+   "format": "rennen",
+   "created": "2026-12-30 20:58"
+  },
+  "20261230_2052_01_land_tur.mp4": {
+   "posts": {
+    "6b1ef6c9ce80d47a49a230ba": "6b3562500ddb17bb3e0bbae7",
+    "6b1ef6a0ce80d47a49a22f51": "6b3562512d966fc1e3cbc952"
+   },
+   "format": "land",
+   "created": "2026-12-30 20:58"
+  },
+  "20261230_2053_02_ringe_jingle_bells.mp4": {
+   "posts": {
+    "6b1ef6c9ce80d47a49a230ba": "6b3562516fcef7f14c260b78",
+    "6b1ef6a0ce80d47a49a22f51": "6b356252066df54c82af01bc"
+   },
+   "format": "ringe",
+   "created": "2026-12-30 20:58"
+  },
+  "20261230_2054_03_flagge_us.mp4": {
+   "posts": {
+    "6b1ef6c9ce80d47a49a230ba": "6b356253bb0f54f22d7b191b",
+    "6b1ef6a0ce80d47a49a22f51": "6b3562536fcef7f14c260c8e"
+   },
+   "format": "flagge",
+   "created": "2026-12-30 20:58"
+  },
+  "20261230_2054_04_rennen.mp4": {
+   "posts": {
+    "6b1ef6c9ce80d47a49a230ba": "6b356254bb0f54f22d7b1c2f",
+    "6b1ef6a0ce80d47a49a22f51": "6b3562542d966fc1e3cbc95c"
+   },
+   "format": "rennen",
+   "created": "2026-12-30 20:58"
+  },
+  "20261230_2056_05_land_idn.mp4": {
+   "posts": {
+    "6b1ef6c9ce80d47a49a230ba": "6b3562556fcef7f14c260c92",
+    "6b1ef6a0ce80d47a49a22f51": "6b356255897ea29066af94d8"
+   },
+   "format": "land",
+   "created": "2026-12-30 20:58"
+  },
+  "20261230_2057_06_ringe_ode_an_die_freude.mp4": {
+   "posts": {
+    "6b1ef6a0ce80d47a49a22f51": "6b356256efeef029ca3b574c"
+   },
+   "format": "ringe",
+   "created": "2026-12-30 20:58"
   }
  },
  "used": {
@@ -139,7 +140,9 @@
    "EGY",
    "RUS",
    "SWE",
-   "DEU"
+   "DEU",
+   "TUR",
+   "IDN"
   ],
   "flagge": [
    "me",
@@ -192,10 +195,11 @@
    "az",
    "ng",
    "br",
-   "pk"
+   "pk",
+   "us"
   ]
  },
- "counter": 204,
+ "counter": 211,
  "story_posted": [
   1,
   2,
@@ -2423,10 +2427,64 @@
    "file": "20261230_0501_09_land_swe.mp4",
    "status": [],
    "at": "2026-12-30 12:53"
+  },
+  {
+   "file": "20261229_2055_04_flagge_iq.mp4",
+   "status": [
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-30 20:50"
+  },
+  {
+   "file": "20261229_2056_05_rennen.mp4",
+   "status": [
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-30 20:50"
+  },
+  {
+   "file": "20261229_2059_06_land_chn.mp4",
+   "status": [
+    "sent"
+   ],
+   "at": "2026-12-30 20:50"
+  },
+  {
+   "file": "20261230_0450_00_story_teil16.mp4",
+   "status": [
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-30 20:50"
+  },
+  {
+   "file": "20261230_0451_01_land_egy.mp4",
+   "status": [
+    "sent"
+   ],
+   "at": "2026-12-30 20:50"
+  },
+  {
+   "file": "20261230_1253_00_ringe_bergkoenig.mp4",
+   "status": [
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-30 20:50"
+  },
+  {
+   "file": "20261230_1254_01_flagge_br.mp4",
+   "status": [
+    "sent",
+    "sent"
+   ],
+   "at": "2026-12-30 20:50"
   }
  ],
  "story_day": "2026-12-30",
- "mel_i": 48,
+ "mel_i": 50,
  "gesperrt": {
   "youtube": "2026-12-30"
  }
