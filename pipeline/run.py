@@ -135,7 +135,8 @@ def make(fmt, st, out_dir, idx):
     return {"file": os.path.basename(final), "path": final, "caption": cap, "title": title, "format": fmt.split(":")[0],
             "clip_id": fmt.split(":", 1)[1] if fmt.startswith("clip:") else None}
 
-def queue(item, chans):
+PLAN_FEHLER = ("free plan", "upgrade your plan")
+def queue(item, chans, gesperrt=None):
     url = RAW + item["file"]; ids = {}
     m = 'mutation($input: CreatePostInput!){ createPost(input:$input){ __typename ... on PostActionSuccess { post { id dueAt } } ... on MutationError { message } } }'
     for c in chans:
@@ -146,7 +147,10 @@ def queue(item, chans):
                "schedulingType": "automatic", "needsApproval": False, "metadata": {c["service"]: meta}}
         r = gql(m, {"input": inp})["createPost"]
         if r["__typename"] == "PostActionSuccess": ids[c["id"]] = r["post"]["id"]; log("  ->", c["service"], r["post"]["dueAt"])
-        else: log("  !! ", c["service"], r)
+        else:
+            log("  !! ", c["service"], r)
+            if gesperrt is not None and any(t in str(r.get("message", "")).lower() for t in PLAN_FEHLER):
+                gesperrt[c["service"]] = time.strftime("%Y-%m-%d")   # Kanal vom Buffer-Plan blockiert
     return ids
 
 def push_media(keep, new_files):
@@ -195,6 +199,13 @@ def commit_main(msg):
 def main():
     if not KEY: sys.exit("BUFFER_API_KEY fehlt")
     st = load_state(); chans = channels(); log("Kanäle:", [c["service"] for c in chans])
+    # Kanäle, die Buffer wegen des Plans ablehnt, 7 Tage überspringen (danach erneut probieren)
+    gesperrt = st.setdefault("gesperrt", {})
+    for svc, tag in list(gesperrt.items()):
+        if (time.time() - time.mktime(time.strptime(tag, "%Y-%m-%d"))) > 7 * 86400: del gesperrt[svc]
+    if gesperrt:
+        log("übersprungen (Buffer-Plan):", gesperrt)
+        chans = [c for c in chans if c["service"] not in gesperrt]
     # 1. aufräumen
     done = []
     for f, info in list(st["pending"].items()):
@@ -245,8 +256,10 @@ def main():
     # 6. einreihen
     for it in items:
         ziel = [c for c in chans if counts[c["service"]] < ZIEL]
-        log("Buffer:", it["file"]); ids = queue(it, ziel)
-        for c in ziel: counts[c["service"]] += 1
+        ziel = [c for c in ziel if c["service"] not in gesperrt]
+        log("Buffer:", it["file"]); ids = queue(it, ziel, gesperrt)
+        for c in ziel:
+            if c["id"] in ids: counts[c["service"]] += 1
         st["pending"][it["file"]] = {"posts": ids, "format": it["format"], "created": time.strftime("%Y-%m-%d %H:%M")}
         if it["format"] == "clip" and ids:
             for c in clips["clips"]:
