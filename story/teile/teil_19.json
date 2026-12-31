@@ -1,0 +1,31 @@
+{
+ "serie": "The 13th Floor",
+ "teil": 19,
+ "voice": "en-US-AndrewMultilingualNeural",
+ "held": {"name": "Mira", "farbe": "e85d4a"},
+ "scenes": [
+  {"type": "text", "text": "Previously: Daniel was real. But he never sent a single message.",
+   "params": {"lines": ["PREVIOUSLY", "ON..."], "colors": ["ffffff", "ff4040"]}},
+  {"type": "office", "text": "Mira stared at her phone. Then at Daniel. His hands were shaking on the desk.",
+   "params": {"clock": "00:04", "eyes": "shock"}},
+  {"type": "door", "voice": "en-US-ChristopherNeural", "text": "It took my phone. It took my voice. It wears whatever face you trust, Mira.",
+   "params": {"sign": "ROOM 13", "eyes": "shock", "open_at": 0}},
+  {"type": "phone", "voice": "en-US-ChristopherNeural", "text": "Don't listen to him. He is the one who wants out.",
+   "params": {"time": "00:04", "sender": "DANIEL R.", "status": "No signal", "appear_at": 0.3, "line1": "Don't listen", "line2": "to him."}, "sfx": ["ding@0.1"]},
+  {"type": "office", "text": "Daniel leaned closer. He whispered that the thing could only leave this floor with a key. Her key. The one she kept for a whole year.",
+   "params": {"clock": "00:05", "eyes": "normal"}},
+  {"type": "display", "text": "Mira opened her hand. Half a brass key. The other half was still stuck in the lock.",
+   "params": {"big": "1/2", "sub": "ONE KEY · BROKEN", "q": "ENOUGH?"}, "sfx": ["boom@0.4"]},
+  {"type": "lift_outside", "text": "Down in the lobby, the elevator doors closed again. Snow drifted across the empty floor.",
+   "params": {"from_floor": 1, "arrive": "G", "open_at": 99}},
+  {"type": "display", "text": "Then the floor numbers began to climb. One. Four. Nine. Twelve.",
+   "params": {"big": "12", "sub": "GOING UP", "q": "WHO IS INSIDE?"}, "sfx": ["ding@0.5", "ding@2.0"]},
+  {"type": "door", "voice": "en-US-ChristopherNeural", "text": "It knows the key is broken. It is coming back for the half you are holding.",
+   "params": {"sign": "ROOM 13", "eyes": "shock", "open_at": 0}},
+  {"type": "corridor", "text": "Mira ran into the hallway. Every light flickered. At the far end, a soft chime. Floor thirteen.",
+   "params": {}, "sfx": ["ding@3.0"]},
+  {"type": "end", "text": "The elevator is back on the thirteenth floor. Whose face will be inside this time? Tell me in the comments, and follow for part twenty.",
+   "params": {"l1": "WHOSE FACE", "l2": "THIS TIME?", "l3": "PART 20 COMING", "l4": "Follow so you don't miss it"}, "sfx": ["boom@0"]}
+ ],
+ "sprache": "en"
+}

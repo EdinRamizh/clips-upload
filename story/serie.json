@@ -74,6 +74,10 @@
   {
    "teil": 18,
    "zusammenfassung": "Mira wählt Room 13; der Schlüssel dreht einmal und bricht ab. Unten erreicht der leere Lift die Lobby und öffnet sich zum Schnee. Im kalten Raum sitzt der echte Daniel im weißen Hemd an ihrem Schreibtisch: 'Du bist zurückgekommen. Ein ganzes Jahr.' Nachricht von DANIEL R.: 'Danke, Mira. Jetzt kann ich endlich gehen.' – doch Daniel hat nichts in den Händen: 'Ich habe kein Handy. Sie haben es mir in jener Nacht genommen. Ich habe dir nie etwas geschickt.' (00:03)"
+  },
+  {
+   "teil": 19,
+   "zusammenfassung": "Daniel: 'Es hat mein Handy und meine Stimme genommen. Es trägt jedes Gesicht, dem du vertraust.' Neue Nachricht von DANIEL R.: 'Hör nicht auf ihn. Er ist der, der raus will.' Daniel flüstert: Das Ding kann den Stock nur mit einem Schlüssel verlassen – Miras Schlüssel, den sie ein Jahr behalten hat. Mira hält eine Hälfte des gebrochenen Messingschlüssels, die andere steckt im Schloss. Unten schließt sich der Lift wieder; die Anzeige steigt: 1, 4, 9, 12. Daniel: 'Es weiß, dass der Schlüssel gebrochen ist. Es kommt für die Hälfte in deiner Hand.' Im flackernden Flur ertönt der Gong: Stock 13 (00:05)."
   }
  ],
  "offene_fragen": [
@@ -108,7 +112,10 @@
   "Wer wartet um Mitternacht im Lift?",
   "Welche Tür öffnet Mira mit dem einen Schlüssel – Room 13 oder den Lift?",
   "Wer ist der Mann im Lift mit Daniels Stimme und Miras Gesicht?",
-  "Wer hat Mira die ganze Nacht die Nachrichten als DANIEL R. geschickt?"
+  "Wer hat Mira die ganze Nacht die Nachrichten als DANIEL R. geschickt?",
+  "Wer (oder was) sitzt im zurückkehrenden Lift – und mit welchem Gesicht?",
+  "Wem glaubt Mira: dem echten Daniel oder DANIEL R.?",
+  "Reicht eine Schlüsselhälfte, um den 13. Stock zu verlassen?"
  ],
  "serie_de": "Das 13. Stockwerk",
  "sprache": "en (ab Teil 2); Zusammenfassungen intern auf Deutsch"
