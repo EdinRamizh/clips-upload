@@ -1,21 +1,5 @@
 {
  "pending": {
-  "20261231_1257_02_ringe_bergkoenig.mp4": {
-   "posts": {
-    "6b1ef6c9ce80d47a49a230ba": "6b3644420ddb17bb3e65ef76",
-    "6b1ef6a0ce80d47a49a22f51": "6b364443066df54c820b43e5"
-   },
-   "format": "ringe",
-   "created": "2026-12-31 13:02"
-  },
-  "20261231_1258_03_flagge_jm.mp4": {
-   "posts": {
-    "6b1ef6c9ce80d47a49a230ba": "6b3644456fcef7f14c82a19d",
-    "6b1ef6a0ce80d47a49a22f51": "6b3644461ce30ac4b771fed3"
-   },
-   "format": "flagge",
-   "created": "2026-12-31 13:02"
-  },
   "20261231_1258_04_rennen.mp4": {
    "posts": {
     "6b1ef6c9ce80d47a49a230ba": "6b3644470ddb17bb3e65f06e",
@@ -79,6 +63,29 @@
    },
    "format": "flagge",
    "created": "2026-12-31 20:57"
+  },
+  "20270101_0450_00_story_teil18.mp4": {
+   "posts": {
+    "6b1ef6c9ce80d47a49a230ba": "6b37239b85d68a419c00ef32",
+    "6b1ef6a0ce80d47a49a22f51": "6b37239c4ded4d9c91beac9f"
+   },
+   "format": "story",
+   "created": "2027-01-01 04:55"
+  },
+  "20270101_0451_01_rennen.mp4": {
+   "posts": {
+    "6b1ef6c9ce80d47a49a230ba": "6b37239c5871fb99d53779e0",
+    "6b1ef6a0ce80d47a49a22f51": "6b37239d85d68a419c00ef3b"
+   },
+   "format": "rennen",
+   "created": "2027-01-01 04:55"
+  },
+  "20270101_0454_02_land_aut.mp4": {
+   "posts": {
+    "6b1ef6a0ce80d47a49a22f51": "6b37239d4ded4d9c91beaca5"
+   },
+   "format": "land",
+   "created": "2027-01-01 04:55"
   }
  },
  "used": {
@@ -138,7 +145,8 @@
    "IDN",
    "SAU",
    "VNM",
-   "AUS"
+   "AUS",
+   "AUT"
   ],
   "flagge": [
    "me",
@@ -199,7 +207,7 @@
    "th"
   ]
  },
- "counter": 224,
+ "counter": 226,
  "story_posted": [
   1,
   2,
@@ -217,7 +225,8 @@
   14,
   15,
   16,
-  17
+  17,
+  18
  ],
  "history": [
   {
@@ -2601,9 +2610,25 @@
     "sent"
    ],
    "at": "2026-12-31 20:50"
+  },
+  {
+   "file": "20261231_1257_02_ringe_bergkoenig.mp4",
+   "status": [
+    "sent",
+    "sent"
+   ],
+   "at": "2027-01-01 04:50"
+  },
+  {
+   "file": "20261231_1258_03_flagge_jm.mp4",
+   "status": [
+    "sent",
+    "sent"
+   ],
+   "at": "2027-01-01 04:50"
   }
  ],
- "story_day": "2026-12-31",
+ "story_day": "2027-01-01",
  "mel_i": 53,
  "gesperrt": {
   "youtube": "2026-12-30"
