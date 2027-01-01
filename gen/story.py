@@ -156,7 +156,7 @@ def lift_outside(t, el, p):
     vgrad(0, H, (0.16, 0.15, 0.22), (0.08, 0.07, 0.12)); rect(0, 1420, W, 500, (0.12, 0.1, 0.14))
     lift_doors(330, 620, 420, 800); rrect(430, 470, 220, 100, 12, (0.02, 0.02, 0.03))
     f0 = p.get("from_floor", 12); lvl = max(1, f0 - int(el * 3))
-    text(str(lvl) if el < 3.5 else p.get("arrive", "G"), 540, 545, 64, (1, 0.6, 0.2))
+    text(str(lvl) if el < 3.5 and not p.get("arrived") else p.get("arrive", "G"), 540, 545, 64, (1, 0.6, 0.2))
     rrect(800, 950, 70, 140, 14, (0.35, 0.37, 0.42)); circ(835, 995, 18, (1, 0.6, 0.2), 0.95); circ(835, 1050, 18, (0.6, 0.6, 0.6))
     op = min(1, max(0, (el - p.get("open_at", 4.0)) / 1.0))
     if op > 0: lift_doors(330, 620, 420, 800, op)

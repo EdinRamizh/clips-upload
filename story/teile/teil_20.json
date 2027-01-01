@@ -1,0 +1,31 @@
+{
+ "serie": "The 13th Floor",
+ "teil": 20,
+ "voice": "en-US-AndrewMultilingualNeural",
+ "held": {"name": "Mira", "farbe": "e85d4a"},
+ "scenes": [
+  {"type": "text", "text": "Previously: the elevator came back to the thirteenth floor. And Mira is holding the key it wants.",
+   "params": {"lines": ["PREVIOUSLY", "ON..."], "colors": ["ffffff", "ff4040"]}},
+  {"type": "lift_outside", "text": "The doors slid open slowly. Inside stood a man in a white shirt. Daniel's face. Daniel's smile.",
+   "params": {"from_floor": 13, "arrive": "13", "arrived": true, "open_at": 2.0}, "sfx": ["ding@0.3"]},
+  {"type": "door", "voice": "en-US-ChristopherNeural", "text": "Mira, thank God. He is the copy. Give me the key, and we both go home tonight.",
+   "params": {"sign": "LIFT", "eyes": "shock", "open_at": 0}},
+  {"type": "wall_turn", "text": "Mira turned around. The other Daniel stood in the doorway of Room thirteen. Same shirt. Same face. Same fear.",
+   "params": {"vanish_at": 99, "turn_at": 2.5}},
+  {"type": "office", "text": "Her phone buzzed in her pocket. She didn't want to look. She looked.",
+   "params": {"clock": "00:06", "eyes": "shock"}, "sfx": ["ding@0.6"]},
+  {"type": "phone", "voice": "en-US-ChristopherNeural", "text": "Trust the one in the elevator. He never lied to you.",
+   "params": {"time": "00:06", "sender": "DANIEL R.", "status": "No signal", "appear_at": 0.3, "line1": "Trust the one", "line2": "in the elevator."}},
+  {"type": "display", "text": "But a screen was glowing inside the elevator. A phone. In the hand of the Daniel who was smiling.",
+   "params": {"big": "2", "sub": "TWO DANIELS · ONE PHONE", "q": "WHO SENT IT?"}, "sfx": ["boom@0.4"]},
+  {"type": "door", "voice": "en-US-ChristopherNeural", "text": "Don't step closer, Mira. Once it touches the key, it wears your face forever.",
+   "params": {"sign": "ROOM 13", "eyes": "shock", "open_at": 0}},
+  {"type": "corridor", "text": "Then every light on the floor went out. Complete darkness. Footsteps. Two sets. Moving fast.",
+   "params": {}, "sfx": ["boom@2.5"]},
+  {"type": "display", "text": "When the lights flickered back, both men stood right next to her. Side by side. Perfectly identical. And both were holding out a hand.",
+   "params": {"big": "?", "sub": "SAME FACE · SAME VOICE", "q": "WHICH ONE?"}},
+  {"type": "end", "text": "Two Daniels. One half of a key. Which one is real? Tell me in the comments, and follow for part twenty one.",
+   "params": {"l1": "WHICH DANIEL", "l2": "IS REAL?", "l3": "PART 21 COMING", "l4": "Follow so you don't miss it"}, "sfx": ["boom@0"]}
+ ],
+ "sprache": "en"
+}
