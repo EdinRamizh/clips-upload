@@ -1,0 +1,31 @@
+{
+ "serie": "The 13th Floor",
+ "teil": 21,
+ "voice": "en-US-AndrewMultilingualNeural",
+ "held": {"name": "Mira", "farbe": "e85d4a"},
+ "scenes": [
+  {"type": "text", "text": "Previously: two Daniels. Same face. Same voice. Both reaching for the key.",
+   "params": {"lines": ["PREVIOUSLY", "ON..."], "colors": ["ffffff", "ff4040"]}},
+  {"type": "office", "text": "Mira closed her fist around the broken key. She needed one question. A question only the real Daniel could answer.",
+   "params": {"clock": "00:07", "eyes": "normal"}},
+  {"type": "display", "text": "She asked it out loud. What song was playing in the elevator the night we got stuck?",
+   "params": {"big": "?", "sub": "ONE QUESTION", "q": "WHICH SONG?"}},
+  {"type": "door", "voice": "en-US-ChristopherNeural", "text": "There was no song, Mira. The speaker was broken. You hummed the whole time, so I wouldn't panic.",
+   "params": {"sign": "ROOM 13", "eyes": "shock", "open_at": 0}},
+  {"type": "lift_outside", "text": "The second Daniel said nothing. He only smiled wider. And from inside the elevator speaker, a melody began to play.",
+   "params": {"from_floor": 13, "arrive": "13", "arrived": true, "open_at": 0}, "sfx": ["ding@1.2"]},
+  {"type": "phone", "voice": "en-US-ChristopherNeural", "text": "You remembered the song, Mira. So did I. I remember everything you ever told him.",
+   "params": {"time": "00:07", "sender": "DANIEL R.", "status": "No signal", "appear_at": 0.3, "line1": "I remember", "line2": "everything."}, "sfx": ["ding@0.1"]},
+  {"type": "display", "text": "It was the exact tune she had hummed that night. Nobody else could have known it. Nobody alive.",
+   "params": {"big": "13", "sub": "SAME SONG · SAME NIGHT", "q": "HOW?"}, "sfx": ["boom@0.5"]},
+  {"type": "corridor", "text": "The hallway started to stretch. The walls creaked. The floor was trying to keep all three of them.",
+   "params": {}, "sfx": ["boom@2.0"]},
+  {"type": "wall_turn", "text": "Mira turned to the Daniel who answered. She pressed the half key into his cold hand.",
+   "params": {"vanish_at": 99, "turn_at": 1.5}},
+  {"type": "display", "text": "The music stopped. The elevator went dark. And the Daniel holding her key slowly began to smile.",
+   "params": {"big": "1/2", "sub": "THE KEY CHANGED HANDS", "q": "WRONG CHOICE?"}, "sfx": ["boom@0.3"]},
+  {"type": "end", "text": "Did Mira just save Daniel, or set the thing free? Tell me in the comments, and follow for part twenty two.",
+   "params": {"l1": "DID SHE", "l2": "CHOOSE WRONG?", "l3": "PART 22 COMING", "l4": "Follow so you don't miss it"}, "sfx": ["boom@0"]}
+ ],
+ "sprache": "en"
+}
