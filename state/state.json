@@ -1,29 +1,5 @@
 {
  "pending": {
-  "20270101_1255_01_flagge_bg.mp4": {
-   "posts": {
-    "6b1ef6c9ce80d47a49a230ba": "6b3794f37dc5efb2733196e7",
-    "6b1ef6a0ce80d47a49a22f51": "6b3794f485d68a419c2c0a5d"
-   },
-   "format": "flagge",
-   "created": "2027-01-01 12:58"
-  },
-  "20270101_1255_02_rennen.mp4": {
-   "posts": {
-    "6b1ef6c9ce80d47a49a230ba": "6b3794f47dc5efb2733196f1",
-    "6b1ef6a0ce80d47a49a22f51": "6b3794f54ded4d9c91e9c8ed"
-   },
-   "format": "rennen",
-   "created": "2027-01-01 12:58"
-  },
-  "20270101_1257_03_land_che.mp4": {
-   "posts": {
-    "6b1ef6c9ce80d47a49a230ba": "6b3794f6392b2fb2d3a9d054",
-    "6b1ef6a0ce80d47a49a22f51": "6b3794f67dc5efb2733196f4"
-   },
-   "format": "land",
-   "created": "2027-01-01 12:58"
-  },
   "20270101_1257_04_ringe_bergkoenig.mp4": {
    "posts": {
     "6b1ef6c9ce80d47a49a230ba": "6b3794f77dc5efb273319923",
@@ -86,6 +62,29 @@
    },
    "format": "land",
    "created": "2027-01-01 20:58"
+  },
+  "20270102_0450_00_story_teil19.mp4": {
+   "posts": {
+    "6b1ef6c9ce80d47a49a230ba": "6b38749c7dc5efb273987e95",
+    "6b1ef6a0ce80d47a49a22f51": "6b38749d57624d7ef71d9599"
+   },
+   "format": "story",
+   "created": "2027-01-02 04:53"
+  },
+  "20270102_0451_01_ringe_jingle_bells.mp4": {
+   "posts": {
+    "6b1ef6c9ce80d47a49a230ba": "6b38749e85d68a419c92379b",
+    "6b1ef6a0ce80d47a49a22f51": "6b38749e5871fb99d5c7af86"
+   },
+   "format": "ringe",
+   "created": "2027-01-02 04:53"
+  },
+  "20270102_0452_02_flagge_ge.mp4": {
+   "posts": {
+    "6b1ef6a0ce80d47a49a22f51": "6b38749f85d68a419c92379e"
+   },
+   "format": "flagge",
+   "created": "2027-01-02 04:53"
   }
  },
  "used": {
@@ -210,10 +209,11 @@
    "th",
    "bg",
    "tr",
-   "ca"
+   "ca",
+   "ge"
   ]
  },
- "counter": 238,
+ "counter": 240,
  "story_posted": [
   1,
   2,
@@ -232,7 +232,8 @@
   15,
   16,
   17,
-  18
+  18,
+  19
  ],
  "history": [
   {
@@ -2727,10 +2728,34 @@
     "sent"
    ],
    "at": "2027-01-01 20:50"
+  },
+  {
+   "file": "20270101_1255_01_flagge_bg.mp4",
+   "status": [
+    "sent",
+    "sent"
+   ],
+   "at": "2027-01-02 04:50"
+  },
+  {
+   "file": "20270101_1255_02_rennen.mp4",
+   "status": [
+    "sent",
+    "sent"
+   ],
+   "at": "2027-01-02 04:50"
+  },
+  {
+   "file": "20270101_1257_03_land_che.mp4",
+   "status": [
+    "sent",
+    "sent"
+   ],
+   "at": "2027-01-02 04:50"
   }
  ],
- "story_day": "2027-01-01",
- "mel_i": 56,
+ "story_day": "2027-01-02",
+ "mel_i": 57,
  "gesperrt": {
   "youtube": "2026-12-30"
  }
